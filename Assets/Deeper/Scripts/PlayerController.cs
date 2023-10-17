@@ -62,6 +62,7 @@ public class PlayerController : MonoBehaviour
 
         if (controller.isGrounded)
         {
+            
             controller.stepOffset = originalStepOffSet;
             ySpeed = -0.5f;
             anim.SetBool("isGrounded", true);
