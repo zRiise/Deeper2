@@ -70,7 +70,7 @@ public class PlayerController : MonoBehaviour
             anim.SetBool("isJumping", false);
             isJumping = false;
             anim.SetBool("isFalling", false);
-            if (Input.GetKeyDown(KeyCode.J))
+            if (Input.GetKeyDown(KeyCode.Space))
             {
                 ySpeed = jumpForce;
                 anim.SetBool("isJumping", true);
