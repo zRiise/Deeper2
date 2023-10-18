@@ -5,6 +5,10 @@ using UnityEngine.EventSystems;
 
 public class PlayerController : MonoBehaviour
 {
+    [SerializeField] private float timer = 0;
+    [SerializeField] private float stepDelay = 0.2f;
+    [SerializeField] private static PlayerController instance;
+    [SerializeField] private static Rigidbody rigidbody;
     [SerializeField]
     private Transform cameraTransform;
     [SerializeField]
@@ -35,14 +39,22 @@ public class PlayerController : MonoBehaviour
     private bool isGrounded;
     [SerializeField]
     private float jumpHorizontalSpeed;
+    [SerializeField] private AudioClip steps;
+    [SerializeField] private AudioClip landing;
+    [SerializeField] private AudioClip jump;
+    [SerializeField] private AudioSource audioSource;
 
 
 
-
+    private void Awake()
+    {
+        audioSource = GetComponent<AudioSource>();
+    }
 
     // Start is called before the first frame update
     void Start()
     {
+        rigidbody = GetComponent<Rigidbody>();
         //controller = GetComponent<CharacterController>();
         originalStepOffSet = controller.stepOffset;
     }
@@ -50,6 +62,7 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        timer += Time.deltaTime;
         float yStore = moveDirection.y;
         moveDirection = (transform.forward * Input.GetAxis("Vertical")) + (transform.right * Input.GetAxis("Horizontal"));
         moveDirection.Normalize();
@@ -70,10 +83,18 @@ public class PlayerController : MonoBehaviour
             anim.SetBool("isJumping", false);
             isJumping = false;
             anim.SetBool("isFalling", false);
+            /*if (audioSource != null)
+            {
+                audioSource.PlayOneShot(landing);
+            }*/
             if (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.J))
             {
                 ySpeed = jumpForce;
                 anim.SetBool("isJumping", true);
+                if (audioSource != null)
+                {
+                    audioSource.PlayOneShot(jump);
+                }
                 isJumping = true;
             }
         }
@@ -108,6 +129,14 @@ public class PlayerController : MonoBehaviour
             transform.rotation = Quaternion.Euler(0f, cameraTransform.rotation.eulerAngles.y, 0f);
             Quaternion newRotation = Quaternion.LookRotation(new Vector3(moveDirection.x, 0f, moveDirection.z));
             playerModel.transform.rotation = Quaternion.Slerp(playerModel.transform.rotation, newRotation, rotateSpeed * Time.deltaTime);
+            if (isGrounded)
+            {
+                if (timer > stepDelay && audioSource != null)
+                {
+                    audioSource.PlayOneShot(steps);
+                    timer = 0;
+                }
+            }
         }
         else
         {
@@ -121,4 +150,18 @@ public class PlayerController : MonoBehaviour
 
 
     }
+    /*private void OnCollisionEnter(Collision other)
+    {
+        if (audioSource != null)
+        {
+            audioSource.PlayOneShot(landing);
+        }
+    }*/
+    
+    public static Rigidbody GetPlayerController()
+    {
+        return rigidbody;
+    }
+    
+    
 }
