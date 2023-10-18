@@ -1,0 +1,124 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.EventSystems;
+
+public class PlayerController : MonoBehaviour
+{
+    [SerializeField]
+    private Transform cameraTransform;
+    [SerializeField]
+    private CharacterController controller;
+    [SerializeField]
+    private Animator anim;
+    [SerializeField]
+    private Transform pivot;
+    [SerializeField]
+    private GameObject playerModel;
+    [SerializeField]
+    private float moveSpeed;
+    [SerializeField]
+    private float jumpForce;
+    [SerializeField]
+    private Vector3 moveDirection;
+    [SerializeField]
+    private float gravityScale;
+    [SerializeField]
+    private float rotateSpeed;
+    [SerializeField]
+    private float originalStepOffSet;
+    [SerializeField]
+    private float ySpeed;
+    [SerializeField]
+    private bool isJumping;
+    [SerializeField]
+    private bool isGrounded;
+    [SerializeField]
+    private float jumpHorizontalSpeed;
+
+
+
+
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        //controller = GetComponent<CharacterController>();
+        originalStepOffSet = controller.stepOffset;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        float yStore = moveDirection.y;
+        moveDirection = (transform.forward * Input.GetAxis("Vertical")) + (transform.right * Input.GetAxis("Horizontal"));
+        moveDirection.Normalize();
+        moveDirection = moveDirection * moveSpeed;
+        moveDirection.y = yStore;
+
+
+        ySpeed = ySpeed + (Physics.gravity.y * gravityScale * Time.deltaTime);
+
+
+        if (controller.isGrounded)
+        {
+            
+            controller.stepOffset = originalStepOffSet;
+            ySpeed = -0.5f;
+            anim.SetBool("isGrounded", true);
+            isGrounded = true;
+            anim.SetBool("isJumping", false);
+            isJumping = false;
+            anim.SetBool("isFalling", false);
+            if (Input.GetKeyDown(KeyCode.J))
+            {
+                ySpeed = jumpForce;
+                anim.SetBool("isJumping", true);
+                isJumping = true;
+            }
+        }
+        else
+        {
+            controller.stepOffset = 0;
+            anim.SetBool("isGrounded", false);
+            isGrounded = false;
+            if ((isJumping && ySpeed < 0) || ySpeed > -1)
+            {
+                anim.SetBool("isFalling", true);
+            }
+        }
+
+        if (isGrounded == false)
+        {
+            Vector3 velocity2 = moveDirection * jumpHorizontalSpeed;
+            velocity2.y = ySpeed;
+            controller.Move(velocity2 * Time.deltaTime);
+        }
+        else
+        {
+            Vector3 velocity = moveDirection;
+            velocity.y = ySpeed;
+            controller.Move(velocity * Time.deltaTime);
+        }
+
+
+        if (Input.GetAxis("Horizontal") != 0 || Input.GetAxis("Vertical") != 0)
+        {
+            anim.SetBool("isMoving", true);
+            transform.rotation = Quaternion.Euler(0f, cameraTransform.rotation.eulerAngles.y, 0f);
+            Quaternion newRotation = Quaternion.LookRotation(new Vector3(moveDirection.x, 0f, moveDirection.z));
+            playerModel.transform.rotation = Quaternion.Slerp(playerModel.transform.rotation, newRotation, rotateSpeed * Time.deltaTime);
+        }
+        else
+        {
+            anim.SetBool("isMoving", false);
+        }
+
+
+        anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(Input.GetAxis("Vertical")) + Mathf.Abs(Input.GetAxis("Horizontal"))));
+
+
+
+
+    }
+}
