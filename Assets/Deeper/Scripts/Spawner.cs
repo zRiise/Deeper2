@@ -6,7 +6,9 @@ public class Spawner : MonoBehaviour
 {
     Vector3 position = Vector3.zero;
     private bool isThere = false;
-    [SerializeField] public Platform platform1, platform2, platform3, platform4, platform5;
+    private bool changeVerse = false;
+    [SerializeField] private float speed = 5f;
+    [SerializeField] private Platform platform1, platform2, platform3, platform4, platform5;
     [SerializeField] private Platform block1, block2, block3, block4, block5;
     [SerializeField] private float increaseProbability = 0.5f;
     [SerializeField] private float decreaseProbability = 0.25f;
@@ -72,6 +74,34 @@ public class Spawner : MonoBehaviour
             Destroy(platform5.gameObject);
 
             isThere = false;
+        }
+
+        if (isThere)
+        {
+            if (!changeVerse)
+            {
+                platform1.transform.position += speed * Time.deltaTime * Vector3.left;
+                platform2.transform.position += speed * Time.deltaTime * Vector3.right;
+                platform3.transform.position += speed * Time.deltaTime * Vector3.left;
+                platform4.transform.position += speed * Time.deltaTime * Vector3.right;
+                platform5.transform.position += speed * Time.deltaTime * Vector3.left;
+            }
+            if (changeVerse)
+            {
+                platform1.transform.position += speed * Time.deltaTime * Vector3.right;
+                platform2.transform.position += speed * Time.deltaTime * Vector3.left;
+                platform3.transform.position += speed * Time.deltaTime * Vector3.right;
+                platform4.transform.position += speed * Time.deltaTime * Vector3.left;
+                platform5.transform.position += speed * Time.deltaTime * Vector3.right;
+            }
+
+            if (platform1.transform.position.x >= -0.1f && platform1.transform.position.x <= 0.1f)
+            {
+                changeVerse = true;
+            }else if (platform1.transform.position.x >= 13.9f && platform1.transform.position.x <= 14.1f)
+            {
+                changeVerse = false;
+            }
         }
     }
 }
