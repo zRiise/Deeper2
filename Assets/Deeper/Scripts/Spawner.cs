@@ -6,8 +6,8 @@ public class Spawner : MonoBehaviour
 {
     Vector3 position = Vector3.zero;
     private bool isThere = false;
-    Platform platform;
-    [SerializeField] private Platform block;
+    [SerializeField] Platform platform1, platform2, platform3, platform4, platform5;
+    [SerializeField] private Platform block1, block2, block3, block4, block5;
     [SerializeField] private float increaseProbability = 0.5f;
     [SerializeField] private float decreaseProbability = 0.25f;
     [SerializeField] private float minWait = 0.2f;
@@ -18,12 +18,10 @@ public class Spawner : MonoBehaviour
     {
         Block
     }
+
     // Start is called before the first frame update
     void Start()
     {
-        position.x = 7;
-        position.y = 20;
-        position.z = 91;
         //Platform platform;
         //platform = Instantiate(block, position, Quaternion.identity);
     }
@@ -31,16 +29,45 @@ public class Spawner : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Vector3.Distance(position, PlayerController.GetPlayerController().transform.position) < 10){
+        if (PlayerController.GetPlayerController().transform.position.y < 16f)
+        {
+            //if (Vector3.Distance(position, PlayerController.GetPlayerController().transform.position) < 10){
             if (!isThere)
             {
-                platform = Instantiate(block, position, Quaternion.identity);
+                position.x = 7;
+                position.y = 11.2f;
+                position.z = 113.6f;
+                platform1 = Instantiate(block1, position, Quaternion.identity);
+                position.x = 7;
+                position.y = 9.1f;
+                position.z = 121.4f;
+                platform2 = Instantiate(block2, position, Quaternion.identity);
+                position.x = 7;
+                position.y = 7.1f;
+                position.z = 129.6f;
+                platform3 = Instantiate(block3, position, Quaternion.identity);
+                position.x = 7;
+                position.y = 4.8f;
+                position.z = 137.9f;
+                platform4 = Instantiate(block4, position, Quaternion.identity);
+                position.x = 7;
+                position.y = 2.6f;
+                position.z = 147;
+                platform5 = Instantiate(block5, position, Quaternion.identity);
+
                 isThere = true;
             }
         }
-        else if (block != null && platform != null)
+        else if (block1 != null && block2 != null && block3 != null && block4 != null && block5 != null &&
+                 platform1 != null && platform2 != null && platform3 != null && platform4 != null &&
+                 platform5 != null)
         {
-            Destroy(platform.gameObject);
+            Destroy(platform1.gameObject);
+            Destroy(platform2.gameObject);
+            Destroy(platform3.gameObject);
+            Destroy(platform4.gameObject);
+            Destroy(platform5.gameObject);
+
             isThere = false;
         }
     }
