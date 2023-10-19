@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 523297492922791349}
   - component: {fileID: 1087829104339975075}
   - component: {fileID: 1359219845873568396}
-  - component: {fileID: 6796134226453143192}
+  - component: {fileID: -8383271398217561847}
   m_Layer: 0
   m_Name: Block
   m_TagString: Untagged
@@ -134,7 +134,7 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 126
   m_CollisionDetection: 0
---- !u!114 &6796134226453143192
+--- !u!114 &-8383271398217561847
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -143,7 +143,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4830822857265828851}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1e79a5b74d5af2d419282eb0c1224d09, type: 3}
+  m_Script: {fileID: 11500000, guid: 5516989f6bc33644d9fc569d81b5951b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   updateInterval: 1

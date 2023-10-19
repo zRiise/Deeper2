@@ -44,6 +44,14 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private AudioClip jump;
     [SerializeField] private AudioSource audioSource;
 
+    [SerializeField] private PlayerStats playerStats;
+
+    [SerializeField] private float heightDamage;
+    [SerializeField] private bool canTakeDamage;
+    [SerializeField] private CharacterStats characterStats;
+
+
+
 
 
     private void Awake()
@@ -75,7 +83,18 @@ public class PlayerController : MonoBehaviour
 
         if (controller.isGrounded)
         {
-            
+            if (canTakeDamage)
+            {
+                heightDamage = heightDamage - controller.transform.position.y;
+                if (heightDamage > 10)
+                {
+                    Debug.Log("damage: " + heightDamage);
+                    characterStats.TakeDamage((int)heightDamage);
+                }
+                canTakeDamage = false;
+            }
+
+
             controller.stepOffset = originalStepOffSet;
             ySpeed = -0.5f;
             anim.SetBool("isGrounded", true);
@@ -100,10 +119,17 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
+            if (!canTakeDamage)
+            {
+                heightDamage = controller.transform.position.y;
+                canTakeDamage = true;
+            }
+            
+
             controller.stepOffset = 0;
             anim.SetBool("isGrounded", false);
             isGrounded = false;
-            if ((isJumping && ySpeed < 0) || ySpeed > -1)
+            if ((isJumping && ySpeed < 0) || ySpeed > -1f)
             {
                 anim.SetBool("isFalling", true);
             }

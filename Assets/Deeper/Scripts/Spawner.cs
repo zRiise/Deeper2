@@ -6,12 +6,14 @@ public class Spawner : MonoBehaviour
 {
     Vector3 position = Vector3.zero;
     private bool isThere = false;
-    [SerializeField] Platform platform1, platform2, platform3, platform4, platform5;
+    [SerializeField] public Platform platform1, platform2, platform3, platform4, platform5;
     [SerializeField] private Platform block1, block2, block3, block4, block5;
     [SerializeField] private float increaseProbability = 0.5f;
     [SerializeField] private float decreaseProbability = 0.25f;
     [SerializeField] private float minWait = 0.2f;
     [SerializeField] private float maxWait = 0.5f;
+
+
 
 
     public enum MovingObjectType
@@ -31,6 +33,7 @@ public class Spawner : MonoBehaviour
     {
         if (PlayerController.GetPlayerController().transform.position.y < 16f)
         {
+            
             //if (Vector3.Distance(position, PlayerController.GetPlayerController().transform.position) < 10){
             if (!isThere)
             {
