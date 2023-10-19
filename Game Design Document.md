@@ -1,0 +1,122 @@
+# Game Design Document
+
+## Game Overview
+
+### Introduction
+Deeper is a 3D platformer game where you won’t have to go up but down! You will start right at the highest point of the map and you will have to go deeper and deeper.
+Explore different paths and solutions to reach the bottom of the map without hitting the ground too hard.
+
+### Objective
+The goal of the game is to reach the bottom of the map without dying for the fall damage.
+To do this you have to reach and land on different tricky platforms and structures minimizing the fall damage, in fact for each landing you will take damage proportional to the height of the fall. 
+For this reason, you have to choose the best way to go down staying alive.
+
+### Features
+* 3D
+* Third Person view
+* Single player
+* Platformer
+
+### Look and feel
+In this game you will find yourself at the top of an abyss with the only objective of reaching the bottom. When you are on a platform you have to look around the world and choose the next platform to land on.
+Your decisions are important and greatly influence the descent: maybe by choosing an easy platform you will find yourself facing a more difficult route than you imagined, 
+maybe by risking difficult routes you may come across tools that can help you on the descent... or maybe not! The only certainty is that with every fall you take damage and the higher the fall the more you
+get hurt. Your curiosity pushes you deeper and deeper into this abyss, but you won't be able to climb back out. How much are you willing to risk?
+
+### Platform
+* PC - Windows
+
+### Audience
+The intended audience is primarily for casual gamers since the mechanic is very simple and there isn't a main story.
+Since the game does not include violence or other malicious actions, it can be played also by kids.
+
+### Marketing
+The game is a sort of opposite of a classical platformer game like Only Up or Getting Over It.
+
+## Gameplay
+
+### Overview
+The gameplay will consist of jumping and landing on platforms around the world, finding useful items, don't dying due to the fall damage and reaching the bottom alive.
+The player will control the movement of the main character: he can move around each platform and he can also move in mid air when jumping (but with a very slower speed).
+Furthermore the player can use the items he finds along the way to receive great help in the descent. Since there aren't any enemies, attack actions aren’t needed.
+At the beginning of the game the player will find himself on a platform at the top of the map, then he has to choose what path is better for him to be crossed and finally jump on the platform.
+
+### Game Modes
+There are two main game modes:
+* Levels: in this game mode the maps are "fixed" and they remain the same at each new game. There are two levels: a smaller one which is a tutorial for the player and a huge one which is the main level.
+The goal of this mode is reaching the end of the map without dying, note that there are multiple ways to reach the bottom depending on the choices player takes in the game.
+In this game mode there's also a timer, so player needs to complete the level within a certain amount of time.
+* Endless: in this game mode the map has no end and it changes at each new game, so the platforms and the items in the map spawns randomly (within certain probabilities). The goal of this mode is
+going as deep as you can and beating every record, to do this you need to find specific necessary items like objects to heal your life. 
+In this game mode there isn't any time bound, so you can take as time as you want.
+
+For the main map of the first game mode there are 3 types of difficulty:
+* Easy: at the starting platform you will find a random object + in the map there are some checkpoints where you can re-spawn when you die + big amount of time to complete the map
+* Normal: at the starting platform you will find a random object + smaller amount of time than "Easy" difficulty to complete the map
+* Hard: no starting help + smaller amount of time than "Normal" difficulty to complete the map
+
+### Items
+On some platforms you can find chests with a random item inside that can be very useful in the game. Chests are shining and visible from distance so you can choose your path based on reaching them.
+Inside a chest you can find these types of items:
+* Bandages: heal a quarter of life (common)
+* Medikit: heal half of life (uncommon)
+* Grapple: you can move on a platform without taking damage, you can choose to go up or down but within a specific range of distance (rare)
+* Checkpoint: you can set a checkpoint for only one death (super rare)
+
+### Levels
+[TODO]
+[DESIGN OF LEVELS]
+
+### Flowchart
+[TODO]
+[FLOWCHART SHOWING ALL THE AREAS AND SCREENS NEEDED]
+
+### Controls
+[TODO]
+
+## Story
+
+### Synopsis
+[TODO]
+
+### Backstory
+[TODO]
+
+### Narrative devices
+[TODO]
+
+### Subplots
+[TODO]
+
+## Game Characters
+
+### Character design
+[IMAGE]
+
+CJ: The Protagonist of this game who is a brave street boy that has decided to face the abyss and go deeper and deeper.
+
+### NPCs
+[TODO]
+
+## World
+
+### Overview
+[TODO]
+
+### Main Features
+[TODO]
+
+* Key locations
+* Travel
+* Mapping
+* Scale
+* Physical objects
+* Weather conditions
+* Day and night
+* Time
+* Physics
+* Society/culture
+
+## Media List
+[LIST ALL THE MEDIA REQUIRED: interfaces, environment, characters, animations, music and sound effects]
+
