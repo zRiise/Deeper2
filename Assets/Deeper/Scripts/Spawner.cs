@@ -63,8 +63,7 @@ public class Spawner : MonoBehaviour
                 isThere = true;
             }
         }
-        else if (block1 != null && block2 != null && block3 != null && block4 != null && block5 != null &&
-                 platform1 != null && platform2 != null && platform3 != null && platform4 != null &&
+        else if (block1 != null && block2 != null && block3 != null && block4 != null && block5 != null && platform1 != null && platform2 != null && platform3 != null && platform4 != null &&
                  platform5 != null)
         {
             Destroy(platform1.gameObject);
@@ -75,7 +74,7 @@ public class Spawner : MonoBehaviour
 
             isThere = false;
         }
-
+        
         if (isThere)
         {
             if (!changeVerse)

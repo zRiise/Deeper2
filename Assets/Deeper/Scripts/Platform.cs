@@ -5,10 +5,13 @@ using UnityEngine;
 public class Platform : MonoBehaviour
 {
     [SerializeField] private float updateInterval = 1f;
+
+    //[SerializeField] private float speed = 5f;
     // Start is called before the first frame update
     void Start()
     {
         InvokeRepeating("UpdateInterval",updateInterval,updateInterval);
+        
     }
 
     // Update is called once per frame
@@ -23,4 +26,15 @@ public class Platform : MonoBehaviour
     {
         return new Color(Random.value, Random.value, Random.value);
     }
+
+    /*public float GetSpeed()
+    {
+        return speed;
+    }
+    
+    public void SetSpeed(float speed)
+    {
+        this.speed = speed;
+    }*/
+    
 }

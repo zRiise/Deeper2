@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -9,6 +10,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float stepDelay = 0.2f;
     [SerializeField] private static PlayerController instance;
     [SerializeField] private static Rigidbody rigidbody;
+    [SerializeField] private Rigidbody rigidbodyCollider;
     [SerializeField]
     private Transform cameraTransform;
     [SerializeField]
@@ -49,6 +51,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float heightDamage;
     [SerializeField] private bool canTakeDamage;
     [SerializeField] private CharacterStats characterStats;
+    //[SerializeField] private bool movingOnPlatforms = false;
 
 
 
@@ -171,7 +174,11 @@ public class PlayerController : MonoBehaviour
 
 
         anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(Input.GetAxis("Vertical")) + Mathf.Abs(Input.GetAxis("Horizontal"))));
-
+        
+        /*if (movingOnPlatforms)
+        {
+            transform.position += 5f * Time.deltaTime * Vector3.left;
+        }*/
 
 
 
@@ -188,6 +195,23 @@ public class PlayerController : MonoBehaviour
     {
         return rigidbody;
     }
+
+    /*private void OnTriggerEnter(Collider col)
+    {
+        movingOnPlatforms = true;
+        col.transform.SetParent(transform);
+    }*/
+
+    /*private void OnCollisionEnter(Collision col)
+    {
+        //rigidbodyCollider = col.collider.GetComponent<Rigidbody>();
+        movingOnPlatforms = true;
+        col.collider.transform.SetParent(transform);
+    }*/
     
-    
+    /*private void OnCollisionExit(Collision col)
+    {
+        col.collider.transform.SetParent(transform);
+        movingOnPlatforms = false;
+    }*/
 }
