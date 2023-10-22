@@ -75,7 +75,7 @@ public class PlayerController : MonoBehaviour
     {
         timer += Time.deltaTime;
         float yStore = moveDirection.y;
-        moveDirection = (transform.forward * Input.GetAxis("Vertical")) + (transform.right * Input.GetAxis("Horizontal"));
+        moveDirection = (transform.forward * Input.GetAxisRaw("Vertical")) + (transform.right * Input.GetAxisRaw("Horizontal"));
         moveDirection.Normalize();
         moveDirection = moveDirection * moveSpeed;
         moveDirection.y = yStore;
@@ -152,7 +152,7 @@ public class PlayerController : MonoBehaviour
         }
 
 
-        if (Input.GetAxis("Horizontal") != 0 || Input.GetAxis("Vertical") != 0)
+        if (Input.GetAxisRaw("Horizontal") != 0 || Input.GetAxisRaw("Vertical") != 0)
         {
             anim.SetBool("isMoving", true);
             transform.rotation = Quaternion.Euler(0f, cameraTransform.rotation.eulerAngles.y, 0f);
@@ -173,7 +173,7 @@ public class PlayerController : MonoBehaviour
         }
 
 
-        anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(Input.GetAxis("Vertical")) + Mathf.Abs(Input.GetAxis("Horizontal"))));
+        anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(Input.GetAxisRaw("Vertical")) + Mathf.Abs(Input.GetAxisRaw("Horizontal"))));
         
         /*if (movingOnPlatforms)
         {

@@ -4,16 +4,73 @@ using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
-    // Start is called before the first frame update
+    private int coins;
+    private int health;
+    [SerializeField] private int maxHealth;
+
+    private UIManager ui;
+    
+    
     void Start()
     {
+        // hide cursor
         Cursor.lockState = CursorLockMode.Locked;
 		Cursor.visible = false;
+
+        // get components
+        ui = FindObjectOfType<UIManager>();
+
+        // initialization
+        InitVariables();
     }
 
-    // Update is called once per frame
     void Update()
     {
+        DetectInput();
+    }
+
+    private void DetectInput()
+    {
+        // test
+        if(Input.GetKeyDown(KeyCode.H))
+            Heal(20);
+    }
+
+    public void AddCoin() 
+    {
+        coins++;
+        ui.UpdateCoinText(coins);
+    }
+
+    public void TakeDamage(int damage)
+    {
+        int healthAfterDamage = health - damage;
+        health = healthAfterDamage > 0 ? healthAfterDamage : 0;
+        ui.SetHealth(health);
+
+        if (health == 0){
+            Die();
+        }
+    }
+
+    public void Heal(int heal)
+    {
+        int healthAfterHeal = health + heal;
+        health = healthAfterHeal < maxHealth ? healthAfterHeal : maxHealth;
+        ui.SetHealth(health);
+    }
+
+    private void Die()
+    {
+        Debug.Log("Sorry, I'm dead");
+    }
+
+    private void InitVariables()
+    {
+        coins = 0;
         
+        maxHealth = 100;
+        health = maxHealth;
+        ui.SetMaxHealth(maxHealth);
     }
 }
