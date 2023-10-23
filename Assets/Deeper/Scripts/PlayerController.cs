@@ -93,8 +93,19 @@ public class PlayerController : MonoBehaviour
                 {
                     Debug.Log("damage: " + heightDamage);
                     characterStats.TakeDamage((int)heightDamage);
+                    
                 }
+                if (heightDamage > 0.22f || heightDamage < 0f)
+                {
+                    if (audioSource != null)
+                    {
+                        audioSource.PlayOneShot(landing);
+                    }
+                }
+
                 canTakeDamage = false;
+                
+
             }
 
 
