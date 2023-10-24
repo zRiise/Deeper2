@@ -1,18 +1,15 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SocialPlatforms.Impl;
 
 public class CharacterStats : MonoBehaviour
 {
     [SerializeField] protected int health;
     [SerializeField] protected int maxHealth;
     [SerializeField] protected bool isDead;
-
     [SerializeField] protected bool tookDamage;
-
     public HealthBar healthBarFixed;
-
-
 
     private void Start()
     {
@@ -68,7 +65,6 @@ public class CharacterStats : MonoBehaviour
         SetHealthTo(maxHealth);
         isDead = false;
         healthBarFixed.SetMaxHealth(maxHealth);
-
         tookDamage = false;
 
     }
