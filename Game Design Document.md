@@ -120,3 +120,23 @@ CJ: The Protagonist of this game who is a brave street boy that has decided to f
 ## Media List
 [LIST ALL THE MEDIA REQUIRED: interfaces, environment, characters, animations, music and sound effects]
 
+### Tasks & schedules
+1. Level design (Hanya & Smus)
+2. Inventory + storing chests items + UI (Davide) --> drop down menu to visualize all your stored items
+3. Items [functionality] (Riise & Zanna)
+4. Assets and animations (Hanya)
+5. Sounds and music (Zanna)
+6. Settings menu [add controls view] (Riise)
+7. Platforms [spawn and movements] (Smus)
+8. Rendering distance, chunk concept (Zanna)
+9. Item striking distance, feather falling (?)...
+
+
+### Deadlines
+Tuesday, 7th november
+* Completed:
+  * 2, 5, 6, 8
+* As much as possible (80%):
+  * 1, 3, 7
+* On occurence:
+  * 4 
