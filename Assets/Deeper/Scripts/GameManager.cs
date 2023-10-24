@@ -13,6 +13,7 @@ public class GameManager : MonoBehaviour
     
     void Start()
     {
+        Time.timeScale = 1f;
         // hide cursor
         Cursor.lockState = CursorLockMode.Locked;
 		Cursor.visible = false;
