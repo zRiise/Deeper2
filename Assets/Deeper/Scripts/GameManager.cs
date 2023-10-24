@@ -7,7 +7,7 @@ public class GameManager : MonoBehaviour
     private int coins;
     private int health;
     [SerializeField] private int maxHealth;
-
+    public bool isDead;
     private UIManager ui;
     
     
@@ -63,14 +63,17 @@ public class GameManager : MonoBehaviour
     private void Die()
     {
         Debug.Log("Sorry, I'm dead");
+        isDead = true;
     }
 
     private void InitVariables()
     {
         coins = 0;
         
-        maxHealth = 100;
+        maxHealth = 10;
         health = maxHealth;
         ui.SetMaxHealth(maxHealth);
+
+        isDead = false;
     }
 }

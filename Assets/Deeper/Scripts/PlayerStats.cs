@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SocialPlatforms.Impl;
 
 public class PlayerStats : CharacterStats
 {
@@ -9,6 +10,7 @@ public class PlayerStats : CharacterStats
     private float timeOfLastAttack;
     private int HealthFromLastAttack;
     private bool autoHeal = false;
+    private Ragdoll ragdoll;
 
     //public SoundEffect healSound;
 
@@ -21,6 +23,25 @@ public class PlayerStats : CharacterStats
         //healEffect.SetActive(false);
         initVariables();
 
+    }
+
+    public override void initVariables()
+    {
+        maxHealth = 100;
+        SetHealthTo(maxHealth);
+        isDead = false;
+        ragdoll = GetComponent<Ragdoll>();
+
+    }
+
+    public override void Die()
+    {
+        
+        ragdoll.EnableRagdoll();
+        transform.GetComponent<CapsuleCollider>().isTrigger = false;
+        transform.GetComponent<CapsuleCollider>().enabled = false;
+        //avatar.GetComponent<CapsuleCollider>().enabled = false;
+        transform.GetComponent<PlayerControllerNew>().enabled = false;
     }
 
     public override void CheckHealth()

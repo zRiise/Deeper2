@@ -30,13 +30,16 @@ public class PlayerControllerNew : MonoBehaviour
     private float ySpeed;
     private bool isJumping;
 
-    private GameManager gm;
+    private GameManager gameManager;
+
+    private Ragdoll ragdoll;
 
     void Start()
     {
         originalStepOffSet = controller.stepOffset;
         audioSource = GetComponent<AudioSource>();
-        gm = FindObjectOfType<GameManager>();
+        gameManager = FindObjectOfType<GameManager>();
+        ragdoll = GetComponent<Ragdoll>();
     }
 
     void Update()
@@ -51,6 +54,16 @@ public class PlayerControllerNew : MonoBehaviour
             
         // set variable for animation
         anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(verticalInput) + Mathf.Abs(horizontalInput)));
+
+        if (gameManager.isDead)
+        {
+            Debug.Log("morto");
+            ragdoll.EnableRagdoll();
+            //transform.GetComponent<CapsuleCollider>().isTrigger = false;
+            //transform.GetComponent<CapsuleCollider>().enabled = false;
+            //avatar.GetComponent<CapsuleCollider>().enabled = false;
+            transform.GetComponent<PlayerControllerNew>().enabled = false;
+        }
     }
 
     void FixedUpdate()
@@ -144,7 +157,7 @@ public class PlayerControllerNew : MonoBehaviour
                 float fallDamage = -(ySpeed * fallDamageMultiplier * 0.1f);       
                 if (fallDamage >= minFallDamage)
                 {
-                    gm.TakeDamage((int)fallDamage);
+                    gameManager.TakeDamage((int)fallDamage);
                     Debug.Log("Damage: " + fallDamage);
                 }
             }
