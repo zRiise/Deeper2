@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Spawner : MonoBehaviour
@@ -8,7 +9,7 @@ public class Spawner : MonoBehaviour
     private bool isThere = false;
     private bool changeVerse = false;
     [SerializeField] private float speed = 5f;
-    [SerializeField] private Platform platform1, platform2, platform3, platform4, platform5;
+    private Platform platform1, platform2, platform3, platform4, platform5;
     [SerializeField] private Platform block1, block2, block3, block4, block5;
     [SerializeField] private float increaseProbability = 0.5f;
     [SerializeField] private float decreaseProbability = 0.25f;
@@ -63,14 +64,15 @@ public class Spawner : MonoBehaviour
                 isThere = true;
             }
         }
-        else if (block1 != null && block2 != null && block3 != null && block4 != null && block5 != null && platform1 != null && platform2 != null && platform3 != null && platform4 != null &&
-                 platform5 != null)
+        else
         {
-            Destroy(platform1.gameObject);
-            Destroy(platform2.gameObject);
-            Destroy(platform3.gameObject);
-            Destroy(platform4.gameObject);
-            Destroy(platform5.gameObject);
+            foreach (Platform platform in FindObjectsOfType<Platform>())
+            {
+                if (platform.transform.position.y < 14f)
+                {
+                    Destroy(platform.gameObject);
+                }
+            }
 
             isThere = false;
         }
