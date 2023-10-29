@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Platform : MonoBehaviour
+public class Platform : MonoBehaviour, IEnumerable
 {
     [SerializeField] private float updateInterval = 1f;
 
@@ -36,5 +36,9 @@ public class Platform : MonoBehaviour
     {
         this.speed = speed;
     }*/
-    
+
+    public IEnumerator GetEnumerator()
+    {
+        throw new System.NotImplementedException();
+    }
 }

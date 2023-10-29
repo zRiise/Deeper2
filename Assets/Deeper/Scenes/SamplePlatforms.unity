@@ -3359,7 +3359,7 @@ BoxCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1062188142}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: f7fb613816a18414c9362a1a527ab688, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -4871,11 +4871,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 5
-  platform1: {fileID: 0}
-  platform2: {fileID: 0}
-  platform3: {fileID: 0}
-  platform4: {fileID: 0}
-  platform5: {fileID: 0}
   block1: {fileID: -8383271398217561847, guid: ad7cb236277e2bd468af6bd17f8acaa2, type: 3}
   block2: {fileID: -8383271398217561847, guid: ad7cb236277e2bd468af6bd17f8acaa2, type: 3}
   block3: {fileID: -8383271398217561847, guid: ad7cb236277e2bd468af6bd17f8acaa2, type: 3}

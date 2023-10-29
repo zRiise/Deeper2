@@ -51,7 +51,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float heightDamage;
     [SerializeField] private bool canTakeDamage;
     [SerializeField] private CharacterStats characterStats;
-    //[SerializeField] private bool movingOnPlatforms = false;
+    [SerializeField] private bool movingOnPlatforms = false;
 
 
 
@@ -186,9 +186,11 @@ public class PlayerController : MonoBehaviour
 
         anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(Input.GetAxisRaw("Vertical")) + Mathf.Abs(Input.GetAxisRaw("Horizontal"))));
         
-        /*if (movingOnPlatforms)
+        /*if (controller.isGrounded)
         {
-            transform.position += 5f * Time.deltaTime * Vector3.left;
+            rigidbodyCollider = col.GetComponent<Rigidbody>();
+            Debug.Log("diomerda");
+            controller.Move(moveDirection += 5f * Time.deltaTime * Vector3.left);
         }*/
 
 
@@ -209,15 +211,16 @@ public class PlayerController : MonoBehaviour
 
     /*private void OnTriggerEnter(Collider col)
     {
+        rigidbodyCollider = col.GetComponent<Rigidbody>();
         movingOnPlatforms = true;
-        col.transform.SetParent(transform);
+        //col.transform.SetParent(transform);
     }*/
 
     /*private void OnCollisionEnter(Collision col)
     {
-        //rigidbodyCollider = col.collider.GetComponent<Rigidbody>();
+        rigidbodyCollider = col.collider.GetComponent<Rigidbody>();
         movingOnPlatforms = true;
-        col.collider.transform.SetParent(transform);
+        //col.collider.transform.SetParent(transform);
     }*/
     
     /*private void OnCollisionExit(Collision col)
