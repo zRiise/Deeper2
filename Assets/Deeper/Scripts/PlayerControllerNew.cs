@@ -1,8 +1,10 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel;
 using Unity.VisualScripting;
 using UnityEngine;
+using static UnityEditor.Progress;
 
 public class PlayerControllerNew : MonoBehaviour
 {
@@ -33,6 +35,10 @@ public class PlayerControllerNew : MonoBehaviour
     private GameManager gameManager;
 
     private Ragdoll ragdoll;
+    public InventoryObject inventory;
+    public DisplayInventory displayInventory;
+    private bool canPick = true;
+    [SerializeField] private Animator showInventory;
 
     void Start()
     {
@@ -71,6 +77,7 @@ public class PlayerControllerNew : MonoBehaviour
         MovePlayer();
         OnLand();
         AnimatePlayer();
+        ManageCursor();
     }
 
     private void DetectInput()
@@ -83,6 +90,27 @@ public class PlayerControllerNew : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.Space) && controller.isGrounded)
         {
             Jump();
+        }
+
+        if (Input.GetKeyDown(KeyCode.I))
+        {
+            showInventory.SetTrigger("Show");
+
+        }
+
+    }
+
+    private void ManageCursor()
+    {
+        if (showInventory.GetCurrentAnimatorStateInfo(0).IsName("ShowInventory"))
+        {
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
+        else
+        {
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
         }
     }
 
@@ -166,5 +194,62 @@ public class PlayerControllerNew : MonoBehaviour
             ySpeed = ySpeed > -0.5f ? ySpeed : -0.5f;       
         }
     }
+
+
+    private void OnTriggerEnter(Collider other)
+    {
+        //var itemTaken = other.GetComponent<Item>();
+        if (other.CompareTag("Item"))
+        {
+            if (canPick) 
+            {
+                canPick = false;
+                inventory.AddItem(other.GetComponent<Item>().item, 1);
+                displayInventory.UpdateInventory();
+                Destroy(other.gameObject);
+                StartCoroutine("cannotPick");
+            }
+            
+        }
+
+    }
+
     
+    public void OpenChest(ItemObject item)
+    {
+        
+        if (canPick)
+        {
+            canPick = false;
+            inventory.AddItem(item, 1);
+            displayInventory.UpdateInventory();
+            StartCoroutine("cannotPick");
+        }
+    }
+    
+
+    IEnumerator cannotPick()
+    {
+        yield return new WaitForSeconds(0.2f);
+        canPick = true;
+
+    }
+
+
+    
+    public void OnApplicationQuit()
+    {
+        inventory.Container.Clear();
+
+        for (int i = 0; i < inventory.defaultContainer.Count; i++)
+        {
+            inventory.Container.Add(inventory.defaultContainer[i]);
+        }
+
+    }
+    
+    
+    
+
+
 }
