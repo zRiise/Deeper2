@@ -8,11 +8,14 @@ public class PauseMenu : MonoBehaviour
 {
     public static bool GameIsPaused = false;
     public GameObject pauseMenuUI;
+    public GameObject deathMenuUI;
+    public GameObject gameUI;
+    private bool isDead = false;
 
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Escape) && !isDead)
         {
             if (GameIsPaused)
             {
@@ -41,7 +44,7 @@ public class PauseMenu : MonoBehaviour
         pauseMenuUI.SetActive(true);
         Time.timeScale = 0f;
         GameIsPaused = true;
-        // hide cursor
+        // show cursor
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
@@ -57,4 +60,21 @@ public class PauseMenu : MonoBehaviour
         Debug.Log("Quit");
         Application.Quit();
     }
+
+    public void PlayAgain()
+    {
+        SceneManager.LoadScene(1);
+    }
+
+    public void DeathMenu()
+    {
+        isDead = true;
+        Time.timeScale = 0.5f;
+        deathMenuUI.SetActive(true);
+        gameUI.SetActive(false);
+        // show cursor
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+    }
+
 }

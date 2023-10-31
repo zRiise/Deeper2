@@ -38,6 +38,7 @@ public class PlayerControllerNew : MonoBehaviour
     public InventoryObject inventory;
     public DisplayInventory displayInventory;
     private bool canPick = true;
+    private PauseMenu pauseMenuUI;
     [SerializeField] private Animator showInventory;
 
     void Start()
@@ -46,6 +47,7 @@ public class PlayerControllerNew : MonoBehaviour
         audioSource = GetComponent<AudioSource>();
         gameManager = FindObjectOfType<GameManager>();
         ragdoll = GetComponent<Ragdoll>();
+        pauseMenuUI = FindObjectOfType<PauseMenu>();
     }
 
     void Update()
@@ -69,6 +71,7 @@ public class PlayerControllerNew : MonoBehaviour
             //transform.GetComponent<CapsuleCollider>().enabled = false;
             //avatar.GetComponent<CapsuleCollider>().enabled = false;
             transform.GetComponent<PlayerControllerNew>().enabled = false;
+            pauseMenuUI.DeathMenu();
         }
     }
 
