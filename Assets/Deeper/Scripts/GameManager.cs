@@ -10,11 +10,13 @@ public class GameManager : MonoBehaviour
     public bool isDead;
     private UIManager ui;
     
-    
+
+
     void Start()
     {
         Time.timeScale = 1f;
         // hide cursor
+
         Cursor.lockState = CursorLockMode.Locked;
 		Cursor.visible = false;
 

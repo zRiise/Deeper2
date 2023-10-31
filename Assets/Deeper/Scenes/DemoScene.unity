@@ -6666,6 +6666,9 @@ MonoBehaviour:
   stepsAudio: {fileID: 8300000, guid: 486c38a3275c34dbe8a46bcffacf15a9, type: 3}
   landingAudio: {fileID: 8300000, guid: 2f41852f7354942b99c79044f78fcb74, type: 3}
   jumpAudio: {fileID: 8300000, guid: ddfc3cb0961d24ceda0ca145d01ba08b, type: 3}
+  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
+  displayInventory: {fileID: 0}
+  showInventory: {fileID: 0}
 --- !u!82 &1156816713
 AudioSource:
   m_ObjectHideFlags: 0
