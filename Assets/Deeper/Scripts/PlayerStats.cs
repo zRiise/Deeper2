@@ -12,6 +12,7 @@ public class PlayerStats : CharacterStats
     private bool autoHeal = false;
     private Ragdoll ragdoll;
 
+
     //public SoundEffect healSound;
 
     public PlayerController playerController;
@@ -42,6 +43,8 @@ public class PlayerStats : CharacterStats
         transform.GetComponent<CapsuleCollider>().enabled = false;
         //avatar.GetComponent<CapsuleCollider>().enabled = false;
         transform.GetComponent<PlayerControllerNew>().enabled = false;
+
+
     }
 
     public override void CheckHealth()
