@@ -6,36 +6,42 @@ using UnityEngine.EventSystems;
 
 public class InventoryClicksManager : MonoBehaviour, IPointerClickHandler
 {
-    [SerializeField] private DisplayInventory displayInventory;
-    [SerializeField] private ShowDescription showDescription;
+    [SerializeField] private InventoryManager inventoryManager;
+
+    public int indexInventory;
+
     public void OnPointerClick(PointerEventData eventData) 
     {
         if(eventData.button == PointerEventData.InputButton.Left) 
         {
-            showDescription.UpdateIconFavorite();
+            inventoryManager.UpdateIconFavoriteItem(indexInventory);    
         }
         else if (eventData.button == PointerEventData.InputButton.Right)
         {
-            useItem(showDescription.indexInventory);
+            useItem(indexInventory);
         }
     }
 
-    private void useItem(int index)
+    public void useItem(int index)
     {
-        displayInventory.GetItem(index).useObject();
-        showDescription.inventory.DeleteItem(index, 1);
-        displayInventory.UpdateInventory();
+        inventoryManager.useItem(index);
+    }
 
-        if(index == displayInventory.indexFavoreItem)
-        {
-            displayInventory.UpdateIconFavoriteItem(displayInventory.indexFavoreItem);
-        }
-    }
-    private void Update()
+
+    public void HoverDetails()
     {
-        if (Input.GetKeyDown(KeyCode.Q))
-        {
-            useItem(displayInventory.indexFavoreItem);
-        }
+        inventoryManager.HoverDetails(indexInventory);
     }
+
+    public void HideDetails()
+    {
+        inventoryManager.HideDetails();
+    }
+
+    public void UpdateIconFavorite()
+    {
+        inventoryManager.UpdateIconFavoriteItem(indexInventory);
+    }
+
+
 }

@@ -314,7 +314,6 @@ GameObject:
   - component: {fileID: 25819762}
   - component: {fileID: 25819764}
   - component: {fileID: 25819763}
-  - component: {fileID: 25819766}
   - component: {fileID: 25819767}
   - component: {fileID: 25819765}
   m_Layer: 5
@@ -398,8 +397,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 25819766}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 25819767}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -414,8 +413,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 25819766}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 25819767}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -426,24 +425,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &25819766
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 25819761}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 3
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &25819767
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -456,8 +437,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 25819766}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 3
 --- !u!1 &26566076
 GameObject:
   m_ObjectHideFlags: 0
@@ -1394,7 +1375,6 @@ GameObject:
   - component: {fileID: 111039576}
   - component: {fileID: 111039578}
   - component: {fileID: 111039577}
-  - component: {fileID: 111039580}
   - component: {fileID: 111039581}
   - component: {fileID: 111039579}
   m_Layer: 5
@@ -1478,8 +1458,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 111039580}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 111039581}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -1494,8 +1474,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 111039580}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 111039581}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -1506,24 +1486,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &111039580
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 111039575}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 6
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &111039581
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1536,8 +1498,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 111039580}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 6
 --- !u!1 &115547699
 GameObject:
   m_ObjectHideFlags: 0
@@ -4478,7 +4440,6 @@ GameObject:
   - component: {fileID: 482674057}
   - component: {fileID: 482674059}
   - component: {fileID: 482674058}
-  - component: {fileID: 482674061}
   - component: {fileID: 482674062}
   - component: {fileID: 482674060}
   m_Layer: 5
@@ -4562,8 +4523,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 482674061}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 482674062}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -4578,8 +4539,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 482674061}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 482674062}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -4590,24 +4551,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &482674061
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 482674056}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 2
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &482674062
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4620,8 +4563,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 482674061}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 2
 --- !u!1 &490080961
 GameObject:
   m_ObjectHideFlags: 0
@@ -6796,7 +6739,6 @@ GameObject:
   - component: {fileID: 864775947}
   - component: {fileID: 864775949}
   - component: {fileID: 864775948}
-  - component: {fileID: 864775950}
   - component: {fileID: 864775952}
   - component: {fileID: 864775951}
   m_Layer: 5
@@ -6863,24 +6805,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 864775946}
   m_CullTransparentMesh: 1
---- !u!114 &864775950
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 864775946}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 1
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &864775951
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6898,8 +6822,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 864775950}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 864775952}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -6914,8 +6838,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 864775950}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 864775952}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -6938,8 +6862,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 864775950}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 1
 --- !u!4 &883068112 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7fd9120497cd4ce488445ffb421bdbb7, type: 3}
@@ -8785,7 +8709,7 @@ MonoBehaviour:
   landingAudio: {fileID: 8300000, guid: 2f41852f7354942b99c79044f78fcb74, type: 3}
   jumpAudio: {fileID: 8300000, guid: ddfc3cb0961d24ceda0ca145d01ba08b, type: 3}
   inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  displayInventory: {fileID: 1593479429}
+  inventoryManager: {fileID: 1593479429}
   showInventory: {fileID: 260117166}
 --- !u!82 &1156816713
 AudioSource:
@@ -9920,7 +9844,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1274759314}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.082018726, y: 0.000000004287102, z: -3.5281136e-10, w: 0.9966308}
+  m_LocalRotation: {x: 0.08201872, y: -0.000000004287102, z: 3.5281136e-10, w: 0.9966308}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -10008,7 +9932,6 @@ GameObject:
   - component: {fileID: 1299213587}
   - component: {fileID: 1299213589}
   - component: {fileID: 1299213588}
-  - component: {fileID: 1299213591}
   - component: {fileID: 1299213592}
   - component: {fileID: 1299213590}
   m_Layer: 5
@@ -10092,8 +10015,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 1299213591}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 1299213592}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -10108,8 +10031,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 1299213591}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 1299213592}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -10120,24 +10043,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &1299213591
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1299213586}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 5
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &1299213592
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10150,8 +10055,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 1299213591}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 5
 --- !u!1 &1302949458
 GameObject:
   m_ObjectHideFlags: 0
@@ -10614,6 +10519,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pauseMenuUI: {fileID: 1156023268}
+  deathMenuUI: {fileID: 0}
+  gameUI: {fileID: 0}
 --- !u!1 &1355337066
 GameObject:
   m_ObjectHideFlags: 0
@@ -12520,7 +12427,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   favoriteItem: {fileID: 164680845}
   textFavoriteItem: {fileID: 954616918}
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
   numberItems:
   - {fileID: 3379346770737332242}
   - {fileID: 39456406}
@@ -12543,6 +12449,10 @@ MonoBehaviour:
   - {fileID: 1744314112}
   - {fileID: 2016279034}
   - {fileID: 2131000769}
+  descriptionToDisplay: {fileID: 1158251399}
+  imageToDisplay: {fileID: 633083311}
+  imageDescription: {fileID: 400389610}
+  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
   indexFavoreItem: 0
 --- !u!1 &1611018912
 GameObject:
@@ -13074,7 +12984,6 @@ GameObject:
   - component: {fileID: 1744314111}
   - component: {fileID: 1744314113}
   - component: {fileID: 1744314112}
-  - component: {fileID: 1744314115}
   - component: {fileID: 1744314116}
   - component: {fileID: 1744314114}
   m_Layer: 5
@@ -13158,8 +13067,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 1744314115}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 1744314116}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -13174,8 +13083,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 1744314115}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 1744314116}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -13186,24 +13095,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &1744314115
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1744314110}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 7
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &1744314116
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13216,8 +13107,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 1744314115}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 7
 --- !u!1 &1747397451
 GameObject:
   m_ObjectHideFlags: 0
@@ -14925,7 +14816,6 @@ GameObject:
   - component: {fileID: 2016279033}
   - component: {fileID: 2016279035}
   - component: {fileID: 2016279034}
-  - component: {fileID: 2016279037}
   - component: {fileID: 2016279038}
   - component: {fileID: 2016279036}
   m_Layer: 5
@@ -15009,8 +14899,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 2016279037}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 2016279038}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -15025,8 +14915,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 2016279037}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 2016279038}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -15037,24 +14927,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &2016279037
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2016279032}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 8
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &2016279038
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15067,8 +14939,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 2016279037}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 8
 --- !u!1 &2038531564
 GameObject:
   m_ObjectHideFlags: 0
@@ -15354,7 +15226,6 @@ GameObject:
   - component: {fileID: 2131000768}
   - component: {fileID: 2131000770}
   - component: {fileID: 2131000769}
-  - component: {fileID: 2131000772}
   - component: {fileID: 2131000773}
   - component: {fileID: 2131000771}
   m_Layer: 5
@@ -15438,8 +15309,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 2131000772}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 2131000773}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -15454,8 +15325,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 2131000772}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 2131000773}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -15466,24 +15337,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &2131000772
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2131000767}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 9
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &2131000773
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15496,8 +15349,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 2131000772}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 9
 --- !u!1 &2135335318
 GameObject:
   m_ObjectHideFlags: 0
@@ -15509,7 +15362,6 @@ GameObject:
   - component: {fileID: 2135335319}
   - component: {fileID: 2135335321}
   - component: {fileID: 2135335320}
-  - component: {fileID: 2135335323}
   - component: {fileID: 2135335324}
   - component: {fileID: 2135335322}
   m_Layer: 5
@@ -15593,8 +15445,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 2135335323}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 2135335324}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -15609,8 +15461,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 2135335323}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 2135335324}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -15621,24 +15473,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &2135335323
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2135335318}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 4
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &2135335324
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15651,8 +15485,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 2135335323}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 4
 --- !u!1 &1233727343467775
 GameObject:
   m_ObjectHideFlags: 0
@@ -16817,7 +16651,6 @@ GameObject:
   - component: {fileID: 3428902116086932447}
   - component: {fileID: 3313244828722860668}
   - component: {fileID: 4665509910546903225}
-  - component: {fileID: 6237513293330299777}
   - component: {fileID: 6237513293330299778}
   - component: {fileID: 6237513293330299776}
   m_Layer: 5
@@ -16844,8 +16677,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 6237513293330299777}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 6237513293330299778}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HoverDetails
           m_Mode: 1
           m_Arguments:
@@ -16860,8 +16693,8 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 6237513293330299777}
-          m_TargetAssemblyTypeName: ShowDescription, Assembly-CSharp
+        - m_Target: {fileID: 6237513293330299778}
+          m_TargetAssemblyTypeName: InventoryClicksManager, Assembly-CSharp
           m_MethodName: HideDetails
           m_Mode: 1
           m_Arguments:
@@ -16872,24 +16705,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!114 &6237513293330299777
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6237513293330299775}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8834efed620e34488c1b8715326736f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
-  imageDescription: {fileID: 400389610}
-  indexInventory: 0
-  descriptionToDisplay: {fileID: 1158251399}
-  imageToDisplay: {fileID: 633083311}
-  displayInventory: {fileID: 1593479429}
 --- !u!114 &6237513293330299778
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16902,8 +16717,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3272253f265b864db1d3064712328b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  displayInventory: {fileID: 1593479429}
-  showDescription: {fileID: 6237513293330299777}
+  inventoryManager: {fileID: 1593479429}
+  indexInventory: 0
 --- !u!1 &6319012192931184026
 GameObject:
   m_ObjectHideFlags: 0

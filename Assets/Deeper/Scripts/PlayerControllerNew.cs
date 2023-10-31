@@ -36,7 +36,7 @@ public class PlayerControllerNew : MonoBehaviour
 
     private Ragdoll ragdoll;
     public InventoryObject inventory;
-    public DisplayInventory displayInventory;
+    public InventoryManager inventoryManager;
     private bool canPick = true;
     private PauseMenu pauseMenuUI;
     [SerializeField] private Animator showInventory;
@@ -99,6 +99,11 @@ public class PlayerControllerNew : MonoBehaviour
         {
             showInventory.SetTrigger("Show");
 
+        }
+
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+            inventoryManager.useItem(inventoryManager.indexFavoreItem);
         }
 
     }
@@ -208,7 +213,7 @@ public class PlayerControllerNew : MonoBehaviour
             {
                 canPick = false;
                 inventory.AddItem(other.GetComponent<Item>().item, 1);
-                displayInventory.UpdateInventory();
+                inventoryManager.UpdateInventory();
                 Destroy(other.gameObject);
                 StartCoroutine("cannotPick");
             }
@@ -225,7 +230,7 @@ public class PlayerControllerNew : MonoBehaviour
         {
             canPick = false;
             inventory.AddItem(item, 1);
-            displayInventory.UpdateInventory();
+            inventoryManager.UpdateInventory();
             StartCoroutine("cannotPick");
         }
     }

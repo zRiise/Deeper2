@@ -7,13 +7,18 @@ using UnityEngine;
 using UnityEngine.UI;
 using static UnityEditor.Progress;
 
-public class DisplayInventory : MonoBehaviour
+public class InventoryManager : MonoBehaviour
 {
     [SerializeField] private Image favoriteItem;
     [SerializeField] private TextMeshProUGUI textFavoriteItem;
-    [SerializeField] private InventoryObject inventory;
     [SerializeField] private List<TextMeshProUGUI> numberItems;
     [SerializeField] private List<Image> artworkImages;
+
+    [SerializeField] private TextMeshProUGUI descriptionToDisplay;
+    [SerializeField] private Image imageToDisplay;
+    [SerializeField] private Image imageDescription;
+
+    public InventoryObject inventory;
 
     public int indexFavoreItem;
 
@@ -56,5 +61,30 @@ public class DisplayInventory : MonoBehaviour
     {
         return inventory.Container[index].item;
     }
+
+    public void HoverDetails(int index)
+    {
+        descriptionToDisplay.text = inventory.Container[index].item.description;
+        imageToDisplay.sprite = inventory.Container[index].item.sprite;
+        imageDescription.rectTransform.localScale = Vector3.one;
+    }
+
+    public void HideDetails()
+    {
+        imageDescription.rectTransform.localScale = Vector3.zero;
+    }
+
+    public void useItem(int index)
+    {
+        GetItem(index).useObject();
+        inventory.DeleteItem(index, 1);
+        UpdateInventory();
+
+        if (index == indexFavoreItem)
+        {
+            UpdateIconFavoriteItem(indexFavoreItem);
+        }
+    }
+
 
 }
