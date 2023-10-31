@@ -73,7 +73,7 @@ public class GameManager : MonoBehaviour
     {
         coins = 0;
         
-        maxHealth = 10;
+        maxHealth = 100;
         health = maxHealth;
         ui.SetMaxHealth(maxHealth);
 

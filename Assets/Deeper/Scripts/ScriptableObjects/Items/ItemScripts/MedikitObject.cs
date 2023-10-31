@@ -5,7 +5,10 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "New Medikit Object", menuName = "Inventory System/Items/Medikit")]
 public class MedikitObject : ItemObject
 {
-    public int restoreHealthValue;
-    
+    public int restoreHealthValue = 50;
 
+    public override void useObject()
+    {
+        FindObjectOfType<GameManager>().Heal(restoreHealthValue);
+    }
 }

@@ -16,16 +16,26 @@ public class InventoryClicksManager : MonoBehaviour, IPointerClickHandler
         }
         else if (eventData.button == PointerEventData.InputButton.Right)
         {
-            showDescription.inventory.DeleteItem(showDescription.indexInventory, 1);
-            displayInventory.UpdateInventory();
-
-            if(showDescription.indexInventory == displayInventory.indexFavoreItem)
-            {
-                displayInventory.UpdateIconFavoriteItem(displayInventory.indexFavoreItem);
-            }
-
-            // use the item: here you will put the code of what the specific item does
+            useItem(showDescription.indexInventory);
         }
     }
-    
+
+    private void useItem(int index)
+    {
+        displayInventory.GetItem(index).useObject();
+        showDescription.inventory.DeleteItem(index, 1);
+        displayInventory.UpdateInventory();
+
+        if(index == displayInventory.indexFavoreItem)
+        {
+            displayInventory.UpdateIconFavoriteItem(displayInventory.indexFavoreItem);
+        }
+    }
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+            useItem(displayInventory.indexFavoreItem);
+        }
+    }
 }

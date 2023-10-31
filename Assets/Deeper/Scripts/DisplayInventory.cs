@@ -51,4 +51,10 @@ public class DisplayInventory : MonoBehaviour
         }
     }
 
+
+    public ItemObject GetItem(int index)
+    {
+        return inventory.Container[index].item;
+    }
+
 }
