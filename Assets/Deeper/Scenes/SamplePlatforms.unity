@@ -2075,7 +2075,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 595330090}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.09807245, y: -0.00000001712343, z: 0.0000000016874714, w: 0.9951793}
+  m_LocalRotation: {x: 0.09807245, y: 0.00000001712344, z: -0.0000000016874725, w: 0.9951793}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -2705,6 +2705,9 @@ MonoBehaviour:
   stepsAudio: {fileID: 8300000, guid: 486c38a3275c34dbe8a46bcffacf15a9, type: 3}
   landingAudio: {fileID: 8300000, guid: 2f41852f7354942b99c79044f78fcb74, type: 3}
   jumpAudio: {fileID: 8300000, guid: ddfc3cb0961d24ceda0ca145d01ba08b, type: 3}
+  inventory: {fileID: 11400000, guid: e7b00a9169327e94faf60d59fd4d578a, type: 2}
+  displayInventory: {fileID: 0}
+  showInventory: {fileID: 566602973}
 --- !u!1 &841362808
 GameObject:
   m_ObjectHideFlags: 0
@@ -5569,7 +5572,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1633974972}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.09807246, y: -0.00000003424687, z: 0.0000000033749445, w: 0.9951793}
+  m_LocalRotation: {x: 0.09807246, y: 0.00000003424687, z: -0.0000000033749445, w: 0.9951793}
   m_LocalPosition: {x: 7.68, y: 31.1, z: 68.2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -5736,6 +5739,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   maxHealth: 0
+  isDead: 0
 --- !u!4 &1711681779
 Transform:
   m_ObjectHideFlags: 0

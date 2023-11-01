@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Security.Cryptography;
 using UnityEditor.Animations;
 using UnityEngine;
 using UnityEngine.UI;
@@ -10,6 +11,11 @@ public class ChestBehaviour : MonoBehaviour
     [SerializeField] private Animator chestAnimation;
     [SerializeField] private GameObject popUp;
     private bool isTrigger, isOpened;
+
+    [SerializeField] private BandageObject bandageObject;
+    [SerializeField] private MedikitObject medikitObject;
+    [SerializeField] private PlayerControllerNew playerControllerNew;
+
 
 
     // Start is called before the first frame update
@@ -27,6 +33,15 @@ public class ChestBehaviour : MonoBehaviour
             chestAnimation.SetTrigger("OpeningCondition");
             popUp.SetActive(false);
             isOpened = true;
+            float a = UnityEngine.Random.Range(0f,1f);
+            if(a < 0.5f) 
+            {
+                playerControllerNew.OpenChest(bandageObject);
+            }
+            else
+            {
+                playerControllerNew.OpenChest(medikitObject);
+            }
         }
 
     }

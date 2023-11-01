@@ -11,6 +11,7 @@ public class UIManager : MonoBehaviour
     public Image healthFill;
 
     public TMP_Text coinText;
+    
 
     
     public void SetMaxHealth(int maxHealth)
