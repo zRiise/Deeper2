@@ -1,28 +1,23 @@
 using System;
 using System.Collections;
-using System.Collections.Generic;
-using System.Security.Cryptography;
-using UnityEditor.Animations;
 using UnityEngine;
-using UnityEngine.UI;
 
 public class ChestBehaviour : MonoBehaviour
 {
     [SerializeField] private Animator chestAnimation;
     [SerializeField] private GameObject popUp;
+    [SerializeField] private ParticleSystem particles;
     private bool isTrigger, isOpened;
 
-    [SerializeField] private BandageObject bandageObject;
-    [SerializeField] private MedikitObject medikitObject;
-    [SerializeField] private PlayerControllerNew playerControllerNew;
-
-
+    [SerializeField] private InventoryManager inventory;
+    [SerializeField] private Item item;
 
     // Start is called before the first frame update
     void Start()
     {
         isTrigger = false;
         isOpened = false;
+        particles.Stop();
     }
 
     // Update is called once per frame
@@ -33,15 +28,7 @@ public class ChestBehaviour : MonoBehaviour
             chestAnimation.SetTrigger("OpeningCondition");
             popUp.SetActive(false);
             isOpened = true;
-            float a = UnityEngine.Random.Range(0f,1f);
-            if(a < 0.5f) 
-            {
-                playerControllerNew.OpenChest(bandageObject);
-            }
-            else
-            {
-                playerControllerNew.OpenChest(medikitObject);
-            }
+            StartCoroutine(OpenDelay());
         }
 
     }
@@ -63,5 +50,12 @@ public class ChestBehaviour : MonoBehaviour
             isTrigger = false;
             chestAnimation.SetBool("IdleCondition", false);
         }
+    }
+
+    private IEnumerator OpenDelay()
+    {
+        yield return new WaitForSeconds(1.2f);
+        inventory.AddItem(item, 1);
+        particles.Play();
     }
 }

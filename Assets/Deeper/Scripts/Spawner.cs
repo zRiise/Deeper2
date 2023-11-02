@@ -34,7 +34,7 @@ public class Spawner : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (FindObjectOfType<PlayerControllerNew>().transform.position.y < 16f)
+        if (FindObjectOfType<PlayerController>().transform.position.y < 16f)
         {
             
             //if (Vector3.Distance(position, PlayerController.GetPlayerController().transform.position) < 10){

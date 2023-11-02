@@ -1,31 +1,21 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.AI;
 
 public class Ragdoll : MonoBehaviour
 {
-    public Rigidbody[] ragdollRigidbodies;
-    public CapsuleCollider[] ragdollCapsulecollider;
-    public Animator animator;
-    public PlayerControllerNew playerControllerNew;
+    private Rigidbody[] ragdollRigidbodies;
+    private CapsuleCollider[] ragdollCapsulecollider;
+    private Animator animator;
+    private PlayerController playerController;
 
-
-
-    // Start is called before the first frame update
     void Awake()
     {
         ragdollRigidbodies = GetComponentsInChildren<Rigidbody>();
         ragdollCapsulecollider = GetComponentsInChildren<CapsuleCollider>();
         animator = GetComponentInChildren<Animator>();
-        playerControllerNew = GetComponent<PlayerControllerNew>();
+        playerController = GetComponent<PlayerController>();
         DisableRagdoll();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-
     }
 
     public void DisableRagdoll()
@@ -42,7 +32,7 @@ public class Ragdoll : MonoBehaviour
         ragdollCapsulecollider[1].enabled = true;
 
         animator.enabled = true;
-        playerControllerNew.enabled = true;
+        playerController.enabled = true;
     }
 
     public void EnableRagdoll()
@@ -56,7 +46,7 @@ public class Ragdoll : MonoBehaviour
             capsulecollider.GetComponent<CapsuleCollider>().enabled = true;
         }
         animator.enabled = false;
-        playerControllerNew.enabled = false;
+        playerController.enabled = false;
     }
 
 }

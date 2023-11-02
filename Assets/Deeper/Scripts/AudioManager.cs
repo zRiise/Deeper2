@@ -14,12 +14,6 @@ public class AudioManager : MonoBehaviour
         }
     }
 
-
-    void Start()
-    {
-        Play("Music");
-    }
-
     // play the sound
     public void Play (string name)
     {

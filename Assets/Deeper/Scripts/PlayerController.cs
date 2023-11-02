@@ -1,231 +1,154 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel;
+using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.EventSystems;
+using static UnityEditor.Progress;
 
 public class PlayerController : MonoBehaviour
 {
-    [SerializeField] private float timer = 0;
-    [SerializeField] private float stepDelay = 0.2f;
-    [SerializeField] private static PlayerController instance;
-    [SerializeField] private static Rigidbody rigidbody;
-    [SerializeField] private Rigidbody rigidbodyCollider;
-    [SerializeField]
-    private Transform cameraTransform;
-    [SerializeField]
-    private CharacterController controller;
-    [SerializeField]
-    private Animator anim;
-    [SerializeField]
-    private Transform pivot;
-    [SerializeField]
-    private GameObject playerModel;
-    [SerializeField]
-    private float moveSpeed;
-    [SerializeField]
-    private float jumpForce;
-    [SerializeField]
-    private Vector3 moveDirection;
-    [SerializeField]
-    private float gravityScale;
-    [SerializeField]
-    private float rotateSpeed;
-    [SerializeField]
+    [SerializeField] private Transform cameraTransform;
+    [SerializeField] private CharacterController controller;
+    [SerializeField] private Animator anim;
+    [SerializeField] private GameObject playerModel;
+    [SerializeField] private float moveSpeed;
+    [SerializeField] private float jumpForce;
+    [SerializeField] private float jumpHorizontalSpeed;
+    [SerializeField] private float gravityScale;
+    [SerializeField] private float rotateSpeed;
+    [SerializeField] private float minFallDamage;
+    [SerializeField] private float fallDamageMultiplier;
+
     private float originalStepOffSet;
-    [SerializeField]
+    private float horizontalInput;
+    private float verticalInput;
+    private Vector3 moveDirection;
     private float ySpeed;
-    [SerializeField]
     private bool isJumping;
-    [SerializeField]
-    private bool isGrounded;
-    [SerializeField]
-    private float jumpHorizontalSpeed;
-    [SerializeField] private AudioClip steps;
-    [SerializeField] private AudioClip landing;
-    [SerializeField] private AudioClip jump;
-    [SerializeField] private AudioSource audioSource;
 
-    [SerializeField] private PlayerStats playerStats;
+    private GameManager gameManager;
+    private AudioManager audioManager;
+    
 
-    [SerializeField] private float heightDamage;
-    [SerializeField] private bool canTakeDamage;
-    [SerializeField] private CharacterStats characterStats;
-    [SerializeField] private bool movingOnPlatforms = false;
-
-
-
-
-
-    private void Awake()
-    {
-        audioSource = GetComponent<AudioSource>();
-    }
-
-    // Start is called before the first frame update
     void Start()
     {
-        rigidbody = GetComponent<Rigidbody>();
-        //controller = GetComponent<CharacterController>();
         originalStepOffSet = controller.stepOffset;
+
+        // get main components
+        audioManager = FindObjectOfType<AudioManager>();
+        gameManager = FindObjectOfType<GameManager>();
     }
 
-    // Update is called once per frame
     void Update()
     {
-        timer += Time.deltaTime;
-        float yStore = moveDirection.y;
-        moveDirection = (transform.forward * Input.GetAxisRaw("Vertical")) + (transform.right * Input.GetAxisRaw("Horizontal"));
-        moveDirection.Normalize();
-        moveDirection = moveDirection * moveSpeed;
-        moveDirection.y = yStore;
+        DetectInput();
 
-
-        ySpeed = ySpeed + (Physics.gravity.y * gravityScale * Time.deltaTime);
-
-
+        // fix controller stepOffset
         if (controller.isGrounded)
-        {
-            if (canTakeDamage)
-            {
-                heightDamage = heightDamage - controller.transform.position.y;
-                if (heightDamage > 10)
-                {
-                    Debug.Log("damage: " + heightDamage);
-                    characterStats.TakeDamage((int)heightDamage);
-                    
-                }
-                if (heightDamage > 0.22f || heightDamage < 0f)
-                {
-                    if (audioSource != null)
-                    {
-                        audioSource.PlayOneShot(landing);
-                    }
-                }
-
-                canTakeDamage = false;
-                
-
-            }
-
-
             controller.stepOffset = originalStepOffSet;
-            ySpeed = -0.5f;
-            anim.SetBool("isGrounded", true);
-            isGrounded = true;
-            anim.SetBool("isJumping", false);
-            isJumping = false;
-            anim.SetBool("isFalling", false);
-            /*if (audioSource != null)
-            {
-                audioSource.PlayOneShot(landing);
-            }*/
-            if (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.J))
-            {
-                ySpeed = jumpForce;
-                anim.SetBool("isJumping", true);
-                if (audioSource != null)
-                {
-                    audioSource.PlayOneShot(jump);
-                }
-                isJumping = true;
-            }
-        }
         else
-        {
-            if (!canTakeDamage)
-            {
-                heightDamage = controller.transform.position.y;
-                canTakeDamage = true;
-            }
-            
-
             controller.stepOffset = 0;
-            anim.SetBool("isGrounded", false);
-            isGrounded = false;
-            if ((isJumping && ySpeed < 0) || ySpeed > -1f)
-            {
-                anim.SetBool("isFalling", true);
-            }
-        }
+            
+        // set variable for animation
+        anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(verticalInput) + Mathf.Abs(horizontalInput)));
+    }
 
-        if (isGrounded == false)
+    void FixedUpdate()
+    {
+        MovePlayer();
+        OnLand();
+        AnimatePlayer();
+    }
+
+    private void DetectInput()
+    {
+        // get the input
+        horizontalInput = Input.GetAxisRaw("Horizontal");
+        verticalInput = Input.GetAxisRaw("Vertical");
+
+        // if player is on the ground and press Space
+        if(Input.GetKeyDown(KeyCode.Space) && controller.isGrounded)
         {
-            Vector3 velocity2 = moveDirection * jumpHorizontalSpeed;
-            velocity2.y = ySpeed;
-            controller.Move(velocity2 * Time.deltaTime);
+            Jump();
         }
+    }
+
+    private void MovePlayer()
+    {
+        // compute grounded movement
+        moveDirection = moveSpeed * (transform.forward * verticalInput + transform.right * horizontalInput).normalized;
+
+        // add vertical movement
+        moveDirection += new Vector3(0, ySpeed, 0);
+        
+        // add gravity (decrease ySpeed)
+        ySpeed += Physics.gravity.y * gravityScale * Time.deltaTime;
+
+        // speed change based on ground or mid air
+        if(controller.isGrounded) 
+            controller.Move(Time.deltaTime * moveDirection);
         else
-        {
-            Vector3 velocity = moveDirection;
-            velocity.y = ySpeed;
-            controller.Move(velocity * Time.deltaTime);
-        }
+            controller.Move(Time.deltaTime * jumpHorizontalSpeed * moveDirection);
 
-
-        if (Input.GetAxisRaw("Horizontal") != 0 || Input.GetAxisRaw("Vertical") != 0)
+        // add animation and rotation of the player
+        if(Mathf.Abs(moveDirection.x) >= 0.5f || Mathf.Abs(moveDirection.z) >= 0.5f)
         {
             anim.SetBool("isMoving", true);
             transform.rotation = Quaternion.Euler(0f, cameraTransform.rotation.eulerAngles.y, 0f);
             Quaternion newRotation = Quaternion.LookRotation(new Vector3(moveDirection.x, 0f, moveDirection.z));
             playerModel.transform.rotation = Quaternion.Slerp(playerModel.transform.rotation, newRotation, rotateSpeed * Time.deltaTime);
-            if (isGrounded)
-            {
-                if (timer > stepDelay && audioSource != null)
-                {
-                    audioSource.PlayOneShot(steps);
-                    timer = 0;
-                }
-            }
         }
         else
         {
             anim.SetBool("isMoving", false);
         }
-
-
-        anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(Input.GetAxisRaw("Vertical")) + Mathf.Abs(Input.GetAxisRaw("Horizontal"))));
-        
-        /*if (controller.isGrounded)
-        {
-            rigidbodyCollider = col.GetComponent<Rigidbody>();
-            Debug.Log("diomerda");
-            controller.Move(moveDirection += 5f * Time.deltaTime * Vector3.left);
-        }*/
-
-
-
     }
-    /*private void OnCollisionEnter(Collision other)
+
+    private void Jump()
     {
-        if (audioSource != null)
+        ySpeed = jumpForce;
+        anim.SetBool("isJumping", true);
+        audioManager.Play("Jump");
+        isJumping = true;
+    }
+
+    private void AnimatePlayer()
+    {
+        if(controller.isGrounded)
         {
-            audioSource.PlayOneShot(landing);
+            anim.SetBool("isGrounded", true);
+            anim.SetBool("isJumping", false);
+            anim.SetBool("isFalling", false);
         }
-    }*/
-    
-    public static Rigidbody GetPlayerController()
-    {
-        return rigidbody;
+        else
+        {
+            anim.SetBool("isGrounded", false);
+            anim.SetBool("isFalling", true);
+        }
     }
 
-    /*private void OnTriggerEnter(Collider col)
+    private void OnLand()
     {
-        rigidbodyCollider = col.GetComponent<Rigidbody>();
-        movingOnPlatforms = true;
-        //col.transform.SetParent(transform);
-    }*/
+        if(controller.isGrounded)
+        {
+            // if ySpeed is lower than -3f when on ground means that player lands
+            if (ySpeed < -3f)
+            {
+                audioManager.Play("Land");
 
-    /*private void OnCollisionEnter(Collision col)
-    {
-        rigidbodyCollider = col.collider.GetComponent<Rigidbody>();
-        movingOnPlatforms = true;
-        //col.collider.transform.SetParent(transform);
-    }*/
-    
-    /*private void OnCollisionExit(Collision col)
-    {
-        col.collider.transform.SetParent(transform);
-        movingOnPlatforms = false;
-    }*/
+                // compute fall damage based on ySpeed
+                float fallDamage = -(ySpeed * fallDamageMultiplier * 0.1f);       
+                if (fallDamage >= minFallDamage)
+                {
+                    gameManager.TakeDamage((int)fallDamage);
+                    Debug.Log("Damage: " + fallDamage);
+                }
+            }
+            
+            // when grounded ySpeed can't go lower than -0.5f
+            ySpeed = ySpeed > -0.5f ? ySpeed : -0.5f;       
+        }
+    }
+
 }

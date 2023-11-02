@@ -9,9 +9,31 @@ public class UIManager : MonoBehaviour
     public Slider healthBar;
     public Gradient healthGradient;
     public Image healthFill;
+    [SerializeField] private Animator showInventory;
 
-    public TMP_Text coinText;
+    private bool inventoryOpen = false;
     
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.I))
+        {
+            showInventory.SetTrigger("Show");
+
+            // cursor management
+            if (!inventoryOpen)
+            {
+                Cursor.lockState = CursorLockMode.None;
+                Cursor.visible = true;
+                inventoryOpen = true;
+            }
+            else
+            {
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
+                inventoryOpen = false;
+            }
+        }
+    }
 
     
     public void SetMaxHealth(int maxHealth)
@@ -27,8 +49,4 @@ public class UIManager : MonoBehaviour
         healthFill.color = healthGradient.Evaluate(healthBar.normalizedValue);
     }
 
-    public void UpdateCoinText(int coins)
-    {
-        coinText.text = coins.ToString();
-    }
 }

@@ -4,24 +4,30 @@ using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
-    private int coins;
     private int health;
     [SerializeField] private int maxHealth;
-    public bool isDead;
+    private bool isDead;
     private UIManager ui;
-    
-
-
+    private GameMenu gameMenu;
+    private Ragdoll ragdoll;
+    private AudioManager audioManager;
+   
     void Start()
     {
         Time.timeScale = 1f;
-        // hide cursor
 
+        // hide cursor
         Cursor.lockState = CursorLockMode.Locked;
 		Cursor.visible = false;
 
         // get components
         ui = FindObjectOfType<UIManager>();
+        gameMenu = FindObjectOfType<GameMenu>();
+        ragdoll = FindObjectOfType<Ragdoll>();
+        audioManager = FindObjectOfType<AudioManager>();
+
+        // play music from audio manager
+        audioManager.Play("GameMusic");
 
         // initialization
         InitVariables();
@@ -37,12 +43,6 @@ public class GameManager : MonoBehaviour
         // test
         if(Input.GetKeyDown(KeyCode.H))
             Heal(20);
-    }
-
-    public void AddCoin() 
-    {
-        coins++;
-        ui.UpdateCoinText(coins);
     }
 
     public void TakeDamage(int damage)
@@ -67,12 +67,12 @@ public class GameManager : MonoBehaviour
     {
         Debug.Log("Sorry, I'm dead");
         isDead = true;
+        ragdoll.EnableRagdoll();
+        gameMenu.DeathMenu();
     }
 
     private void InitVariables()
     {
-        coins = 0;
-        
         maxHealth = 100;
         health = maxHealth;
         ui.SetMaxHealth(maxHealth);
