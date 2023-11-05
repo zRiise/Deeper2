@@ -121,22 +121,47 @@ CJ: The Protagonist of this game who is a brave street boy that has decided to f
 [LIST ALL THE MEDIA REQUIRED: interfaces, environment, characters, animations, music and sound effects]
 
 ### Tasks & schedules
-1. Level design (Hanya & Smus)
-2. Inventory + storing chests items + UI (Davide) --> drop down menu to visualize all your stored items
-3. Items [functionality] (Riise & Zanna)
-4. Assets and animations (Hanya)
-5. Sounds and music (Zanna)
-6. Settings menu [add controls view] (Riise)
-7. Platforms [spawn and movements] (Smus)
-8. Rendering distance, chunk concept (Zanna)
-9. Item striking distance, feather falling (?)...
+1. Level design (Hanya & Smus) [COMPLETED]
+2. Inventory + storing chests items + UI (Davide) --> drop down menu to visualize all your stored items [COMPLETED]
+3. Items [functionality] (Riise & Zanna) [IN PROGRESS]
+4. Assets and animations (Hanya) [IN PROGRESS]
+5. Sounds and music management (Zanna) [COMPLETED]
+6. Settings menu [add controls view] (Riise) [IN PROGRESS]
+7. Platforms [spawn and movements] (Smus) [COMPLETED]
+8. Rendering distance, chunk concept (Zanna) [COMPLETED]
+9. Item striking distance, feather falling (Riise) [IN PROGRESS]
+10. First layer of the map (Hanya) [IN PROGRESS]
+11. Second layer of the map (Smus) [IN PROGRESS]
+12. Third layer of the map (Zanna) [IN PROGRESS]
+13. Moving and timing platforms (Davide) [IN PROGRESS]
+14. UI design (Hanya) [IN PROGRESS]
+15. Game Story (Hanya, Zanna) [IN PROGRESS]
+16. Fill GDD with more info (ALL) [IN PROGRESS]
 
 
 ### Deadlines
 Tuesday, 7th november
-* Completed:
+* To complete:
   * 2, 5, 6, 8
-* As much as possible (80%):
+* As much as possible (aiming to 80%):
   * 1, 3, 7
 * On occurence:
-  * 4 
+  * 4
+ 
+Tuesday 14th november
+* To complete:
+  * 6, 9, 13
+* As much as possible (aiming to 80%):
+  * 3, 10, 11, 12
+* On occurence:
+  * 4, 16
+
+Tuesday 28th november
+* To complete:
+  * 3, 10, 11, 12
+* As much as possible (aiming to 80%):
+  * 14, 15
+* On occurence:
+  * 4, 16
+
+Future deadlines will be defined based on what we have achieved!
