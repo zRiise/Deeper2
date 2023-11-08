@@ -58,10 +58,11 @@ For the main map of the first game mode there are 3 types of difficulty:
 ### Items
 On some platforms you can find chests with a random item inside that can be very useful in the game. <ins>Chests are shining and visible from distance<ins> so you can choose your path based on reaching them.
 Inside a chest you can find these types of items:
-* <ins>Bandages<ins>: heal a quarter of life (common)
-* <ins>Medikit<ins>: heal half of life (uncommon)
-* <ins>Grapple<ins>: you can move on a platform without taking damage, you can choose to go up or down but within a specific range of distance (rare)
-* <ins>Checkpoint<ins>: you can set a checkpoint for only one death (super rare)
+* Bandages: heal a quarter of life (common)
+* Medikit: heal half of life (uncommon)
+* Gravity Potion: for a limited amount of time gravity scale is decreased (rare)
+* Checkpoint: you can set a checkpoint for only one death (super rare)
+* Feather Falling: you can prevent a part (20%) of falling damage (rare)
 
 ### Levels
 [TODO]
