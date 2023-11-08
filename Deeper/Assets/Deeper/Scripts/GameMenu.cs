@@ -9,6 +9,7 @@ public class GameMenu : MonoBehaviour
     private bool GameIsPaused = false;
     [SerializeField] private GameObject pauseMenuUI;
     [SerializeField] private GameObject deathMenuUI;
+    [SerializeField] private GameObject settingsMenuUI;
     [SerializeField] private GameObject gameUI;
     private bool isDead = false;
 
@@ -31,6 +32,7 @@ public class GameMenu : MonoBehaviour
     public void Resume()
     {
         pauseMenuUI.SetActive(false);
+        settingsMenuUI.SetActive(false);
         Time.timeScale = 1f;
         GameIsPaused = false;
         // hide cursor
