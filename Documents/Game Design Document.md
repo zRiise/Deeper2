@@ -95,7 +95,7 @@ CJ doesn't believe in these stories and is convinced that the explorers never re
 [TODO]
 
 ### Narrative devices
-[TODO]
+Several backpacks and diaries written by other explorers can be found in different points of the map and tell different stories that describe the truth of the abyss.
 
 ### Subplots
 [TODO]
@@ -111,9 +111,10 @@ CJ: The Protagonist of this game who is a brave street boy that has decided to f
 [TODO]
 
 ## World
+We consider only the world of the main level because the map of the <ins>tutorial level is a simple temple and the map of the endless mode is set in the space<ins>.
 
 ### Overview
-[TODO]
+The world of the main level is composed by a huge abyss that starts with a realistic scenario and becomes more fantasy as you go deeper. In particular the abyss is divided in 4 layers which represent also different levels of difficulty: the first layer is at the start of the map, on the surface, and has the most realistic part of the map. The second layer starts adding fantasy features such as floating platforms, while the others below add different behaviours to the platform (for example they can move). The map presents different path that can be crossed and different unique locations that can be reached.
 
 ### Main Features
 [TODO]
