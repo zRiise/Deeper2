@@ -56,12 +56,12 @@ For the main map of the first game mode there are 3 types of difficulty:
 * Hard: no starting help + smaller amount of time than "Normal" difficulty to complete the map
 
 ### Items
-On some platforms you can find chests with a random item inside that can be very useful in the game. Chests are shining and visible from distance so you can choose your path based on reaching them.
+On some platforms you can find chests with a random item inside that can be very useful in the game. <ins>Chests are shining and visible from distance<ins> so you can choose your path based on reaching them.
 Inside a chest you can find these types of items:
-* Bandages: heal a quarter of life (common)
-* Medikit: heal half of life (uncommon)
-* Grapple: you can move on a platform without taking damage, you can choose to go up or down but within a specific range of distance (rare)
-* Checkpoint: you can set a checkpoint for only one death (super rare)
+* <ins>Bandages<ins>: heal a quarter of life (common)
+* <ins>Medikit<ins>: heal half of life (uncommon)
+* <ins>Grapple<ins>: you can move on a platform without taking damage, you can choose to go up or down but within a specific range of distance (rare)
+* <ins>Checkpoint<ins>: you can set a checkpoint for only one death (super rare)
 
 ### Levels
 [TODO]
@@ -72,12 +72,24 @@ Inside a chest you can find these types of items:
 [FLOWCHART SHOWING ALL THE AREAS AND SCREENS NEEDED]
 
 ### Controls
-[TODO]
+Actions | Primary key | Secondary key
+:-: | :-: | :-:
+Move Up | W | &#8593;
+Move Down | S | &#8595;
+Move Right | D | &#8594;
+Move Left | A | &#8592;
+Look | Mouse
+Jump | Space | 
+Interact | E |
+Inventory | I |
+Use Item | Left Mouse Button |
 
 ## Story
 
 ### Synopsis
-[TODO]
+CJ is an ordinary suburban guy hungry for adventure and riches. One day he learns of the existence in the world of
+a huge hole in the ground of unknown depth. Legends say that at the bottom of this abyss there is the greatest treasure that man could want, however no explorer has ever returned to the surface and for this reason it is said that the abyss is a magical and dangerous place from which to stay far.
+CJ doesn't believe in these stories and is convinced that the explorers never returned home because what they found at the bottom was so priceless that they never wanted to return home. So the guy decides to venture into the abyss but what awaits him is very different from what he imagined. 
 
 ### Backstory
 [TODO]
