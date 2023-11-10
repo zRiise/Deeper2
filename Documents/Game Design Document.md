@@ -58,10 +58,11 @@ For the main map of the first game mode there are 3 types of difficulty:
 ### Items
 On some platforms you can find chests with a random item inside that can be very useful in the game. <ins>Chests are shining and visible from distance<ins> so you can choose your path based on reaching them.
 Inside a chest you can find these types of items:
-* <ins>Bandages<ins>: heal a quarter of life (common)
-* <ins>Medikit<ins>: heal half of life (uncommon)
-* <ins>Grapple<ins>: you can move on a platform without taking damage, you can choose to go up or down but within a specific range of distance (rare)
-* <ins>Checkpoint<ins>: you can set a checkpoint for only one death (super rare)
+* Bandages: heal a quarter of life (common)
+* Medikit: heal half of life (uncommon)
+* Gravity Potion: for a limited amount of time gravity scale is decreased (rare)
+* Checkpoint: you can set a checkpoint for only one death (super rare)
+* Feather Falling: you can prevent a part (20%) of falling damage (rare)
 
 ### Levels
 [TODO]
@@ -95,7 +96,7 @@ CJ doesn't believe in these stories and is convinced that the explorers never re
 [TODO]
 
 ### Narrative devices
-[TODO]
+Several backpacks and diaries written by other explorers can be found in different points of the map and tell different stories that describe the truth of the abyss.
 
 ### Subplots
 [TODO]
@@ -111,9 +112,10 @@ CJ: The Protagonist of this game who is a brave street boy that has decided to f
 [TODO]
 
 ## World
+We consider only the world of the main level because the map of the <ins>tutorial level is a simple temple and the map of the endless mode is set in the space<ins>.
 
 ### Overview
-[TODO]
+The world of the main level is composed by a huge abyss that starts with a realistic scenario and becomes more fantasy as you go deeper. In particular the abyss is divided in 4 layers which represent also different levels of difficulty: the first layer is at the start of the map, on the surface, and has the most realistic part of the map. The second layer starts adding fantasy features such as floating platforms, while the others below add different behaviours to the platform (for example they can move). The map presents different path that can be crossed and different unique locations that can be reached.
 
 ### Main Features
 [TODO]
