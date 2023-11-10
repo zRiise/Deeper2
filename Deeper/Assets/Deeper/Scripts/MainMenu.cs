@@ -19,7 +19,7 @@ public class MainMenu : MonoBehaviour
     {
         // set the volume slider to the last volume value
         if (!PlayerPrefs.HasKey("musicVolume"))
-            PlayerPrefs.SetFloat("musicVolume", 100);
+            PlayerPrefs.SetFloat("musicVolume", 80);
         volumeSlider.value = PlayerPrefs.GetFloat("musicVolume");
 
         // set the graphics level to the last graphics value
