@@ -7889,6 +7889,7 @@ MonoBehaviour:
   anim: {fileID: 937041073}
   playerModel: {fileID: 937041070}
   moveSpeed: 7
+  sprintMultiplier: 1.5
   jumpForce: 20
   jumpHorizontalSpeed: 1
   gravityScale: 7
