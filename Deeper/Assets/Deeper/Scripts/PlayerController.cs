@@ -1,40 +1,39 @@
 using System;
-using System.Collections;
-using System.Collections.Generic;
-using System.ComponentModel;
-using Unity.VisualScripting;
 using UnityEngine;
-using static UnityEditor.Progress;
 
 public class PlayerController : MonoBehaviour
 {
-    [SerializeField] private Transform cameraTransform;
-    [SerializeField] private CharacterController controller;
-    [SerializeField] private Animator anim;
-    [SerializeField] private GameObject playerModel;
+    [Header("Movement parameters")]
     [SerializeField] private float moveSpeed;
+    [SerializeField] private float sprintMultiplier;
     [SerializeField] private float jumpForce;
     [SerializeField] private float jumpHorizontalSpeed;
     [SerializeField] private float gravityScale;
     [SerializeField] private float rotateSpeed;
     [SerializeField] private float minFallDamage;
     [SerializeField] private float fallDamageMultiplier;
+    [SerializeField] private float groundCheckHeight;
 
-    private float originalStepOffSet;
+    [Header("Components")]
+    [SerializeField] private Transform cameraTransform;
+    [SerializeField] private CharacterController controller;
+    [SerializeField] private Animator anim;
+    [SerializeField] private GameObject playerModel;
+    [SerializeField] private Transform groundCheck;
+    [SerializeField] private LayerMask groundMask;
+
     private float horizontalInput;
     private float verticalInput;
     private Vector3 moveDirection;
     private float ySpeed;
-    private bool isJumping;
+    private float sprint;
+    private bool isGrounded;
 
     private GameManager gameManager;
     private AudioManager audioManager;
-    
 
     void Start()
     {
-        originalStepOffSet = controller.stepOffset;
-
         // get main components
         audioManager = FindObjectOfType<AudioManager>();
         gameManager = FindObjectOfType<GameManager>();
@@ -43,15 +42,7 @@ public class PlayerController : MonoBehaviour
     void Update()
     {
         DetectInput();
-
-        // fix controller stepOffset
-        if (controller.isGrounded)
-            controller.stepOffset = originalStepOffSet;
-        else
-            controller.stepOffset = 0;
-            
-        // set variable for animation
-        anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(verticalInput) + Mathf.Abs(horizontalInput)));
+        CheckGround();
     }
 
     void FixedUpdate()
@@ -68,16 +59,26 @@ public class PlayerController : MonoBehaviour
         verticalInput = Input.GetAxisRaw("Vertical");
 
         // if player is on the ground and press Space
-        if(Input.GetKeyDown(KeyCode.Space) && controller.isGrounded)
+        if(Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
             Jump();
+        }
+
+        // sprint command
+        if(Input.GetKey(KeyCode.LeftShift))
+        {
+            sprint = sprintMultiplier;
+        }
+        else
+        {
+            sprint = 1f;
         }
     }
 
     private void MovePlayer()
     {
         // compute grounded movement
-        moveDirection = moveSpeed * (transform.forward * verticalInput + transform.right * horizontalInput).normalized;
+        moveDirection = sprint * moveSpeed * (transform.forward * verticalInput + transform.right * horizontalInput).normalized;
 
         // add vertical movement
         moveDirection += new Vector3(0, ySpeed, 0);
@@ -110,7 +111,6 @@ public class PlayerController : MonoBehaviour
         ySpeed = jumpForce;
         anim.SetBool("isJumping", true);
         audioManager.Play("Jump");
-        isJumping = true;
     }
 
     private void AnimatePlayer()
@@ -126,6 +126,9 @@ public class PlayerController : MonoBehaviour
             anim.SetBool("isGrounded", false);
             anim.SetBool("isFalling", true);
         }
+
+        // set variable for animation
+        anim.SetFloat("Speed", Mathf.Clamp01(Mathf.Abs(verticalInput) + Mathf.Abs(horizontalInput)));
     }
 
     private void OnLand()
@@ -138,7 +141,7 @@ public class PlayerController : MonoBehaviour
                 audioManager.Play("Land");
 
                 // compute fall damage based on ySpeed
-                float fallDamage = -(ySpeed * fallDamageMultiplier * 0.1f);       
+                float fallDamage = MathF.Pow(ySpeed, 2) * fallDamageMultiplier * 0.003f;       
                 if (fallDamage >= minFallDamage)
                 {
                     gameManager.TakeDamage((int)fallDamage);
@@ -149,6 +152,12 @@ public class PlayerController : MonoBehaviour
             // when grounded ySpeed can't go lower than -0.5f
             ySpeed = ySpeed > -0.5f ? ySpeed : -0.5f;       
         }
+    }
+
+    private void CheckGround()
+    {
+        Vector3 height = groundCheck.position + new Vector3(0, groundCheckHeight);
+        isGrounded = Physics.CheckCapsule(groundCheck.position, height, controller.radius, groundMask);
     }
 
 }

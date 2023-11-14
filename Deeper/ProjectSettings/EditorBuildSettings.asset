@@ -14,4 +14,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Deeper/Scenes/SamplePlatforms.unity
     guid: 52bae32da83f27a4c9111ea9424c06a1
+  - enabled: 1
+    path: Assets/Deeper/Scenes/SecondLayer.unity
+    guid: 9856aad114c353347a4f5ac408744e98
   m_configObjects: {}
