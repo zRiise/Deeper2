@@ -76,7 +76,6 @@ public class GameManager : MonoBehaviour
 
     private void InitVariables()
     {
-        maxHealth = 100;
         health = maxHealth;
         ui.SetMaxHealth(maxHealth);
 

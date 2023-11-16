@@ -1983,17 +1983,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c16b5b0d26c772e4ab052c1c6d20df3a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cameraTransform: {fileID: 1633974975}
-  controller: {fileID: 839825122}
-  anim: {fileID: 566602973}
-  playerModel: {fileID: 566602970}
   moveSpeed: 7
+  sprintMultiplier: 0
   jumpForce: 20
   jumpHorizontalSpeed: 1
   gravityScale: 7
   rotateSpeed: 10
   minFallDamage: 5
   fallDamageMultiplier: 2
+  groundCheckHeight: 0
+  cameraTransform: {fileID: 1633974975}
+  controller: {fileID: 839825122}
+  anim: {fileID: 566602973}
+  playerModel: {fileID: 566602970}
+  groundCheck: {fileID: 0}
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1 &841362808
 GameObject:
   m_ObjectHideFlags: 0
@@ -4394,7 +4400,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6e1693c0677c8647b104c727bf49fc1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHealth: 0
+  maxHealth: 100
 --- !u!4 &1711681779
 Transform:
   m_ObjectHideFlags: 0
