@@ -160,4 +160,12 @@ public class PlayerController : MonoBehaviour
         isGrounded = Physics.CheckCapsule(groundCheck.position, height, controller.radius, groundMask);
     }
 
+    private void OnTriggerEnter(Collider col)
+    {
+        if (col.CompareTag("Lava"))
+        {
+            gameManager.TakeDamage(101);
+        }
+    }
+    
 }
