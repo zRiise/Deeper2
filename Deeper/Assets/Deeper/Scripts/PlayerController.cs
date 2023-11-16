@@ -200,4 +200,12 @@ public class PlayerController : MonoBehaviour
         isSliding = false;
     }
 
+    private void OnTriggerEnter(Collider col)
+    {
+        if (col.CompareTag("Lava"))
+        {
+            gameManager.TakeDamage(101);
+        }
+    }
+    
 }
