@@ -6,7 +6,6 @@ public class GameManager : MonoBehaviour
 {
     private int health;
     [SerializeField] private int maxHealth;
-    private bool isDead;
     private UIManager ui;
     private GameMenu gameMenu;
     private Ragdoll ragdoll;
@@ -69,7 +68,6 @@ public class GameManager : MonoBehaviour
     private void Die()
     {
         Debug.Log("Sorry, I'm dead");
-        isDead = true;
         ragdoll.EnableRagdoll();
         gameMenu.DeathMenu();
     }
@@ -78,7 +76,5 @@ public class GameManager : MonoBehaviour
     {
         health = maxHealth;
         ui.SetMaxHealth(maxHealth);
-
-        isDead = false;
     }
 }
