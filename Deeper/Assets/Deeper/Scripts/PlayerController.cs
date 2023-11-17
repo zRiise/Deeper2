@@ -28,6 +28,8 @@ public class PlayerController : MonoBehaviour
     private float ySpeed;
     private float sprint;
     private bool isGrounded;
+    private bool isSliding;
+    private Vector3 slopeSlideVelocity;
 
     private GameManager gameManager;
     private AudioManager audioManager;
@@ -59,7 +61,7 @@ public class PlayerController : MonoBehaviour
         verticalInput = Input.GetAxisRaw("Vertical");
 
         // if player is on the ground and press Space
-        if(Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        if(Input.GetKeyDown(KeyCode.Space) && isGrounded && !isSliding)
         {
             Jump();
         }
@@ -68,10 +70,12 @@ public class PlayerController : MonoBehaviour
         if(Input.GetKey(KeyCode.LeftShift))
         {
             sprint = sprintMultiplier;
+            anim.SetBool("isRunning", true);
         }
         else
         {
             sprint = 1f;
+            anim.SetBool("isRunning", false);
         }
     }
 
@@ -86,24 +90,39 @@ public class PlayerController : MonoBehaviour
         // add gravity (decrease ySpeed)
         ySpeed += Physics.gravity.y * gravityScale * Time.deltaTime;
 
-        // speed change based on ground or mid air
-        if(controller.isGrounded) 
-            controller.Move(Time.deltaTime * moveDirection);
-        else
-            controller.Move(Time.deltaTime * jumpHorizontalSpeed * moveDirection);
+        // set a slope slide velocity if the character is on a sloped surface
+        SetSlopeSlideVelocity();
 
-        // add animation and rotation of the player
-        if(Mathf.Abs(moveDirection.x) >= 0.5f || Mathf.Abs(moveDirection.z) >= 0.5f)
+        // if character is sliding on a sloped surface it can't move
+        if (isSliding)
         {
-            anim.SetBool("isMoving", true);
-            transform.rotation = Quaternion.Euler(0f, cameraTransform.rotation.eulerAngles.y, 0f);
-            Quaternion newRotation = Quaternion.LookRotation(new Vector3(moveDirection.x, 0f, moveDirection.z));
-            playerModel.transform.rotation = Quaternion.Slerp(playerModel.transform.rotation, newRotation, rotateSpeed * Time.deltaTime);
+            // move the character based on the slope slide angle
+            Vector3 velocity = slopeSlideVelocity;
+            velocity.y = ySpeed;
+            controller.Move(Time.deltaTime * velocity);
         }
         else
         {
-            anim.SetBool("isMoving", false);
+            // speed changes based on ground or mid air
+            if(controller.isGrounded) 
+                controller.Move(Time.deltaTime * moveDirection);
+            else
+                controller.Move(Time.deltaTime * jumpHorizontalSpeed * moveDirection);
+
+            // add animation and rotation of the player
+            if(Mathf.Abs(moveDirection.x) >= 0.5f || Mathf.Abs(moveDirection.z) >= 0.5f)
+            {
+                anim.SetBool("isMoving", true);
+                transform.rotation = Quaternion.Euler(0f, cameraTransform.rotation.eulerAngles.y, 0f);
+                Quaternion newRotation = Quaternion.LookRotation(new Vector3(moveDirection.x, 0f, moveDirection.z));
+                playerModel.transform.rotation = Quaternion.Slerp(playerModel.transform.rotation, newRotation, rotateSpeed * Time.deltaTime);
+            }
+            else
+            {
+                anim.SetBool("isMoving", false);
+            }
         }
+
     }
 
     private void Jump()
@@ -133,7 +152,7 @@ public class PlayerController : MonoBehaviour
 
     private void OnLand()
     {
-        if(controller.isGrounded)
+        if(controller.isGrounded && !isSliding)
         {
             // if ySpeed is lower than -3f when on ground means that player lands
             if (ySpeed < -3f)
@@ -150,7 +169,8 @@ public class PlayerController : MonoBehaviour
             }
             
             // when grounded ySpeed can't go lower than -0.5f
-            ySpeed = ySpeed > -0.5f ? ySpeed : -0.5f;       
+            if (!isSliding)
+                ySpeed = ySpeed > -0.5f ? ySpeed : -0.5f;       
         }
     }
 
@@ -158,6 +178,28 @@ public class PlayerController : MonoBehaviour
     {
         Vector3 height = groundCheck.position + new Vector3(0, groundCheckHeight);
         isGrounded = Physics.CheckCapsule(groundCheck.position, height, controller.radius, groundMask);
+    }
+
+    // function to avoid climbing on sloped walls
+    private void SetSlopeSlideVelocity()
+    {
+        // if a collision is detected
+        if (Physics.Raycast(transform.position + Vector3.up, Vector3.down, out RaycastHit hitInfo, 2.5f) && hitInfo.collider.CompareTag("Wall"))
+        {
+            // take the angle of the collided object
+            float angle = Vector3.Angle(hitInfo.normal, Vector3.up);
+            if (angle >= controller.slopeLimit)
+            {
+                // compute the slope slide velocity based on the angle of the sloped surface
+                slopeSlideVelocity = Vector3.ProjectOnPlane(new Vector3(0, ySpeed, 0), hitInfo.normal);
+                isSliding = true;
+                return;
+            }
+        }
+
+        // if there isn't a sloped surface the slopeSlideVelocity is zero
+        slopeSlideVelocity = Vector3.zero;
+        isSliding = false;
     }
 
     private void OnTriggerEnter(Collider col)

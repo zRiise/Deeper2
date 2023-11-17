@@ -13,7 +13,7 @@ public class InventoryManager : MonoBehaviour
     [SerializeField] private Image favoriteItem;
     [SerializeField] private TextMeshProUGUI textFavoriteItem;
     [SerializeField] private TextMeshProUGUI descriptionToDisplay;
-    [SerializeField] private Image imageToDisplay;
+    [SerializeField] private TextMeshProUGUI titleToDisplay;
     [SerializeField] private GameObject imageDescription;
 
     private int indexFavoriteItem = -1;
@@ -113,7 +113,7 @@ public class InventoryManager : MonoBehaviour
     public void HoverDetails(int index)
     {
         descriptionToDisplay.text = inventoryList[index].GetItem().GetDescription();
-        imageToDisplay.sprite = inventoryList[index].GetItem().GetSprite();
+        titleToDisplay.text = inventoryList[index].GetItem().GetType().ToString();
         imageDescription.SetActive(true);
     }
 
