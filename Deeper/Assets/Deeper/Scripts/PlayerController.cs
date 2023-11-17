@@ -70,10 +70,12 @@ public class PlayerController : MonoBehaviour
         if(Input.GetKey(KeyCode.LeftShift))
         {
             sprint = sprintMultiplier;
+            anim.SetBool("isRunning", true);
         }
         else
         {
             sprint = 1f;
+            anim.SetBool("isRunning", false);
         }
     }
 
