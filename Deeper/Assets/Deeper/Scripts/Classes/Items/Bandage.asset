@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5dde3b9d2216f2a4496620ae676d4ac7, type: 3}
   m_Name: Bandage
   m_EditorClassIdentifier: 
-  sprite: {fileID: 21300000, guid: 75dc0a7549e89ae4e8e1a0e8e9aac4b4, type: 3}
+  sprite: {fileID: 21300000, guid: 7af458f336f2f4e49a188e0a6f9753b7, type: 3}
   type: 0
   description: Heal a quarter of life (common)
