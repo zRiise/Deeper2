@@ -61,13 +61,13 @@ public class PlayerController : MonoBehaviour
         verticalInput = Input.GetAxisRaw("Vertical");
 
         // if player is on the ground and press Space
-        if(Input.GetKeyDown(KeyCode.Space) && isGrounded && !isSliding)
+        if(Input.GetButtonDown("Jump") && isGrounded && !isSliding)
         {
             Jump();
         }
 
         // sprint command
-        if(Input.GetKey(KeyCode.LeftShift))
+        if(Input.GetButton("Sprint"))
         {
             sprint = sprintMultiplier;
             anim.SetBool("isRunning", true);
@@ -125,7 +125,7 @@ public class PlayerController : MonoBehaviour
 
     }
 
-    private void Jump()
+    public void Jump()
     {
         ySpeed = jumpForce;
         anim.SetBool("isJumping", true);
