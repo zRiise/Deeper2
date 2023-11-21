@@ -57,6 +57,8 @@ public class MainMenu : MonoBehaviour
     }
 
     public void SetVolume(float volume) {
+        if (volume <= -40f)
+            volume = -80f;
 		audioMixer.SetFloat("volume", volume);
         PlayerPrefs.SetFloat("musicVolume", volume);
 	}

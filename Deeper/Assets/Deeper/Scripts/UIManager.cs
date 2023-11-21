@@ -15,7 +15,7 @@ public class UIManager : MonoBehaviour
     
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.I))
+        if (Input.GetButtonDown("Inventory"))
         {
             showInventory.SetTrigger("Show");
 

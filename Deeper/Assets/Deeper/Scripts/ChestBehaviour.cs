@@ -23,7 +23,7 @@ public class ChestBehaviour : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E) && isTrigger)
+        if (Input.GetButtonDown("Interact") && isTrigger)
         {
             chestAnimation.SetTrigger("OpeningCondition");
             popUp.SetActive(false);
