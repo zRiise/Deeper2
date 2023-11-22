@@ -157,7 +157,7 @@ The world of the main level is composed by a huge abyss that starts with a reali
 20. Improve chests (overlay meassages) [IN PROGRESS]
 21. Add proper musics and sounds [IN PROGRESS]
 22. Create an image to show a basic tutorial (Hanya) [IN PROGRESS]
-23.  
+23. Adjust third persona camera [IN PROGRESS]
 
 
 ### Deadlines
@@ -187,7 +187,7 @@ Tuesday 28th november
 
 Tuesday 5th december
 * To complete:
-  * 9, 15, 20, 21, 22
+  * 9, 15, 20, 21, 22, 23
 * As much as possible (aiming to 80%):
   * ...
 * On occurence:
