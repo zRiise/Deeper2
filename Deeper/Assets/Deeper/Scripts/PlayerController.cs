@@ -185,7 +185,7 @@ public class PlayerController : MonoBehaviour
     private void SetSlopeSlideVelocity()
     {
         // if a collision is detected
-        if (Physics.Raycast(groundCheck.position + Vector3.up, Vector3.down, out RaycastHit hitInfo, 2.5f, wallMask))
+        if (Physics.Raycast(groundCheck.position + Vector3.up, Vector3.down, out RaycastHit hitInfo, 1.5f, wallMask))
         {
             // take the angle of the collided object
             float angle = Vector3.Angle(hitInfo.normal, Vector3.up);
