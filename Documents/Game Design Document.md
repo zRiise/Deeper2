@@ -51,13 +51,12 @@ going as deep as you can and beating every record, to do this you need to find s
 In this game mode there isn't any time bound, so you can take as time as you want.
 
 For the main map of the first game mode there are 3 types of difficulty:
-* Easy: at the starting platform you will find a random object + in the map there are some checkpoints where you can re-spawn when you die + big amount of time to complete the map
-* Normal: at the starting platform you will find a random object + smaller amount of time than "Easy" difficulty to complete the map
-* Hard: no starting help + smaller amount of time than "Normal" difficulty to complete the map
+* Easy: at the starting platform you will find a random object + in the map there are some checkpoints where you can re-spawn when you die
+* Normal: at the starting platform you will find a random object + no checkpoints in the map
+* Hard: no starting help + no checkpoints in the map + the map has to be completed within a certain amount of time
 
 ### Items
-On some platforms you can find chests with a random item inside that can be very useful in the game. <ins>Chests are shining and visible from distance<ins> so you can choose your path based on reaching them.
-Inside a chest you can find these types of items:
+On some platforms you can find chests with a random item inside that can be very useful in the game. Inside a chest you can find these types of items:
 * Bandages: heal a quarter of life (common)
 * Medikit: heal half of life (uncommon)
 * Gravity Potion: for a limited amount of time gravity scale is decreased (rare)
@@ -73,17 +72,18 @@ Inside a chest you can find these types of items:
 [FLOWCHART SHOWING ALL THE AREAS AND SCREENS NEEDED]
 
 ### Controls
-Actions | Primary key | Secondary key
-:-: | :-: | :-:
-Move Up | W | &#8593;
-Move Down | S | &#8595;
-Move Right | D | &#8594;
-Move Left | A | &#8592;
-Look | Mouse
-Jump | Space | 
-Interact | E |
-Inventory | I |
-Use Item | Left Mouse Button |
+Actions | Primary key | Secondary key | <ins>Controller<ins>
+:-: | :-: | :-: | :-:
+Move Up | W | &#8593; | Left Joystick (Axis Y) 
+Move Down | S | &#8595; | Left Joystick (Axis Y)
+Move Right | D | &#8594; | Left Joystick (Axis X)
+Move Left | A | &#8592; | Left Joystick (Axis X)
+Look | Mouse | | Right Joystick
+Jump | Space | | Joystick button 1 
+Sprint | Left Shift | | Joystick button 7
+Interact | E | | Joystick button 0
+Inventory | I | | Joystick button 3
+Use Item | Left Mouse Button | | <ins>...<ins>
 
 ## Story
 
@@ -137,20 +137,27 @@ The world of the main level is composed by a huge abyss that starts with a reali
 ### Tasks & schedules
 1. Level design (Hanya & Smus) [COMPLETED]
 2. Inventory + storing chests items + UI (Davide) --> drop down menu to visualize all your stored items [COMPLETED]
-3. Items [functionality] (Riise & Zanna) [IN PROGRESS]
+3. Items [functionality] (Riise & Zanna) [COMPLETED]
 4. Assets and animations (Hanya) [IN PROGRESS]
 5. Sounds and music management (Zanna) [COMPLETED]
-6. Settings menu [add controls view] (Riise) [IN PROGRESS]
+6. Settings menu [add controls view] (Riise) [COMPLETED]
 7. Platforms [spawn and movements] (Smus) [COMPLETED]
 8. Rendering distance, chunk concept (Zanna) [COMPLETED]
-9. Item striking distance, feather falling (Riise) [IN PROGRESS]
+9. Implement 3 items: checkpoint and potions (Riise) [IN PROGRESS]
 10. First layer of the map (Hanya) [IN PROGRESS]
-11. Second layer of the map (Smus) [IN PROGRESS]
-12. Third layer of the map (Zanna) [IN PROGRESS]
-13. Moving and timing platforms (Davide) [IN PROGRESS]
-14. UI design (Hanya) [IN PROGRESS]
-15. Game Story (Hanya, Zanna) [IN PROGRESS]
+11. Second layer of the map (Smus and Zanna) [IN PROGRESS]
+12. Third layer of the map (Riise and Davide) [IN PROGRESS]
+13. Moving and timing platforms (Davide) [COMPLETED]
+14. UI design (Hanya) [COMPLETED]
+15. Game Story (Zanna) [IN PROGRESS]
 16. Fill GDD with more info (ALL) [IN PROGRESS]
+17. Create Endless mode [TO BEGIN]
+18. Create tutorial level [TO BEGIN]
+19. Create different difficulties [TO BEGIN]
+20. Improve chests (overlay meassages) [IN PROGRESS]
+21. Add proper musics and sounds [IN PROGRESS]
+22. Create an image to show a basic tutorial (Hanya) [IN PROGRESS]
+23.  
 
 
 ### Deadlines
@@ -177,5 +184,16 @@ Tuesday 28th november
   * 14, 15
 * On occurence:
   * 4, 16
+
+Tuesday 5th december
+* To complete:
+  * 9, 15, 20, 21, 22
+* As much as possible (aiming to 80%):
+  * ...
+* On occurence:
+  * 4, 16
+ 
+After prototype submission (deadline TBD)
+17, 18, 19
 
 Future deadlines will be defined based on what we have achieved!
