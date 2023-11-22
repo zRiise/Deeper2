@@ -21,6 +21,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private GameObject playerModel;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private LayerMask groundMask;
+    [SerializeField] private LayerMask wallMask;
 
     private float horizontalInput;
     private float verticalInput;
@@ -176,19 +177,20 @@ public class PlayerController : MonoBehaviour
 
     private void CheckGround()
     {
-        Vector3 height = groundCheck.position + new Vector3(0, groundCheckHeight);
-        isGrounded = Physics.CheckCapsule(groundCheck.position, height, controller.radius, groundMask);
+        Vector3 height = transform.position + new Vector3(0, groundCheckHeight);
+        isGrounded = Physics.CheckCapsule(transform.position, height, controller.radius, groundMask);
     }
 
     // function to avoid climbing on sloped walls
     private void SetSlopeSlideVelocity()
     {
         // if a collision is detected
-        if (Physics.Raycast(transform.position + Vector3.up, Vector3.down, out RaycastHit hitInfo, 2.5f) && hitInfo.collider.CompareTag("Wall"))
+        if (Physics.Raycast(groundCheck.position + Vector3.up, Vector3.down, out RaycastHit hitInfo, 2.5f, wallMask))
         {
             // take the angle of the collided object
             float angle = Vector3.Angle(hitInfo.normal, Vector3.up);
-            if (angle >= controller.slopeLimit)
+            float minAngle = 5;
+            if (angle >= minAngle)
             {
                 // compute the slope slide velocity based on the angle of the sloped surface
                 slopeSlideVelocity = Vector3.ProjectOnPlane(new Vector3(0, ySpeed, 0), hitInfo.normal);

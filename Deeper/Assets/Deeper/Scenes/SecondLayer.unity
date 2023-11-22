@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.44657898, g: 0.4964133, b: 0.5748178, a: 1}
+  m_IndirectSpecularColor: {r: 0.44657844, g: 0.49641222, b: 0.57481694, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -18993,7 +18993,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1084580247}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.04840103, y: -0.000000034639918, z: 0.0000000016785751, w: 0.99882805}
+  m_LocalRotation: {x: 0.04840103, y: 0.000000034639918, z: -0.0000000016785751, w: 0.99882805}
   m_LocalPosition: {x: -64.06, y: -126.509995, z: 62.629997}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -27615,7 +27615,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1484104071}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.048401024, y: -0.000000017319957, z: 8.392873e-10, w: 0.998828}
+  m_LocalRotation: {x: 0.048401024, y: 0.000000017319959, z: -8.3928736e-10, w: 0.998828}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -30952,7 +30952,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 0573ab98ab6cd584d91cd649aababa8b, type: 2}
+  - {fileID: 2100000, guid: 93750e0906ad51444942e7b9b7b493a5, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
