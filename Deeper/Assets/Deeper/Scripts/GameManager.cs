@@ -11,6 +11,11 @@ public class GameManager : MonoBehaviour
     private Ragdoll ragdoll;
     private AudioManager audioManager;
     private PlayerController controller;
+
+    private bool checkpointSet = false;
+    private Vector3 checkpoint;
+    [SerializeField] private GameObject checkpointPrefab;
+    private GameObject checkpointObject;
    
     void Start()
     {
@@ -71,7 +76,11 @@ public class GameManager : MonoBehaviour
     {
         Debug.Log("Sorry, I'm dead");
         ragdoll.EnableRagdoll();
-        gameMenu.DeathMenu();
+
+        if (!checkpointSet)
+            gameMenu.DeathMenu();
+        else
+            StartCoroutine(Respawn());
     }
 
     private void InitVariables()
@@ -94,6 +103,16 @@ public class GameManager : MonoBehaviour
         StartCoroutine(RestoreGravity(gravity));
     }
 
+    public void SetCheckpoint()
+    {
+        if (checkpointSet)
+            Destroy(checkpointObject);
+        
+        checkpoint = controller.transform.position;
+        checkpointSet = true;
+        checkpointObject = Instantiate(checkpointPrefab, checkpoint, controller.transform.rotation);
+    }
+
     private IEnumerator RestoreDamage(float fallDamage)
     {
         yield return new WaitForSeconds(3f);
@@ -104,6 +123,17 @@ public class GameManager : MonoBehaviour
     {
         yield return new WaitForSeconds(4f);
         controller.gravityScale = gravity;
+    }
+
+    private IEnumerator Respawn()
+    {
+        yield return new WaitForSeconds(2f);
+        Destroy(checkpointObject);
+        ragdoll.DisableRagdoll();
+        controller.transform.SetPositionAndRotation(checkpoint, Quaternion.Euler(0,0,0));
+        health = maxHealth;
+        ui.SetHealth(health);
+        checkpointSet = false;
     }
 
 }
