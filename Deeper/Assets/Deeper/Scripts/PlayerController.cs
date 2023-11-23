@@ -8,10 +8,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float sprintMultiplier;
     [SerializeField] private float jumpForce;
     [SerializeField] private float jumpHorizontalSpeed;
-    [SerializeField] private float gravityScale;
+    [SerializeField] public float gravityScale;
     [SerializeField] private float rotateSpeed;
     [SerializeField] private float minFallDamage;
-    [SerializeField] private float fallDamageMultiplier;
+    [SerializeField] public float fallDamageMultiplier;
     [SerializeField] private float groundCheckHeight;
 
     [Header("Components")]
