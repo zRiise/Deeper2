@@ -1,12 +1,7 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using UnityEngine.InputSystem.HID;
 using UnityEngine.SceneManagement;
-using UnityEngine.UIElements;
 using Application = UnityEngine.Device.Application;
-using Button = UnityEngine.UI.Button;
 using Cursor = UnityEngine.Cursor;
 
 public class GameMenu : MonoBehaviour
@@ -16,8 +11,6 @@ public class GameMenu : MonoBehaviour
     [SerializeField] private GameObject deathMenuUI;
     [SerializeField] private GameObject settingsMenuUI;
     [SerializeField] private GameObject gameUI;
-    [SerializeField] private GameObject resumeButton;
-    [SerializeField] private GameObject playAgainButton;
     private bool isDead = false;
 
     // Update is called once per frame
@@ -56,8 +49,6 @@ public class GameMenu : MonoBehaviour
         // show cursor
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-        EventSystem.current.SetSelectedGameObject(resumeButton);
-
     }
 
     public void LoadMenu()
@@ -73,7 +64,7 @@ public class GameMenu : MonoBehaviour
 
     public void PlayAgain()
     {
-        SceneManager.LoadScene(2);
+        SceneManager.LoadScene(1);
     }
 
     public void DeathMenu()
@@ -85,7 +76,6 @@ public class GameMenu : MonoBehaviour
         // show cursor
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-        EventSystem.current.SetSelectedGameObject(playAgainButton);
     }
 
 }
