@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Globalization;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -9,7 +10,11 @@ public class UIManager : MonoBehaviour
     public Slider healthBar;
     public Gradient healthGradient;
     public Image healthFill;
+    public TMP_Text TimerTxt;
+    public float TimeLeft;
+    [SerializeField] public bool TimerOn = false;
     [SerializeField] private Animator showInventory;
+    [SerializeField] private GameObject timerItem;
 
     private bool inventoryOpen = false;
     
@@ -33,6 +38,30 @@ public class UIManager : MonoBehaviour
                 inventoryOpen = false;
             }
         }
+
+        if (TimerOn)
+        {
+            timerItem.SetActive(true);
+            if (TimeLeft > 0)
+            {
+                TimeLeft -= Time.deltaTime;
+                UpdateTimer(TimeLeft);
+            }
+            else
+            {
+                TimeLeft = 0;
+                TimerOn = false;
+                timerItem.SetActive(false);
+            }
+        }
+    }
+
+    void UpdateTimer(float currentTime)
+    {
+        NumberFormatInfo nfi = new NumberFormatInfo();
+        nfi.NumberDecimalSeparator = ".";
+        TimerTxt.text = currentTime.ToString("F1", nfi);
+
     }
 
     

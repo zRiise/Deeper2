@@ -10,6 +10,7 @@ public class GameManager : MonoBehaviour
     private GameMenu gameMenu;
     private Ragdoll ragdoll;
     private AudioManager audioManager;
+    private PlayerController controller;
    
     void Start()
     {
@@ -24,6 +25,7 @@ public class GameManager : MonoBehaviour
         gameMenu = FindObjectOfType<GameMenu>();
         ragdoll = FindObjectOfType<Ragdoll>();
         audioManager = FindObjectOfType<AudioManager>();
+        controller = FindObjectOfType<PlayerController>();
 
         // play music from audio manager
         audioManager.Play("GameMusic");
@@ -77,4 +79,31 @@ public class GameManager : MonoBehaviour
         health = maxHealth;
         ui.SetMaxHealth(maxHealth);
     }
+
+    public void CancelFallDamage()
+    {
+        float fallDamage = controller.fallDamageMultiplier;
+        controller.fallDamageMultiplier = 0;
+        StartCoroutine(RestoreDamage(fallDamage));
+    }
+
+    public void ReduceGravityScale()
+    {
+        float gravity = controller.gravityScale;
+        controller.gravityScale = 2f;
+        StartCoroutine(RestoreGravity(gravity));
+    }
+
+    private IEnumerator RestoreDamage(float fallDamage)
+    {
+        yield return new WaitForSeconds(3f);
+        controller.fallDamageMultiplier = fallDamage;
+    }
+
+    private IEnumerator RestoreGravity(float gravity)
+    {
+        yield return new WaitForSeconds(4f);
+        controller.gravityScale = gravity;
+    }
+
 }

@@ -31,7 +31,8 @@ public enum ItemType
     {
         Bandage,
         Medikit,
-        Grapple,
+        GravityPotion,
+        FallPotion,
         Checkpoint,
         Empty,
     }
