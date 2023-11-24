@@ -1108,7 +1108,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 135399321}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.026445562, y: -0.0000000021500448, z: 5.6879043e-11, w: 0.9996503}
+  m_LocalRotation: {x: 0.026445562, y: 0.0000000021500457, z: -5.6879067e-11, w: 0.9996503}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1187,7 +1187,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 138610999}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.049626026, y: -2.2095029e-16, z: 1.6321198e-17, w: 0.9987679}
+  m_LocalRotation: {x: 0.04962603, y: 0.0000000037207006, z: -1.8487138e-10, w: 0.9987679}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1996,11 +1996,10 @@ MonoBehaviour:
   - {fileID: 984427964}
   - {fileID: 845874866}
   - {fileID: 178465833}
-  favoriteItem: {fileID: 229527360}
-  textFavoriteItem: {fileID: 640666601}
   descriptionToDisplay: {fileID: 75502345}
   titleToDisplay: {fileID: 2074635032}
   imageDescription: {fileID: 382976932}
+  canUse: 0
 --- !u!1 &243532357
 GameObject:
   m_ObjectHideFlags: 0
@@ -13724,7 +13723,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1866480445}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.049626023, y: -0.0000000074414017, z: 3.697427e-10, w: 0.9987679}
+  m_LocalRotation: {x: 0.049626026, y: 0.0000000037207009, z: -1.8487137e-10, w: 0.9987679}
   m_LocalPosition: {x: -7.28, y: 0.17769782, z: -12.827997}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -14941,6 +14940,10 @@ MonoBehaviour:
   TimerOn: 0
   showInventory: {fileID: 991484546}
   timerItem: {fileID: 0}
+  interactPopUp: {fileID: 189515832}
+  alert: {fileID: 0}
+  alertTxt: {fileID: 0}
+  alertItemImage: {fileID: 0}
 --- !u!114 &2029685819
 MonoBehaviour:
   m_ObjectHideFlags: 0

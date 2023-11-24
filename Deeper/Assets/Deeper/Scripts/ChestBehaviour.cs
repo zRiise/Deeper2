@@ -1,23 +1,19 @@
 using System;
 using System.Collections;
-using System.Collections.Generic;
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.UIElements;
+using UnityEngine.UI;
 
 public class ChestBehaviour : MonoBehaviour
 {
     [SerializeField] private Animator chestAnimation;
-    [SerializeField] private GameObject popUp;
     [SerializeField] private ParticleSystem particles;
-    [SerializeField] private GameObject alert;
-    private bool isTrigger, isOpened;
-    public TMP_Text AlertTxt;
-    [SerializeField] private GameObject AlertItemImage;
-
-    [SerializeField] private InventoryManager inventory;
     [SerializeField] private Item item;
+    
+    private bool isTrigger, isOpened;
+
+    private InventoryManager inventory;
+    private UIManager ui;
 
     // Start is called before the first frame update
     void Start()
@@ -25,6 +21,9 @@ public class ChestBehaviour : MonoBehaviour
         isTrigger = false;
         isOpened = false;
         particles.Stop();
+        
+        ui = FindAnyObjectByType<UIManager>();
+        inventory = FindAnyObjectByType<InventoryManager>();
     }
 
     // Update is called once per frame
@@ -33,7 +32,7 @@ public class ChestBehaviour : MonoBehaviour
         if (Input.GetButtonDown("Interact") && isTrigger)
         {
             chestAnimation.SetTrigger("OpeningCondition");
-            popUp.SetActive(false);
+            ui.HideInteractPopUp();
             isOpened = true;
             StartCoroutine(OpenDelay());
         }
@@ -44,7 +43,7 @@ public class ChestBehaviour : MonoBehaviour
     {
         if (other.CompareTag("Player") && !isOpened)
         {
-            popUp.SetActive(true);
+            ui.ShowInteractPopUp();
             isTrigger = true;
             chestAnimation.SetBool("IdleCondition", true);
         }
@@ -53,7 +52,7 @@ public class ChestBehaviour : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            popUp.SetActive(false);
+            ui.HideInteractPopUp();
             chestAnimation.SetBool("IdleCondition", false);
             isTrigger = false;
         }
@@ -64,24 +63,6 @@ public class ChestBehaviour : MonoBehaviour
         yield return new WaitForSeconds(1.2f);
         inventory.AddItem(item, 1);
         particles.Play();
-        ShowChestAlert();
-    }
-
-    private void ShowChestAlert()
-    {
-        AlertTxt.text = item.GetItemType().ToString();
-        AlertTxt.color = Color.green;
-        AlertTxt.alignment = TextAlignmentOptions.Bottom;
-        AlertTxt.alignment = TextAlignmentOptions.Center;
-        AlertItemImage.GetComponent<SpriteRenderer>().sprite = item.GetSprite();
-        AlertItemImage.GetComponent<SpriteRenderer>().transform.localScale = Vector3.one;
-        alert.SetActive(true);
-        StartCoroutine(DisableChestAlert());
-    }
-
-    private IEnumerator DisableChestAlert()
-    {
-        yield return new WaitForSeconds(2.5f);
-        alert.SetActive(false);
+        ui.ShowChestAlert(item);
     }
 }
