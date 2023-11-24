@@ -60,8 +60,8 @@ On some platforms you can find chests with a random item inside that can be very
 * Bandages: heal a quarter of life (common)
 * Medikit: heal half of life (uncommon)
 * Gravity Potion: for a limited amount of time gravity scale is decreased (rare)
+* Fall Potion: you can prevent falling damage for a limited amount of time (rare)
 * Checkpoint: you can set a checkpoint for only one death (super rare)
-* Feather Falling: you can prevent a part (20%) of falling damage (rare)
 
 ### Levels
 [TODO]
@@ -154,10 +154,11 @@ The world of the main level is composed by a huge abyss that starts with a reali
 17. Create Endless mode [TO BEGIN]
 18. Create tutorial level [TO BEGIN]
 19. Create different difficulties [TO BEGIN]
-20. Improve chests (overlay meassages) [IN PROGRESS]
-21. Add proper musics and sounds [IN PROGRESS]
+20. Improve chests (overlay meassages) (Riise) [IN PROGRESS]
+21. Add proper musics and sounds (Smus) [IN PROGRESS]
 22. Create an image to show a basic tutorial (Hanya) [IN PROGRESS]
-23. Adjust third persona camera [IN PROGRESS]
+23. Adjust third persona camera (Smus) [IN PROGRESS]
+24. Create loading bar (Riise) [IN PROGRESS]
 
 
 ### Deadlines
@@ -187,7 +188,7 @@ Tuesday 28th november
 
 Tuesday 5th december
 * To complete:
-  * 9, 15, 20, 21, 22, 23
+  * 9, 15, 20, 21, 22, 23, 24
 * As much as possible (aiming to 80%):
   * ...
 * On occurence:
