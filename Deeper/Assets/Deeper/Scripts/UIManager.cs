@@ -16,6 +16,12 @@ public class UIManager : MonoBehaviour
     [SerializeField] private Animator showInventory;
     [SerializeField] private GameObject timerItem;
 
+    [SerializeField] private GameObject interactPopUp;
+
+    [SerializeField] private GameObject alert;
+    [SerializeField] private TMP_Text alertTxt;
+    [SerializeField] private Image alertItemImage;
+
     private bool inventoryOpen = false;
     
     void Update()
@@ -76,6 +82,30 @@ public class UIManager : MonoBehaviour
     {
         healthBar.value = health;
         healthFill.color = healthGradient.Evaluate(healthBar.normalizedValue);
+    }
+
+    public void ShowInteractPopUp()
+    {
+        interactPopUp.SetActive(true);
+    }
+
+    public void HideInteractPopUp()
+    {
+        interactPopUp.SetActive(false);
+    }
+
+    public void ShowChestAlert(Item item)
+    {
+        alertTxt.text = item.GetItemType().ToString();
+        alertItemImage.sprite = item.GetSprite();
+        alert.SetActive(true);
+        StartCoroutine(DisableChestAlert());
+    }
+
+    private IEnumerator DisableChestAlert()
+    {
+        yield return new WaitForSeconds(2.5f);
+        alert.SetActive(false);
     }
 
 }

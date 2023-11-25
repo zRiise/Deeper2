@@ -11,6 +11,7 @@ public class GameManager : MonoBehaviour
     private Ragdoll ragdoll;
     private AudioManager audioManager;
     private PlayerController controller;
+    private InventoryManager inventory;
 
     private bool checkpointSet = false;
     private Vector3 checkpoint;
@@ -31,6 +32,7 @@ public class GameManager : MonoBehaviour
         ragdoll = FindObjectOfType<Ragdoll>();
         audioManager = FindObjectOfType<AudioManager>();
         controller = FindObjectOfType<PlayerController>();
+        inventory = FindObjectOfType<InventoryManager>();
 
         // play music from audio manager
         audioManager.Play("GameMusic");
@@ -91,6 +93,7 @@ public class GameManager : MonoBehaviour
 
     public void CancelFallDamage()
     {
+        inventory.canUse = false;
         float fallDamage = controller.fallDamageMultiplier;
         controller.fallDamageMultiplier = 0;
         StartCoroutine(RestoreDamage(fallDamage));
@@ -98,6 +101,7 @@ public class GameManager : MonoBehaviour
 
     public void ReduceGravityScale()
     {
+        inventory.canUse = false;
         float gravity = controller.gravityScale;
         controller.gravityScale = 2f;
         StartCoroutine(RestoreGravity(gravity));
@@ -117,12 +121,14 @@ public class GameManager : MonoBehaviour
     {
         yield return new WaitForSeconds(3f);
         controller.fallDamageMultiplier = fallDamage;
+        inventory.canUse = true;
     }
 
     private IEnumerator RestoreGravity(float gravity)
     {
         yield return new WaitForSeconds(4f);
         controller.gravityScale = gravity;
+        inventory.canUse = true;
     }
 
     private IEnumerator Respawn()
