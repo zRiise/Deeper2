@@ -4550,6 +4550,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   maxHealth: 100
+  checkpointPrefab: {fileID: 0}
 --- !u!4 &445902204
 Transform:
   m_ObjectHideFlags: 0
@@ -6799,6 +6800,9 @@ MonoBehaviour:
   groundMask:
     serializedVersion: 2
     m_Bits: 55
+  wallMask:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!136 &696815828
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -9982,7 +9986,15 @@ MonoBehaviour:
     m_NumColorKeys: 3
     m_NumAlphaKeys: 2
   healthFill: {fileID: 821962972}
+  TimerTxt: {fileID: 0}
+  TimeLeft: 0
+  TimerOn: 0
   showInventory: {fileID: 1633460534}
+  timerItem: {fileID: 0}
+  interactPopUp: {fileID: 0}
+  alert: {fileID: 0}
+  alertTxt: {fileID: 0}
+  alertItemImage: {fileID: 0}
 --- !u!114 &1007632452
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10678,11 +10690,10 @@ MonoBehaviour:
   - {fileID: 1401675380}
   - {fileID: 1995162018}
   - {fileID: 116097315}
-  favoriteItem: {fileID: 540927930}
-  textFavoriteItem: {fileID: 1831983526}
   descriptionToDisplay: {fileID: 20510552}
   titleToDisplay: {fileID: 1324859632}
   imageDescription: {fileID: 497491019}
+  canUse: 0
 --- !u!1 &1078178436
 GameObject:
   m_ObjectHideFlags: 0
@@ -10741,8 +10752,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1084580247}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.058778524, y: -0.000000004294158, z: 2.5284141e-10, w: 0.9982711}
-  m_LocalPosition: {x: 0.226, y: -36.22, z: 97.867}
+  m_LocalRotation: {x: 0.05052249, y: -0.0000000037205334, z: 1.8821097e-10, w: 0.998723}
+  m_LocalPosition: {x: -56.66, y: -0.7687651, z: 53.164707}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -15189,7 +15200,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1484104071}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.058778517, y: -0.0000000021470787, z: 1.264207e-10, w: 0.99827105}
+  m_LocalRotation: {x: 0.058778517, y: 0.0000000021470792, z: -1.2642073e-10, w: 0.99827105}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -15814,8 +15825,6 @@ MonoBehaviour:
   deathMenuUI: {fileID: 1049334090}
   settingsMenuUI: {fileID: 15518893}
   gameUI: {fileID: 1007632450}
-  resumeButton: {fileID: 1127067209}
-  playAgainButton: {fileID: 1054126740}
 --- !u!114 &1602441384
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -30,6 +30,7 @@ public class FallingPlatform : MonoBehaviour
         leftPosition = transform.position + new Vector3(-Xshift, 0, -Zshift);
         nextTarget = rightPosition;
         body = GetComponent<Rigidbody>();
+        isShaking = false;
     }
 
     // Update is called once per frame
