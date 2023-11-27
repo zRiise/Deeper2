@@ -2,7 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 public class InventoryManager : MonoBehaviour
@@ -10,13 +9,13 @@ public class InventoryManager : MonoBehaviour
     [SerializeField] private List<TextMeshProUGUI> numberItems;
     [SerializeField] private List<Image> artworkImages;
 
-    [SerializeField] private Image favoriteItem;
-    [SerializeField] private TextMeshProUGUI textFavoriteItem;
     [SerializeField] private TextMeshProUGUI descriptionToDisplay;
     [SerializeField] private TextMeshProUGUI titleToDisplay;
     [SerializeField] private GameObject imageDescription;
 
-    private int indexFavoriteItem = -1;
+    public bool canUse;
+    private CharacterController controller;
+
     private List<Slot> inventoryList = new();
 
     void Start()
@@ -28,6 +27,9 @@ public class InventoryManager : MonoBehaviour
             inventoryList[i].SetItem(ScriptableObject.CreateInstance<Empty>());
         }
         UpdateInventoryUI();
+
+        canUse = true;
+        controller = FindObjectOfType<CharacterController>();
     }
 
     public void DeleteItem(int index, int amount)
@@ -93,22 +95,6 @@ public class InventoryManager : MonoBehaviour
         }
     }
 
-    // update favorite item UI with new favorite item
-    public void UpdateFavoriteItemUI(int index)
-    {
-        if (inventoryList[index].GetItem().GetItemType() != ItemType.Empty)
-        {
-            favoriteItem.transform.localScale = Vector3.one;
-            favoriteItem.sprite = inventoryList[index].GetItem().GetSprite();
-            textFavoriteItem.text = inventoryList[index].GetAmount().ToString();
-            indexFavoriteItem = index;
-        }
-        else 
-        {
-            favoriteItem.transform.localScale = Vector3.zero;
-        }
-    }
-
     // display description when hover the image
     public void HoverDetails(int index)
     {
@@ -126,15 +112,13 @@ public class InventoryManager : MonoBehaviour
     // use item when click the image
     public void UseItem(int index)
     {
-        inventoryList[index].GetItem().Use();
-        DeleteItem(index, 1);
-
-        if (index == indexFavoriteItem)
+        // can't use the item if player isn't gorunded
+        if(canUse && controller.isGrounded)
         {
-            UpdateFavoriteItemUI(indexFavoriteItem);
+            inventoryList[index].GetItem().Use();
+            DeleteItem(index, 1);
         }
     }
-
     
 }
 

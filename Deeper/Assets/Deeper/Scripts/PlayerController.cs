@@ -210,6 +210,11 @@ public class PlayerController : MonoBehaviour
         {
             gameManager.TakeDamage(101);
         }
+
+        if (col.CompareTag("LavaRock"))
+        {
+            gameManager.TakeDamage(5);
+        }
     }
     
 }
