@@ -12,6 +12,7 @@ public class GameManager : MonoBehaviour
     private AudioManager audioManager;
     private PlayerController controller;
     private InventoryManager inventory;
+    private float owlTime;
 
     private bool checkpointSet = false;
     private Vector3 checkpoint;
@@ -36,6 +37,9 @@ public class GameManager : MonoBehaviour
 
         // play music from audio manager
         audioManager.Play("GameMusic");
+        audioManager.Play("GameMusicOwl");
+        
+        InvokeRepeating("UpdateInterval", 40f,240f);
 
         // initialization
         InitVariables();
@@ -142,4 +146,18 @@ public class GameManager : MonoBehaviour
         checkpointSet = false;
     }
 
+    private IEnumerator Owl()
+    {
+        owlTime = Random.Range(20f, 200f);
+        owlTime = Random.Range(owlTime + audioManager.GetComponent<AudioSource>().clip.length, 239f) - audioManager.GetComponent<AudioSource>().clip.length;
+        //Debug.Log(owlTime);
+        yield return new WaitForSeconds(owlTime);
+        audioManager.Play("GameMusicOwl");
+    }
+    
+    void UpdateInterval()
+    {
+        StartCoroutine(Owl());
+    }
+    
 }
