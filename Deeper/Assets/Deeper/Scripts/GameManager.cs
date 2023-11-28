@@ -37,9 +37,7 @@ public class GameManager : MonoBehaviour
 
         // play music from audio manager
         audioManager.Play("GameMusic");
-        audioManager.Play("GameMusicOwl");
-        
-        InvokeRepeating("UpdateInterval", 40f,240f);
+        InvokeRepeating("UpdateInterval", 0f,100f);
 
         // initialization
         InitVariables();
@@ -148,9 +146,8 @@ public class GameManager : MonoBehaviour
 
     private IEnumerator Owl()
     {
-        owlTime = Random.Range(20f, 200f);
-        owlTime = Random.Range(owlTime + audioManager.GetComponent<AudioSource>().clip.length, 239f) - audioManager.GetComponent<AudioSource>().clip.length;
-        //Debug.Log(owlTime);
+        owlTime = Random.Range(0f, 60f);
+        Debug.Log(owlTime);
         yield return new WaitForSeconds(owlTime);
         audioManager.Play("GameMusicOwl");
     }
