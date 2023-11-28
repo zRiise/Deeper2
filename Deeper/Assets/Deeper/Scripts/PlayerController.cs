@@ -22,6 +22,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Transform groundCheck;
     [SerializeField] private LayerMask groundMask;
     [SerializeField] private LayerMask wallMask;
+    [SerializeField] private LayerMask rocksMask;
 
     private float horizontalInput;
     private float verticalInput;
@@ -184,7 +185,7 @@ public class PlayerController : MonoBehaviour
     // function to avoid climbing on sloped walls
     private void SetSlopeSlideVelocity()
     {
-        // if a collision is detected
+        // if a collision is detected with an abyss wall
         if (Physics.Raycast(groundCheck.position + Vector3.up, Vector3.down, out RaycastHit hitInfo, 1.5f, wallMask))
         {
             // take the angle of the collided object
@@ -194,6 +195,21 @@ public class PlayerController : MonoBehaviour
             {
                 // compute the slope slide velocity based on the angle of the sloped surface
                 slopeSlideVelocity = Vector3.ProjectOnPlane(new Vector3(0, ySpeed, 0), hitInfo.normal);
+                isSliding = true;
+                return;
+            }
+        }
+
+        // if a collision is detected with a rock
+        if (Physics.Raycast(groundCheck.position + Vector3.up, Vector3.down, out RaycastHit hitInfo2, 1.5f, rocksMask))
+        {
+            // take the angle of the collided object
+            float angle = Vector3.Angle(hitInfo2.normal, Vector3.up);
+            float minAngle = 70;
+            if (angle >= minAngle)
+            {
+                // compute the slope slide velocity based on the angle of the sloped surface
+                slopeSlideVelocity = Vector3.ProjectOnPlane(new Vector3(0, ySpeed, 0), hitInfo2.normal);
                 isSliding = true;
                 return;
             }
