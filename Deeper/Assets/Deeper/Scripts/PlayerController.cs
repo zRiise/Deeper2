@@ -232,5 +232,13 @@ public class PlayerController : MonoBehaviour
             gameManager.TakeDamage(5);
         }
     }
+
+    private void OnParticleCollision(GameObject other)
+    {
+        if (other.CompareTag("LavaRock"))
+        {
+            gameManager.TakeDamage(1);
+        }
+    }
     
 }
