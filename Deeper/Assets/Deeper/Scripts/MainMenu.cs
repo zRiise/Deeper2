@@ -13,7 +13,14 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private Slider volumeSlider;
     [SerializeField] private TMP_Dropdown qualityDropdown;
 
+    [SerializeField] private GameObject loadingScreen;
+    [SerializeField] private TMP_Text loadingProgress;
+
+    [SerializeField] private GameObject mainMenu;
+    [SerializeField] private GameObject background;
+
     [SerializeField] private AudioManager audioManager;
+
 
     void Start()
     {
@@ -37,17 +44,41 @@ public class MainMenu : MonoBehaviour
         else
             Screen.fullScreen = false;
 
-
-
-
-
         // play menu music from audio manager
         audioManager.Play("MenuMusic");
     }
     
     public void PlayGame()
     {
-        SceneManager.LoadScene(1);
+        //SceneManager.LoadScene(1);
+        mainMenu.SetActive(false);
+        background.SetActive(false);
+        loadingScreen.SetActive(true);
+        StartCoroutine(LoadAsynchronously());
+    }
+
+    IEnumerator LoadAsynchronously()
+    {
+        AsyncOperation op = SceneManager.LoadSceneAsync(1);
+
+        op.allowSceneActivation = false;
+
+        while (!op.isDone)
+        {
+            //loadingProgress.SetText(Mathf.Clamp01(op.progress)/.9f * 100f + "%");
+            if (op.progress >= 0.9f)
+            {
+                loadingProgress.SetText("Press any key to continue");
+                if (Input.anyKeyDown)
+                {
+                    op.allowSceneActivation = true;
+                }
+
+            }
+            yield return null;
+
+        }
+
     }
 
     public void QuitGame()
