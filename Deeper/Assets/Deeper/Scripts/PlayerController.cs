@@ -237,7 +237,7 @@ public class PlayerController : MonoBehaviour
     {
         if (other.CompareTag("LavaRock"))
         {
-            gameManager.TakeDamage(1);
+            gameManager.TakeDamage(5);
         }
     }
     
