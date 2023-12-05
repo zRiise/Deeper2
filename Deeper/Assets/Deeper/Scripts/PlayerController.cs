@@ -186,7 +186,14 @@ public class PlayerController : MonoBehaviour
     private void SetSlopeSlideVelocity()
     {
         // if a collision is detected with an abyss wall
-        if (Physics.Raycast(groundCheck.position + Vector3.up, Vector3.down, out RaycastHit hitInfo, 1.5f, wallMask))
+        if (Physics.Raycast(groundCheck.GetChild(0).position + Vector3.up, Vector3.down, out RaycastHit hitInfo, 1.5f, wallMask) ||
+            Physics.Raycast(groundCheck.GetChild(1).position + Vector3.up, Vector3.down, out hitInfo, 1.5f, wallMask) ||
+            Physics.Raycast(groundCheck.GetChild(2).position + Vector3.up, Vector3.down, out hitInfo, 1.5f, wallMask) ||
+            Physics.Raycast(groundCheck.GetChild(3).position + Vector3.up, Vector3.down, out hitInfo, 1.5f, wallMask) ||
+            Physics.Raycast(groundCheck.GetChild(4).position + Vector3.up, Vector3.down, out hitInfo, 1.5f, wallMask) ||
+            Physics.Raycast(groundCheck.GetChild(5).position + Vector3.up, Vector3.down, out hitInfo, 1.5f, wallMask) ||
+            Physics.Raycast(groundCheck.GetChild(6).position + Vector3.up, Vector3.down, out hitInfo, 1.5f, wallMask) ||
+            Physics.Raycast(groundCheck.GetChild(7).position + Vector3.up, Vector3.down, out hitInfo, 1.5f, wallMask))
         {
             // take the angle of the collided object
             float angle = Vector3.Angle(hitInfo.normal, Vector3.up);
@@ -201,11 +208,18 @@ public class PlayerController : MonoBehaviour
         }
 
         // if a collision is detected with a rock
-        if (Physics.Raycast(groundCheck.position + Vector3.up, Vector3.down, out RaycastHit hitInfo2, 1.5f, rocksMask))
+        if (Physics.Raycast(groundCheck.GetChild(0).position + Vector3.up, Vector3.down, out RaycastHit hitInfo2, 1.5f, rocksMask) ||
+            Physics.Raycast(groundCheck.GetChild(1).position + Vector3.up, Vector3.down, out hitInfo2, 1.5f, rocksMask) ||
+            Physics.Raycast(groundCheck.GetChild(2).position + Vector3.up, Vector3.down, out hitInfo2, 1.5f, rocksMask) ||
+            Physics.Raycast(groundCheck.GetChild(3).position + Vector3.up, Vector3.down, out hitInfo2, 1.5f, rocksMask) ||
+            Physics.Raycast(groundCheck.GetChild(4).position + Vector3.up, Vector3.down, out hitInfo2, 1.5f, rocksMask) ||
+            Physics.Raycast(groundCheck.GetChild(5).position + Vector3.up, Vector3.down, out hitInfo2, 1.5f, rocksMask) ||
+            Physics.Raycast(groundCheck.GetChild(6).position + Vector3.up, Vector3.down, out hitInfo2, 1.5f, rocksMask) ||
+            Physics.Raycast(groundCheck.GetChild(7).position + Vector3.up, Vector3.down, out hitInfo2, 1.5f, rocksMask))
         {
             // take the angle of the collided object
             float angle = Vector3.Angle(hitInfo2.normal, Vector3.up);
-            float minAngle = 70;
+            float minAngle = 75;
             if (angle >= minAngle)
             {
                 // compute the slope slide velocity based on the angle of the sloped surface
