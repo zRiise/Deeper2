@@ -9,6 +9,7 @@ public class GameMenu : MonoBehaviour
     private bool GameIsPaused = false;
     [SerializeField] private GameObject pauseMenuUI;
     [SerializeField] private GameObject deathMenuUI;
+    [SerializeField] private GameObject endgameMenuUI;
     [SerializeField] private GameObject settingsMenuUI;
     [SerializeField] private GameObject gameUI;
     private bool isDead = false;
@@ -72,6 +73,17 @@ public class GameMenu : MonoBehaviour
         isDead = true;
         Time.timeScale = 0.5f;
         deathMenuUI.SetActive(true);
+        gameUI.SetActive(false);
+        // show cursor
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+    }
+
+    public void EndgameMenu()
+    {
+        isDead = true;
+        Time.timeScale = 0f;
+        endgameMenuUI.SetActive(true);
         gameUI.SetActive(false);
         // show cursor
         Cursor.lockState = CursorLockMode.None;
