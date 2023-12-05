@@ -81934,7 +81934,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "That's all for the prototype. \nThis path will be finished in the beta
-    versione of the game."
+    version of the game."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 926c926235c16374db6b8ffeeddd4d1e, type: 2}
   m_sharedMaterial: {fileID: -6714443965451595796, guid: 926c926235c16374db6b8ffeeddd4d1e, type: 2}
@@ -114312,7 +114312,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1036563134}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.055852555, y: 0.002115823, z: -0.00011835915, w: 0.9984368}
+  m_LocalRotation: {x: 0.05585255, y: 0.002115858, z: -0.0001183611, w: 0.9984368}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -129296,7 +129296,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1920, y: 968}
+  m_SizeDelta: {x: 1920, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!4 &1105138538 stripped
 Transform:
@@ -155432,7 +155432,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   maxHealth: 100
-  checkpointPrefab: {fileID: 0}
+  checkpointPrefab: {fileID: 6294112943282796434, guid: 33a403a4cf0a2694285e40b77c72bf8b, type: 3}
 --- !u!4 &1348796755
 Transform:
   m_ObjectHideFlags: 0
@@ -171811,7 +171811,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1511136841}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.055852555, y: 0.002115806, z: -0.00011835818, w: 0.9984368}
+  m_LocalRotation: {x: 0.055852547, y: 0.0021158762, z: -0.000118362084, w: 0.9984368}
   m_LocalPosition: {x: -74.965996, y: 66.54842, z: -74.31293}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
