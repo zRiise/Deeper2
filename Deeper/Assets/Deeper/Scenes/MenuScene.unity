@@ -2919,7 +2919,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Videogame: 8
   Feedback: {fileID: 295040277}
-  ThanksText: {fileID: 0}
+  ThanksText: {fileID: 1413218911}
 --- !u!114 &846920624
 MonoBehaviour:
   m_ObjectHideFlags: 0
