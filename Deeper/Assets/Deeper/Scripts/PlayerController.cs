@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class PlayerController : MonoBehaviour
 {
@@ -131,7 +132,30 @@ public class PlayerController : MonoBehaviour
     {
         ySpeed = jumpForce;
         anim.SetBool("isJumping", true);
-        audioManager.Play("Jump");
+        int rand = Random.Range(0, 6);
+        switch (rand)
+        {
+            case 0:
+                audioManager.Play("huh1");
+                break;
+            case 1:
+                audioManager.Play("huh2");
+                break;
+            case 2:
+                audioManager.Play("huh3");
+                break;
+            case 3:
+                audioManager.Play("huh4");
+                break;
+            case 4:
+                audioManager.Play("huh5");
+                break;
+            case 5:
+                audioManager.Play("huh6");
+                break;
+            case 6:
+                break;
+        }
     }
 
     private void AnimatePlayer()
