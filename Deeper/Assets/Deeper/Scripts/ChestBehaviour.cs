@@ -34,6 +34,7 @@ public class ChestBehaviour : MonoBehaviour
             chestAnimation.SetTrigger("OpeningCondition");
             ui.HideInteractPopUp();
             isOpened = true;
+            isTrigger = false;
             StartCoroutine(OpenDelay());
         }
 
