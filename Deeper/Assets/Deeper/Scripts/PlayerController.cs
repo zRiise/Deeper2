@@ -27,7 +27,7 @@ public class PlayerController : MonoBehaviour
     private float horizontalInput;
     private float verticalInput;
     private Vector3 moveDirection;
-    private float ySpeed;
+    [SerializeField] private float ySpeed;
     private float sprint;
     private bool isGrounded;
     private bool isSliding;
@@ -162,7 +162,7 @@ public class PlayerController : MonoBehaviour
                 audioManager.Play("Land");
 
                 // compute fall damage based on ySpeed
-                float fallDamage = MathF.Pow(ySpeed, 2) * fallDamageMultiplier * 0.003f;       
+                float fallDamage = MathF.Pow(-ySpeed, 2.5f) * fallDamageMultiplier * 0.003f;
                 if (fallDamage >= minFallDamage)
                 {
                     gameManager.TakeDamage((int)fallDamage);
