@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sprite: {fileID: 21300000, guid: d0d119148ae77ac4e9fad335ef5a7b6f, type: 3}
   type: 1
-  description: Heal half life (uncommon)
+  description: Heal half life.

@@ -18,6 +18,7 @@ public class GameManager : MonoBehaviour
     private Vector3 checkpoint;
     [SerializeField] private GameObject checkpointPrefab;
     private GameObject checkpointObject;
+    public bool gameIsPaused = false;
    
     void Start()
     {
@@ -45,6 +46,7 @@ public class GameManager : MonoBehaviour
 
     void Update()
     {
+        gameIsPaused = gameMenu.GameIsPaused;
         DetectInput();
     }
 

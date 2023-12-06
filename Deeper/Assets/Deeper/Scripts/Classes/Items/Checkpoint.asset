@@ -15,4 +15,4 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: c4a8437377196a14abe98d8fbd7bd8bd, type: 3}
   type: 4
   description: A checkpoint that you can set wherever you want to respawn from next
-    death (single use).
+    death (single use). Note that it makes you travel only in space, NOT in time!

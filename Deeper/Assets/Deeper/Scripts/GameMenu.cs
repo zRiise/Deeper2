@@ -6,7 +6,7 @@ using Cursor = UnityEngine.Cursor;
 
 public class GameMenu : MonoBehaviour
 {
-    private bool GameIsPaused = false;
+    public bool GameIsPaused = false;
     [SerializeField] private GameObject pauseMenuUI;
     [SerializeField] private GameObject deathMenuUI;
     [SerializeField] private GameObject endgameMenuUI;

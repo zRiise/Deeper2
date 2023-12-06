@@ -46,7 +46,9 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        DetectInput();
+        if (!gameManager.gameIsPaused)
+            DetectInput();
+
         CheckGround();
     }
 
@@ -248,7 +250,12 @@ public class PlayerController : MonoBehaviour
             {
                 // compute the slope slide velocity based on the angle of the sloped surface
                 slopeSlideVelocity = Vector3.ProjectOnPlane(new Vector3(0, ySpeed, 0), hitInfo2.normal);
-                isSliding = true;
+                
+                // avoid to get stuck in rocks
+                if(controller.velocity.y != 0)
+                    isSliding = true;
+                else
+                    isSliding = false;
                 return;
             }
         }

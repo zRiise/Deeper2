@@ -23,10 +23,16 @@ public class UIManager : MonoBehaviour
     [SerializeField] private Image alertItemImage;
 
     private bool inventoryOpen = false;
+    private GameManager gameManager;
+
+    void Start()
+    {
+        gameManager = FindObjectOfType<GameManager>();
+    }
     
     void Update()
     {
-        if (Input.GetButtonDown("Inventory"))
+        if (Input.GetButtonDown("Inventory") && !gameManager.gameIsPaused)
         {
             showInventory.SetTrigger("Show");
 

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4099705087226302}
   - component: {fileID: 33856662768992098}
   - component: {fileID: 23084144258610668}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Latern4 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -99,7 +99,7 @@ GameObject:
   - component: {fileID: 212140481896793780}
   - component: {fileID: 95737835408969102}
   - component: {fileID: 114869251064634074}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: red_flame_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -219,7 +219,7 @@ GameObject:
   - component: {fileID: 33890834366625500}
   - component: {fileID: 23245079885859258}
   - component: {fileID: 4713792575807749216}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: LampPost_double
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -327,7 +327,7 @@ GameObject:
   - component: {fileID: 212708048439972568}
   - component: {fileID: 95122859695078172}
   - component: {fileID: 114721450966744626}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: red_flame_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -446,7 +446,7 @@ GameObject:
   - component: {fileID: 4943262655845802}
   - component: {fileID: 33442899379465716}
   - component: {fileID: 23179435434647782}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Latern4.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -529,7 +529,7 @@ GameObject:
   - component: {fileID: 4828154360092568}
   - component: {fileID: 33573732861823854}
   - component: {fileID: 23864396541593772}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Cylinder.012
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -612,7 +612,7 @@ GameObject:
   - component: {fileID: 4334593667792958}
   - component: {fileID: 33971877315926950}
   - component: {fileID: 23028904160536160}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Latern4 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -699,7 +699,7 @@ GameObject:
   - component: {fileID: 4342320881262598}
   - component: {fileID: 33870494747348240}
   - component: {fileID: 23662449296450938}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Candle3.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -782,7 +782,7 @@ GameObject:
   - component: {fileID: 4091421794675986}
   - component: {fileID: 33175423940786860}
   - component: {fileID: 23403242894941882}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Candle3.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -865,7 +865,7 @@ GameObject:
   - component: {fileID: 4499784949736260}
   - component: {fileID: 33696681818853604}
   - component: {fileID: 23464778270104014}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Cylinder.012
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -948,7 +948,7 @@ GameObject:
   - component: {fileID: 4390636749216116}
   - component: {fileID: 33136295928017920}
   - component: {fileID: 23154082408932510}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Latern4.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}

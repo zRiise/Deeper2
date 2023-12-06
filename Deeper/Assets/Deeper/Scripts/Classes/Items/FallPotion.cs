@@ -10,7 +10,7 @@ public class FallPotion : Item
     {
         FindObjectOfType<GameManager>().CancelFallDamage();
         FindObjectOfType<UIManager>().TimerOn = true;
-        FindObjectOfType<UIManager>().TimeLeft = 3f;
+        FindObjectOfType<UIManager>().TimeLeft = 2f;
     }
 
 
