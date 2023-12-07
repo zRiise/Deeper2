@@ -2597,6 +2597,7 @@ MonoBehaviour:
   audioMixer: {fileID: 24100000, guid: 0d48f9fcb4ff5274ea0778e15630bd54, type: 2}
   volumeSlider: {fileID: 537641749}
   qualityDropdown: {fileID: 486175436}
+  fullscreenToggle: {fileID: 2028758158}
   loadingScreen: {fileID: 556781442}
   loadingProgress: {fileID: 838426042}
   mainMenu: {fileID: 1030132939}

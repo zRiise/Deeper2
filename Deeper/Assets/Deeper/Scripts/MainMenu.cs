@@ -12,6 +12,7 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private AudioMixer audioMixer;
     [SerializeField] private Slider volumeSlider;
     [SerializeField] private TMP_Dropdown qualityDropdown;
+    [SerializeField] private Toggle fullscreenToggle;
 
     [SerializeField] private GameObject loadingScreen;
     [SerializeField] private TMP_Text loadingProgress;
@@ -40,9 +41,15 @@ public class MainMenu : MonoBehaviour
             PlayerPrefs.SetInt("fullscreen", 1);
 
         if (PlayerPrefs.GetInt("fullscreen") == 1)
+        {
             Screen.fullScreen = true;
+            fullscreenToggle.isOn = true;
+        }
         else
+        {
             Screen.fullScreen = false;
+            fullscreenToggle.isOn = false;
+        }
 
         // play menu music from audio manager
         audioManager.Play("MenuMusic");
