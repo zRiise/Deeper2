@@ -14,6 +14,7 @@ public class ChestBehaviour : MonoBehaviour
 
     private InventoryManager inventory;
     private UIManager ui;
+    private GameManager gameManager;
 
     // Start is called before the first frame update
     void Start()
@@ -24,12 +25,13 @@ public class ChestBehaviour : MonoBehaviour
         
         ui = FindAnyObjectByType<UIManager>();
         inventory = FindAnyObjectByType<InventoryManager>();
+        gameManager = FindObjectOfType<GameManager>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetButtonDown("Interact") && isTrigger)
+        if (Input.GetButtonDown("Interact") && isTrigger && !gameManager.gameIsPaused)
         {
             chestAnimation.SetTrigger("OpeningCondition");
             ui.HideInteractPopUp();
