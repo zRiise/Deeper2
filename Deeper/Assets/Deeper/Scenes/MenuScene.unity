@@ -3947,7 +3947,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sounds:
   - name: MenuMusic
-    clip: {fileID: 8300000, guid: 8a71aeafdeac6104d90022c77a136220, type: 3}
+    clip: {fileID: 8300000, guid: 7dff4e04a5d217b4eb8aa1790be39486, type: 3}
     mixer: {fileID: 24300002, guid: 0d48f9fcb4ff5274ea0778e15630bd54, type: 2}
     loop: 1
     volume: 1
