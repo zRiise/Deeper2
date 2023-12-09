@@ -52,12 +52,14 @@ public class GameManager : MonoBehaviour
 
     private void DetectInput()
     {
-        // test
+        /* GODMODE
+
         if(Input.GetKeyDown(KeyCode.H))
             Heal(20);
-        //test
         if(Input.GetKeyDown(KeyCode.R))
             gameMenu.PlayAgain();
+            
+        */
     }
 
     public void TakeDamage(int damage)
