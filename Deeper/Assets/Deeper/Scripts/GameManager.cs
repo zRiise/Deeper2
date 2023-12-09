@@ -15,6 +15,7 @@ public class GameManager : MonoBehaviour
     private float owlTime;
 
     private bool checkpointSet = false;
+    private bool isRespawning = false;
     private Vector3 checkpoint;
     [SerializeField] private GameObject checkpointPrefab;
     private GameObject checkpointObject;
@@ -68,7 +69,7 @@ public class GameManager : MonoBehaviour
         health = healthAfterDamage > 0 ? healthAfterDamage : 0;
         ui.SetHealth(health);
 
-        if (health == 0){
+        if (health == 0 && !isRespawning){
             Die();
         }
     }
@@ -88,7 +89,10 @@ public class GameManager : MonoBehaviour
         if (!checkpointSet)
             gameMenu.DeathMenu();
         else
+        {
+            isRespawning = true;
             StartCoroutine(Respawn());
+        }  
     }
 
     private void InitVariables()
@@ -143,9 +147,11 @@ public class GameManager : MonoBehaviour
         Destroy(checkpointObject);
         ragdoll.DisableRagdoll();
         controller.transform.SetPositionAndRotation(checkpoint, Quaternion.Euler(0,0,0));
+        yield return new WaitForSeconds(0.1f);
         health = maxHealth;
         ui.SetHealth(health);
         checkpointSet = false;
+        isRespawning = false;
     }
 
     private IEnumerator Owl()
