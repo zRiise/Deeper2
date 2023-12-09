@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using Application = UnityEngine.Device.Application;
 using Cursor = UnityEngine.Cursor;

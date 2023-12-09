@@ -10,7 +10,7 @@ public class GravityPotion : Item
     {
         FindObjectOfType<GameManager>().ReduceGravityScale();
         FindObjectOfType<UIManager>().TimerOn = true;
-        FindObjectOfType<UIManager>().TimeLeft = 4f;
+        FindObjectOfType<UIManager>().TimeLeft = 3f;
     }
 
 

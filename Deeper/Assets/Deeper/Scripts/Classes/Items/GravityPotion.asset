@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sprite: {fileID: 21300000, guid: 7edeaed6b4494bc4fbe52600c622bf39, type: 3}
   type: 2
-  description: Reduce gravity scale for 4 seconds (it can be used to go up!)
+  description: Reduce gravity scale for 3 seconds (it can be used to go up!)
