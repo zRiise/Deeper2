@@ -134,6 +134,15 @@ The world of the main level is composed by a huge abyss that starts with a reali
 ## Media List
 [LIST ALL THE MEDIA REQUIRED: interfaces, environment, characters, animations, music and sound effects]
 
+### Known problems
+1. Controller controls
+2. Camera settings (possible switch between first and third person?)
+3. Movement animations
+4. First layer too dispersive
+5. Checkpoint doesn't go back in time
+6. Players don't understand the rules of the game
+7. 
+
 ### Tasks & schedules
 1. Level design (Hanya & Smus) [COMPLETED]
 2. Inventory + storing chests items + UI (Davide) --> drop down menu to visualize all your stored items [COMPLETED]
@@ -143,9 +152,9 @@ The world of the main level is composed by a huge abyss that starts with a reali
 6. Settings menu [add controls view] (Riise) [COMPLETED]
 7. Platforms [spawn and movements] (Smus) [COMPLETED]
 8. Rendering distance, chunk concept (Zanna) [COMPLETED]
-9. Implement 3 items: checkpoint and potions (Riise) [IN PROGRESS]
-10. First layer of the map (Hanya) [IN PROGRESS]
-11. Second layer of the map (Smus and Zanna) [IN PROGRESS]
+9. Implement 3 items: checkpoint and potions (Riise) [COMPLETED]
+10. First layer of the map (Hanya) [COMPLETED]
+11. Second layer of the map (Smus and Zanna) [COMPLETED]
 12. Third layer of the map (Riise and Davide) [IN PROGRESS]
 13. Moving and timing platforms (Davide) [COMPLETED]
 14. UI design (Hanya) [COMPLETED]
@@ -154,9 +163,9 @@ The world of the main level is composed by a huge abyss that starts with a reali
 17. Create Endless mode [TO BEGIN]
 18. Create tutorial level [TO BEGIN]
 19. Create different difficulties [TO BEGIN]
-20. Improve chests (overlay meassages) (Riise) [IN PROGRESS]
-21. Add proper musics and sounds (Smus) [IN PROGRESS]
-22. Create an image to show a basic tutorial (Hanya) [IN PROGRESS]
+20. Improve chests (overlay meassages) (Riise) [COMPLETED]
+21. Add proper musics and sounds (Smus) [COMPLETED]
+22. Create an image to show a basic tutorial (Hanya) [COMPLETED]
 23. Adjust third persona camera (Smus) [IN PROGRESS]
 24. Create loading bar (Riise) [IN PROGRESS]
 
