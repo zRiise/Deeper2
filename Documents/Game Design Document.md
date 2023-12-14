@@ -141,7 +141,7 @@ The world of the main level is composed by a huge abyss that starts with a reali
 4. First layer too dispersive
 5. Checkpoint doesn't go back in time
 6. Players don't understand the rules of the game
-7. 
+7. UI difficult to see
 
 ### Tasks & schedules
 1. Level design (Hanya & Smus) [COMPLETED]
