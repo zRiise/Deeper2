@@ -8,7 +8,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float moveSpeed;
     [SerializeField] private float sprintMultiplier;
     [SerializeField] private float jumpForce;
-    [SerializeField] private float jumpHorizontalSpeed;
+    [SerializeField] private float airFriction;
     [SerializeField] public float gravityScale;
     [SerializeField] private float rotateSpeed;
     [SerializeField] private float minFallDamage;
@@ -28,7 +28,8 @@ public class PlayerController : MonoBehaviour
     private float horizontalInput;
     private float verticalInput;
     private Vector3 moveDirection;
-    [SerializeField] private float ySpeed;
+    private float ySpeed;
+    private float jumpHorizontalSpeed;
     private float sprint;
     private bool isGrounded;
     private bool isSliding;
@@ -89,6 +90,18 @@ public class PlayerController : MonoBehaviour
         // compute grounded movement
         moveDirection = sprint * moveSpeed * (transform.forward * verticalInput + transform.right * horizontalInput).normalized;
 
+        // if player is in mid-air speed decreases
+        if(!isGrounded)
+        {
+            moveDirection *= jumpHorizontalSpeed;
+            jumpHorizontalSpeed = jumpHorizontalSpeed > airFriction ? jumpHorizontalSpeed - 0.01f : airFriction;
+        }
+        else
+        {
+            // reset multiplier
+            jumpHorizontalSpeed = 1;
+        }
+
         // add vertical movement
         moveDirection += new Vector3(0, ySpeed, 0);
         
@@ -107,13 +120,10 @@ public class PlayerController : MonoBehaviour
             controller.Move(Time.deltaTime * velocity);
         }
         else
-        {
-            // speed changes based on ground or mid air
-            if(controller.isGrounded) 
-                controller.Move(Time.deltaTime * moveDirection);
-            else
-                controller.Move(Time.deltaTime * jumpHorizontalSpeed * moveDirection);
-
+        { 
+            // move character controller
+            controller.Move(Time.deltaTime * moveDirection);
+            
             // add animation and rotation of the player
             if(Mathf.Abs(moveDirection.x) >= 0.5f || Mathf.Abs(moveDirection.z) >= 0.5f)
             {
@@ -167,10 +177,12 @@ public class PlayerController : MonoBehaviour
             anim.SetBool("isGrounded", true);
             anim.SetBool("isJumping", false);
             anim.SetBool("isFalling", false);
+            anim.SetFloat("FallingSpeed", 0);
         }
         else
         {
             anim.SetBool("isGrounded", false);
+            anim.SetFloat("FallingSpeed", -ySpeed);
             anim.SetBool("isFalling", true);
         }
 
@@ -192,7 +204,6 @@ public class PlayerController : MonoBehaviour
                 if (fallDamage >= minFallDamage)
                 {
                     gameManager.TakeDamage((int)fallDamage);
-                    Debug.Log("Damage: " + fallDamage);
                 }
             }
             

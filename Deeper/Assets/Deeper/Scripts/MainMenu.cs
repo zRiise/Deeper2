@@ -1,6 +1,4 @@
-using System;
 using System.Collections;
-using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Audio;
@@ -11,6 +9,7 @@ public class MainMenu : MonoBehaviour
 {
     [SerializeField] private AudioMixer audioMixer;
     [SerializeField] private Slider volumeSlider;
+    [SerializeField] private Slider sensitivitySlider;
     [SerializeField] private TMP_Dropdown qualityDropdown;
     [SerializeField] private Toggle fullscreenToggle;
 
@@ -50,6 +49,11 @@ public class MainMenu : MonoBehaviour
             Screen.fullScreen = false;
             fullscreenToggle.isOn = false;
         }
+
+        // set the sensitivity to the last sensitivity value
+        if (!PlayerPrefs.HasKey("sensitivity"))
+            PlayerPrefs.SetInt("sensitivity", 50);
+        sensitivitySlider.value = PlayerPrefs.GetFloat("sensitivity");
 
         // play menu music from audio manager
         audioManager.Play("MenuMusic");
@@ -100,6 +104,12 @@ public class MainMenu : MonoBehaviour
 		audioMixer.SetFloat("volume", volume);
         PlayerPrefs.SetFloat("musicVolume", volume);
 	}
+
+    public void SetSensitivity(float sensitivity)
+    {
+        FindObjectOfType<CameraManager>().SetSensitivity(sensitivity);
+        PlayerPrefs.SetFloat("sensitivity", sensitivity);
+    }
 
     public void SetGraphics(int qualityIndex) {
 		QualitySettings.SetQualityLevel(qualityIndex);

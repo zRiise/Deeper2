@@ -157,7 +157,6 @@ public class GameManager : MonoBehaviour
     private IEnumerator Owl()
     {
         owlTime = Random.Range(0f, 60f);
-        Debug.Log(owlTime);
         yield return new WaitForSeconds(owlTime);
         audioManager.Play("GameMusicOwl");
     }
