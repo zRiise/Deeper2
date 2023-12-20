@@ -37,18 +37,25 @@ public class PlayerController : MonoBehaviour
 
     private GameManager gameManager;
     private AudioManager audioManager;
+    private UIManager ui;
 
     void Start()
     {
         // get main components
         audioManager = FindObjectOfType<AudioManager>();
         gameManager = FindObjectOfType<GameManager>();
+        ui = FindObjectOfType<UIManager>();
     }
 
     void Update()
     {
-        if (!gameManager.gameIsPaused)
+        if (!gameManager.gameIsPaused && !ui.inventoryOpen)
             DetectInput();
+        else
+        {
+            horizontalInput = 0;
+            verticalInput = 0;
+        }
 
         CheckGround();
     }
