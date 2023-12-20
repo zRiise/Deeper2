@@ -2,6 +2,7 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Audio;
+using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -57,6 +58,15 @@ public class MainMenu : MonoBehaviour
 
         // play menu music from audio manager
         audioManager.Play("MenuMusic");
+    }
+
+    private void Update()
+    {
+        GameObject selectedObject = EventSystem.current.currentSelectedGameObject;
+        if((selectedObject == null || selectedObject.activeInHierarchy == false) && Input.GetAxis("Vertical") != 0)
+        {
+            Selectable.allSelectablesArray[0].Select();
+        }
     }
     
     public void PlayGame()

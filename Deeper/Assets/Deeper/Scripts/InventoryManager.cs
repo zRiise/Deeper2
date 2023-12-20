@@ -7,7 +7,7 @@ using UnityEngine.UI;
 public class InventoryManager : MonoBehaviour
 {
     [SerializeField] private List<TextMeshProUGUI> numberItems;
-    [SerializeField] private List<Image> artworkImages;
+    [SerializeField] private List<GameObject> artworkImages;
 
     [SerializeField] private TextMeshProUGUI descriptionToDisplay;
     [SerializeField] private TextMeshProUGUI titleToDisplay;
@@ -83,14 +83,16 @@ public class InventoryManager : MonoBehaviour
             if (inventoryList[i].GetItem().GetItemType() != ItemType.Empty)
             {
                 numberItems[i].text = inventoryList[i].GetAmount().ToString();
-                artworkImages[i].sprite = inventoryList[i].GetItem().GetSprite();
-                artworkImages[i].transform.localScale = Vector3.one;
+                artworkImages[i].GetComponent<Image>().sprite = inventoryList[i].GetItem().GetSprite();
+                artworkImages[i].GetComponent<Image>().enabled = true;
+                artworkImages[i].GetComponent<Button>().enabled = true;
             }
             else
             {
                 numberItems[i].text = "";
-                artworkImages[i].sprite = inventoryList[i].GetItem().GetSprite();
-                artworkImages[i].transform.localScale = Vector3.zero;
+                artworkImages[i].GetComponent<Image>().sprite = inventoryList[i].GetItem().GetSprite();
+                artworkImages[i].GetComponent<Image>().enabled = false;
+                artworkImages[i].GetComponent<Button>().enabled = false;
             }
         }
     }

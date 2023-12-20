@@ -35,6 +35,7 @@ public class UIManager : MonoBehaviour
         if (Input.GetButtonDown("Inventory") && !gameManager.gameIsPaused)
         {
             showInventory.SetTrigger("Show");
+            Selectable.allSelectablesArray[0].Select();
 
             // cursor management
             if (!inventoryOpen)
