@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 public class UIManager : MonoBehaviour
@@ -22,12 +23,14 @@ public class UIManager : MonoBehaviour
     [SerializeField] private TMP_Text alertTxt;
     [SerializeField] private Image alertItemImage;
 
-    private bool inventoryOpen = false;
+    public bool inventoryOpen = false;
     private GameManager gameManager;
+    private CameraManager cameraManager;
 
     void Start()
     {
         gameManager = FindObjectOfType<GameManager>();
+        cameraManager = FindObjectOfType<CameraManager>();
     }
     
     void Update()
@@ -40,15 +43,29 @@ public class UIManager : MonoBehaviour
             // cursor management
             if (!inventoryOpen)
             {
+                cameraManager.SetSensitivity(0);
                 Cursor.lockState = CursorLockMode.None;
                 Cursor.visible = true;
                 inventoryOpen = true;
+
+                for(int i = 0; i < showInventory.transform.childCount; i++)
+                {
+                    GameObject itemCell = showInventory.transform.GetChild(i).transform.GetChild(1).gameObject;
+                    if (itemCell.GetComponent<Image>().enabled)
+                        itemCell.GetComponent<Button>().enabled = true;
+                }
             }
             else
             {
+                cameraManager.SetSensitivity(PlayerPrefs.GetFloat("sensitivity"));
                 Cursor.lockState = CursorLockMode.Locked;
                 Cursor.visible = false;
                 inventoryOpen = false;
+
+                for(int i = 0; i < showInventory.transform.childCount; i++)
+                {
+                    showInventory.transform.GetChild(i).transform.GetChild(1).GetComponent<Button>().enabled = false;
+                }
             }
         }
 
