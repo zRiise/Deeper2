@@ -28,7 +28,7 @@ public class PlayerController : MonoBehaviour
     private float horizontalInput;
     private float verticalInput;
     private Vector3 moveDirection;
-    private float ySpeed;
+    [SerializeField] private float ySpeed;
     private float jumpHorizontalSpeed;
     private float sprint;
     private bool isGrounded;

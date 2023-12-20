@@ -69,8 +69,11 @@ public class GameManager : MonoBehaviour
         health = healthAfterDamage > 0 ? healthAfterDamage : 0;
         ui.SetHealth(health);
 
-        if (health == 0 && !isRespawning){
-            Die();
+        if (health == 0 || damage >= 45){
+            if (!isRespawning)
+            {
+                Die();
+            }
         }
     }
 
