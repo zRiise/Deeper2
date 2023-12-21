@@ -1,4 +1,5 @@
 using System.Collections;
+using Cinemachine;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -20,7 +21,9 @@ public class GameManager : MonoBehaviour
     private GameObject checkpointObject;
     
     public bool gameIsPaused = false;
-    public static int gameMode;
+    public static int gameMode = 0;
+    public static Vector3 lastCheckpoint = Vector3.zero;
+    public bool isDead;
    
     void Start()
     {
@@ -43,7 +46,16 @@ public class GameManager : MonoBehaviour
         InvokeRepeating("UpdateInterval", 0f,100f);
 
         // initialization
-        InitVariables();
+        InitVariables();      
+
+        if (lastCheckpoint != Vector3.zero)
+        {
+            FindObjectOfType<CameraManager>().transform.SetParent(controller.transform);
+            FindObjectOfType<CinemachineVirtualCamera>().transform.SetParent(controller.transform);
+            controller.transform.position = lastCheckpoint;
+            FindObjectOfType<CameraManager>().transform.SetParent(null);
+            FindObjectOfType<CinemachineVirtualCamera>().transform.SetParent(null);
+        }
     }
 
     void Update()
@@ -88,6 +100,7 @@ public class GameManager : MonoBehaviour
     private void Die()
     {
         Debug.Log("Sorry, I'm dead");
+        isDead = true;
         ragdoll.EnableRagdoll();
 
         if (!checkpointSet)
@@ -102,6 +115,7 @@ public class GameManager : MonoBehaviour
     private void InitVariables()
     {
         health = maxHealth;
+        isDead = false;
         ui.SetMaxHealth(maxHealth);
     }
 
@@ -164,6 +178,7 @@ public class GameManager : MonoBehaviour
         ui.SetHealth(health);
         checkpointSet = false;
         isRespawning = false;
+        isDead = false;
     }
 
     private IEnumerator Owl()

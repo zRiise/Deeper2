@@ -105,8 +105,7 @@ public class FallingPlatform : MonoBehaviour
         // reset all variables
         body.useGravity = false;    
         isTriggered = false;
-        transform.position = initialPosition;
-        transform.rotation = initialRotation;
+        transform.SetPositionAndRotation(initialPosition, initialRotation);
         gameObject.GetComponent<Collider>().enabled = true;
         gameObject.GetComponent<MeshRenderer>().enabled = true;
         elapsedTime = 0;

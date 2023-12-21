@@ -448,6 +448,10 @@ PrefabInstance:
       value: Platform
       objectReference: {fileID: 0}
     - target: {fileID: 5552667457599930113, guid: 2545b8bdb5734324aaa1f93315b26b0b, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5552667457599930113, guid: 2545b8bdb5734324aaa1f93315b26b0b, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
@@ -642,6 +646,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1616164682}
     m_Modifications:
+    - target: {fileID: 812631432687085537, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 812631434498385730, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 1441313636294324539, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 3143845230849164726, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.26504835
@@ -694,9 +710,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5884820779110264840, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2088,6 +2112,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: GravityChest
       objectReference: {fileID: 0}
+    - target: {fileID: 2990431352298695615, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4099079736942933145, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4099079738885862458, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 4834326119901762888, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.26864472
@@ -2139,6 +2175,14 @@ PrefabInstance:
     - target: {fileID: 4834326119901762888, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837101792187965749, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8681006969845605655, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2282,9 +2326,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -10026,9 +10090,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -20296,7 +20380,7 @@ GameObject:
   - component: {fileID: 125031138}
   - component: {fileID: 125031140}
   - component: {fileID: 125031139}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Starting platform
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33765,9 +33849,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -34255,9 +34359,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -35972,7 +36096,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1040104119293704, guid: ef2beca9f8c75304b94167c309fbc0ce, type: 3}
       propertyPath: m_Layer
-      value: 9
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 4257397652188578, guid: ef2beca9f8c75304b94167c309fbc0ce, type: 3}
       propertyPath: m_LocalScale.x
@@ -38834,6 +38958,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 812631432687085537, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 812631434498385730, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 1441313636294324539, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 3143845230849164726, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_LocalPosition.x
       value: -20.851501
@@ -38874,9 +39010,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5884820779110264840, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -40799,6 +40943,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: GravityChest
       objectReference: {fileID: 0}
+    - target: {fileID: 2990431352298695615, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4099079736942933145, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4099079738885862458, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 4834326119901762888, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -26.1
@@ -40838,6 +40994,14 @@ PrefabInstance:
     - target: {fileID: 4834326119901762888, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5837101792187965749, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8681006969845605655, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -41102,9 +41266,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -51566,6 +51750,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 7b5f2f9ea19c74c659ab8ac969280fb2, type: 3}
   m_PrefabInstance: {fileID: 471504533}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &473271148 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+  m_PrefabInstance: {fileID: 839442268}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &476288520
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -51577,6 +51766,10 @@ PrefabInstance:
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 2136360161920034232, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_LocalScale.x
@@ -51629,6 +51822,22 @@ PrefabInstance:
     - target: {fileID: 2136360161920034232, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2961389953498838790, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4414209371716380111, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7503218862296162576, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7503218863033196979, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -54714,9 +54923,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -65763,9 +65992,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -67957,9 +68206,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -68030,6 +68299,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CheckPointChest
       objectReference: {fileID: 0}
+    - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 2136360161920034232, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.37790188
@@ -68081,6 +68354,22 @@ PrefabInstance:
     - target: {fileID: 2136360161920034232, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2961389953498838790, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4414209371716380111, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7503218862296162576, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7503218863033196979, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -70285,9 +70574,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -71856,7 +72165,7 @@ Transform:
   m_GameObject: {fileID: 669115893}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 53.8, y: -284.24594, z: 30.239998}
+  m_LocalPosition: {x: -74.94, y: 66.40407, z: -71.38}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -82292,9 +82601,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -87469,6 +87798,79 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1343857986832615462, guid: 5c95f024a98b89b42a26b42711a9386d, type: 3}
   m_PrefabInstance: {fileID: 839399594}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &839442268
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1274152635}
+    m_Modifications:
+    - target: {fileID: 5373569944732299286, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5706746218730147803, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5706746218730147803, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.747
+      objectReference: {fileID: 0}
+    - target: {fileID: 5706746218730147803, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 6294112943282796434, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_Name
+      value: FIxed Checkpoint
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -46.940002
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -103.649994
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 55.960014
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9928813
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.00000008088045
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.1191084
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000009702611
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 13.681
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091463096178283750, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d298c392e2f67a242ac56fb2bfa97f32, type: 3}
 --- !u!1 &839957739
 GameObject:
   m_ObjectHideFlags: 0
@@ -89028,9 +89430,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1616164682}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -112386,9 +112808,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -113342,7 +113784,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1408438332343814, guid: 4cb462533378a9348beaffd8ecf940c1, type: 3}
       propertyPath: m_Layer
-      value: 8
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 4439775848090838, guid: 4cb462533378a9348beaffd8ecf940c1, type: 3}
       propertyPath: m_LocalScale.x
@@ -132078,9 +132520,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -133102,9 +133564,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -138395,6 +138877,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 812631432687085537, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 812631434498385730, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 1441313636294324539, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 3143845230849164726, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.37790173
@@ -138443,9 +138937,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5884820779110264840, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -139831,9 +140333,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1616164682}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -149967,9 +150489,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 125031138}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -150927,9 +151469,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -154967,6 +155529,7 @@ Transform:
   - {fileID: 499316238}
   - {fileID: 201381053}
   - {fileID: 376176962}
+  - {fileID: 473271148}
   m_Father: {fileID: 2144078517}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1274331834
@@ -155882,9 +156445,29 @@ PrefabInstance:
       propertyPath: item
       value: 
       objectReference: {fileID: 11400000, guid: 7c1b722b4ab3d2843b058dbdc46d1218, type: 2}
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -156375,9 +156958,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -165676,6 +166279,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CheckPointChest
       objectReference: {fileID: 0}
+    - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 2136360161920034232, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.37790176
@@ -165723,6 +166330,22 @@ PrefabInstance:
     - target: {fileID: 2136360161920034232, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2961389953498838790, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4414209371716380111, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7503218862296162576, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7503218863033196979, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -167356,6 +167979,7 @@ MonoBehaviour:
   maxHealth: 100
   checkpointPrefab: {fileID: 6294112943282796434, guid: 33a403a4cf0a2694285e40b77c72bf8b, type: 3}
   gameIsPaused: 0
+  isDead: 0
 --- !u!4 &1348796755
 Transform:
   m_ObjectHideFlags: 0
@@ -185324,7 +185948,7 @@ Transform:
   m_GameObject: {fileID: 1511136841}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 53.8, y: -284.24594, z: 30.239998}
+  m_LocalPosition: {x: -74.94, y: 66.40407, z: -71.38}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -186715,9 +187339,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -190662,9 +191306,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -192847,9 +193511,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -194755,9 +195439,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -203304,9 +204008,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -203469,9 +204193,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -232269,6 +233013,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CheckPointChest
       objectReference: {fileID: 0}
+    - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 2136360161920034232, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_LocalPosition.x
       value: -44.566772
@@ -232308,6 +233056,22 @@ PrefabInstance:
     - target: {fileID: 2136360161920034232, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2961389953498838790, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4414209371716380111, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7503218862296162576, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7503218863033196979, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -232843,9 +233607,29 @@ PrefabInstance:
       propertyPath: item
       value: 
       objectReference: {fileID: 11400000, guid: e53feeaebca1a89478d38210062c361c, type: 2}
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: BandageChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -235359,9 +236143,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1274152635}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -240345,9 +241149,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -241345,9 +242169,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_LocalScale.x
@@ -265014,9 +265858,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1944135872}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -265336,9 +266200,29 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x
@@ -265582,9 +266466,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850305520272, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4945724850644619827, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5913876297373946511, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
+      objectReference: {fileID: 0}
+    - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: m_Layer
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8585165749167833443, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_LocalScale.x

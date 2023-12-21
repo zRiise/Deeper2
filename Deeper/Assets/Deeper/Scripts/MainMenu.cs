@@ -75,6 +75,7 @@ public class MainMenu : MonoBehaviour
         background.SetActive(false);
         loadingScreen.SetActive(true);
         GameManager.gameMode = mode;
+        GameManager.lastCheckpoint = Vector3.zero;
         StartCoroutine(LoadAsynchronously());
     }
 
