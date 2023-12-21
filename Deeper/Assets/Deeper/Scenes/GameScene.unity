@@ -714,6 +714,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 7022985822101876296, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
@@ -2176,6 +2180,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5767334977217328774, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5837101792187965749, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -2326,6 +2334,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -10089,6 +10101,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
@@ -33849,6 +33865,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -34359,6 +34379,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -39014,6 +39038,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 7022985822101876296, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
@@ -40995,6 +41023,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5767334977217328774, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5837101792187965749, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -41265,6 +41297,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
@@ -51763,6 +51799,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1616164682}
     m_Modifications:
+    - target: {fileID: 412052167081506216, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
@@ -54923,6 +54963,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -65992,6 +66036,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -68206,6 +68254,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -68295,6 +68347,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 412052167081506216, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
@@ -70574,6 +70630,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -82601,6 +82661,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -89430,6 +89494,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1616164682}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -112808,6 +112876,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -132520,6 +132592,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -133564,6 +133640,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -138941,6 +139021,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 7022985822101876296, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
@@ -140333,6 +140417,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1616164682}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -150489,6 +150577,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 125031138}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -151469,6 +151561,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -156445,6 +156541,10 @@ PrefabInstance:
       propertyPath: item
       value: 
       objectReference: {fileID: 11400000, guid: 7c1b722b4ab3d2843b058dbdc46d1218, type: 2}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -156958,6 +157058,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -166275,6 +166379,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 412052167081506216, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
@@ -187339,6 +187447,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -191306,6 +191418,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -193511,6 +193627,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -195438,6 +195558,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
@@ -204008,6 +204132,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -204193,6 +204321,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -233009,6 +233141,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1274152635}
     m_Modifications:
+    - target: {fileID: 412052167081506216, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
@@ -233607,6 +233743,10 @@ PrefabInstance:
       propertyPath: item
       value: 
       objectReference: {fileID: 11400000, guid: e53feeaebca1a89478d38210062c361c, type: 2}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -236143,6 +236283,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1274152635}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -241149,6 +241293,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -242168,6 +242316,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Layer
@@ -265858,6 +266010,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1944135872}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -266200,6 +266356,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10
@@ -266466,6 +266626,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2278496586887382013, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Layer
       value: 10

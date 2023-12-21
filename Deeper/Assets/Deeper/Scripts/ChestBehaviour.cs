@@ -1,14 +1,12 @@
-using System;
 using System.Collections;
-using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 
 public class ChestBehaviour : MonoBehaviour
 {
     [SerializeField] private Animator chestAnimation;
     [SerializeField] private ParticleSystem particles;
     [SerializeField] private Item item;
+    [SerializeField] private int difficulty;
     
     private bool isTrigger, isOpened;
 
@@ -26,6 +24,18 @@ public class ChestBehaviour : MonoBehaviour
         ui = FindAnyObjectByType<UIManager>();
         inventory = FindAnyObjectByType<InventoryManager>();
         gameManager = FindObjectOfType<GameManager>();
+
+        // checkpoint chests allowed only in normal mode (=1)
+        if(GameManager.gameMode != 1 && item.GetItemType() == ItemType.Checkpoint)
+        {
+            gameObject.SetActive(false);
+        }
+
+        // chests from lower difficulties aren't allowed
+        if(difficulty < GameManager.gameMode)
+        {
+            gameObject.SetActive(false);
+        }
     }
 
     // Update is called once per frame
@@ -33,7 +43,7 @@ public class ChestBehaviour : MonoBehaviour
     {
         if (Input.GetButtonDown("Interact") && isTrigger && !gameManager.gameIsPaused)
         {
-            chestAnimation.SetTrigger("OpeningCondition");
+            chestAnimation.SetBool("OpeningCondition", true);
             ui.HideInteractPopUp();
             isOpened = true;
             isTrigger = false;
@@ -53,7 +63,7 @@ public class ChestBehaviour : MonoBehaviour
     }
     private void OnTriggerExit(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && !isOpened)
         {
             ui.HideInteractPopUp();
             chestAnimation.SetBool("IdleCondition", false);

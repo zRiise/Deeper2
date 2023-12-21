@@ -21,7 +21,7 @@ public class GameManager : MonoBehaviour
     private GameObject checkpointObject;
     
     public bool gameIsPaused = false;
-    public static int gameMode = 0;
+    public static int gameMode = 1;
     public static Vector3 lastCheckpoint = Vector3.zero;
     public bool isDead;
    

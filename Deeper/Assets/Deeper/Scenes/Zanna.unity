@@ -965,6 +965,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7022985822101876296, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
@@ -2757,6 +2761,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5767334977217328774, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3009,6 +3017,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -8825,7 +8837,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1379991588}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!1 &34947852
 GameObject:
@@ -10277,6 +10288,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 473509101}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -11654,6 +11669,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
@@ -23446,7 +23465,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1003586221}
-  player: {fileID: 1093915982}
   speed: 10
 --- !u!4 &126109762 stripped
 Transform:
@@ -24785,6 +24803,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 473509101}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -37959,6 +37981,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -38276,7 +38302,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 673973602}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &228443851
 BoxCollider:
@@ -38455,6 +38480,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -44453,6 +44482,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7022985822101876296, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
@@ -46769,6 +46802,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5767334977217328774, guid: fcbd0d996c9facb4698038db1c05c78a, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -46958,6 +46995,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
@@ -52837,7 +52878,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1075945795}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &401675046
 MeshCollider:
@@ -59398,6 +59438,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1616164682}
     m_Modifications:
+    - target: {fileID: 412052167081506216, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
@@ -59619,7 +59663,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 138022767}
-  player: {fileID: 0}
   speed: 5
 --- !u!64 &479263994
 MeshCollider:
@@ -62852,6 +62895,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -72234,6 +72281,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 473509101}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -72680,7 +72731,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 852597069}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1001 &568619172
 PrefabInstance:
@@ -75093,6 +75143,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -77289,7 +77343,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 264473430}
-  player: {fileID: 0}
   speed: 5
 --- !u!64 &626462785
 MeshCollider:
@@ -78094,6 +78147,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest (1)
@@ -78163,6 +78220,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 412052167081506216, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
@@ -80572,6 +80633,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -83456,7 +83521,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 564810005}
-  player: {fileID: 0}
   speed: 3
 --- !u!64 &679146750
 MeshCollider:
@@ -84085,7 +84149,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1313705524}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &684279537
 MeshCollider:
@@ -89406,7 +89469,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1615777323}
-  player: {fileID: 1093915982}
   speed: 1.5
 --- !u!4 &735601811 stripped
 Transform:
@@ -92370,7 +92432,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 596279294}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &761541066
 BoxCollider:
@@ -93929,6 +93990,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
@@ -101215,6 +101280,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1616164682}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (1)
@@ -117258,7 +117327,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 319082549}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &903349707
 MeshCollider:
@@ -119725,7 +119793,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1829354287}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &932443627
 MeshCollider:
@@ -122050,7 +122117,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1631731671}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &952347394
 BoxCollider:
@@ -122617,7 +122683,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 462645601}
-  player: {fileID: 1093915982}
   speed: 5
 --- !u!64 &957174888
 MeshCollider:
@@ -126193,6 +126258,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (3)
@@ -126821,7 +126890,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 953340807}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!4 &1005439258
 Transform:
@@ -133145,6 +133213,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 473509101}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -146205,6 +146277,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 473509101}
     m_Modifications:
+    - target: {fileID: 412052167081506216, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
@@ -146513,6 +146589,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
@@ -147693,6 +147773,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -153112,6 +153196,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7022985822101876296, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
@@ -153278,11 +153366,6 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: 4888588471481040, guid: cc0fd657b60ef8c499b057056b948f16, type: 3}
   m_PrefabInstance: {fileID: 383343930}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1093915982 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 9022368095340022700, guid: 60e96bd0c5252304186184636e0e524c, type: 3}
-  m_PrefabInstance: {fileID: 1047727250}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1096183243
 GameObject:
@@ -154405,6 +154488,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1616164682}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (2)
@@ -162771,6 +162858,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 473509101}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest (2)
@@ -167318,6 +167409,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 125031138}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -168525,6 +168620,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1332238930}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -170939,7 +171038,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1198830181}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &1259493702
 BoxCollider:
@@ -174353,6 +174451,10 @@ PrefabInstance:
       propertyPath: item
       value: 
       objectReference: {fileID: 11400000, guid: 7c1b722b4ab3d2843b058dbdc46d1218, type: 2}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (1)
@@ -174846,6 +174948,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -176400,7 +176506,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1527877574}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1303918538
 MeshCollider:
@@ -176576,7 +176681,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1488566048}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1001 &1305047453
 PrefabInstance:
@@ -184981,6 +185085,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 412052167081506216, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
@@ -186158,7 +186266,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 2120486530}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1342482920
 MeshCollider:
@@ -186793,6 +186900,7 @@ MonoBehaviour:
   maxHealth: 100
   checkpointPrefab: {fileID: 6294112943282796434, guid: 33a403a4cf0a2694285e40b77c72bf8b, type: 3}
   gameIsPaused: 0
+  isDead: 0
 --- !u!4 &1348796755
 Transform:
   m_ObjectHideFlags: 0
@@ -187891,7 +187999,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1419111628}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1 &1364331800
 GameObject:
@@ -202310,7 +202417,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 152961017}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1465119641
 MeshCollider:
@@ -203636,6 +203742,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 473509101}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest (1)
@@ -203749,7 +203859,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1297134739}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1480895464
 MeshCollider:
@@ -208035,6 +208144,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
@@ -212532,6 +212645,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -214857,6 +214974,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest (2)
@@ -217011,7 +217132,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1657758947}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1 &1619212059
 GameObject:
@@ -217433,6 +217553,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
@@ -226623,6 +226747,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -226898,6 +227026,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2022312723}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
       value: BandageChest
@@ -230103,7 +230235,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1169447776}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!1001 &1699918711
 PrefabInstance:
@@ -240198,7 +240329,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 408752798}
-  player: {fileID: 0}
   speed: 3
 --- !u!64 &1760976021
 MeshCollider:
@@ -257434,6 +257564,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1274152635}
     m_Modifications:
+    - target: {fileID: 412052167081506216, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1656410868805347624, guid: c4231a2d6f3dfaf4ca5fe3d927b50b80, type: 3}
       propertyPath: m_Name
       value: CheckPointChest
@@ -261039,7 +261173,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1169887666}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1001 &1885254402
 PrefabInstance:
@@ -261306,7 +261439,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 923624186}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1886262318
 MeshCollider:
@@ -261338,6 +261470,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1274152635}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -265388,6 +265524,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7022985822101876296, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8767697562415452131, guid: 4afd6989e604ac84e881e665e032bd3f, type: 3}
       propertyPath: m_Name
       value: FallChest
@@ -267080,6 +267220,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest (1)
@@ -268079,6 +268223,10 @@ PrefabInstance:
     - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: inventory
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
+      propertyPath: difficulty
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: df87847d6d6c2b644b3694ad7532b36d, type: 3}
       propertyPath: m_Name
@@ -286064,7 +286212,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 580541084}
-  player: {fileID: 0}
   speed: 3
 --- !u!64 &2045518549
 MeshCollider:
@@ -294176,6 +294323,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1944135872}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -294498,6 +294649,10 @@ PrefabInstance:
       propertyPath: inventory
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -294779,6 +294934,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1212028007}
     m_Modifications:
+    - target: {fileID: 2144233185134507706, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
+      propertyPath: difficulty
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6214304943719547798, guid: accaebbf59b2b0d47b558ee589df31e4, type: 3}
       propertyPath: m_Name
       value: MedikitChest
@@ -297871,7 +298030,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 577578422}
-  player: {fileID: 1093915982}
   speed: 1.5
 --- !u!1 &2117236822
 GameObject:
@@ -303659,7 +303817,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 495000480}
-  player: {fileID: 0}
   speed: 3
 --- !u!64 &2123068583
 MeshCollider:
@@ -311498,7 +311655,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 431441323}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &1990266717284801990
 BoxCollider:
