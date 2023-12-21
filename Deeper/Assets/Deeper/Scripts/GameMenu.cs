@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 using Application = UnityEngine.Device.Application;
 using Cursor = UnityEngine.Cursor;
 
@@ -49,6 +50,7 @@ public class GameMenu : MonoBehaviour
         // show cursor
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
+        Selectable.allSelectablesArray[0].Select();
     }
 
     public void LoadMenu()
