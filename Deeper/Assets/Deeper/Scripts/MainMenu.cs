@@ -22,7 +22,6 @@ public class MainMenu : MonoBehaviour
 
     [SerializeField] private AudioManager audioManager;
 
-
     void Start()
     {
         // set the volume slider to the last volume value
@@ -69,12 +68,13 @@ public class MainMenu : MonoBehaviour
         }
     }
     
-    public void PlayGame()
+    public void PlayGame(int mode)
     {
         //SceneManager.LoadScene(1);
         mainMenu.SetActive(false);
         background.SetActive(false);
         loadingScreen.SetActive(true);
+        GameManager.gameMode = mode;
         StartCoroutine(LoadAsynchronously());
     }
 

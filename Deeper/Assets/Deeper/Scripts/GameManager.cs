@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
     private GameObject checkpointObject;
     
     public bool gameIsPaused = false;
+    public static int gameMode;
    
     void Start()
     {
