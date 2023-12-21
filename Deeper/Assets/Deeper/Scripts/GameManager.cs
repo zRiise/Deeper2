@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject checkpointPrefab;
     private GameObject checkpointObject;
     public bool gameIsPaused = false;
+    public static int gameMode;
    
     void Start()
     {
