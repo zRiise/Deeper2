@@ -1,11 +1,8 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class AirPlatform : MonoBehaviour
 {
     [SerializeField] private WayPointManager waypointPath;
-    [SerializeField] private GameObject player;
     [SerializeField] private float speed;
     private int targetWaypointIndex;
     private Transform previousWaypoint;
@@ -59,13 +56,11 @@ public class AirPlatform : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
         startMove = true;
-        if (other.gameObject.CompareTag("Player"))
+        if (other.gameObject.CompareTag("Player") || other.gameObject.CompareTag("CheckPoint"))
         {
             other.transform.SetParent(transform);
-            other.transform.SetParent(player.transform);
-            player.transform.SetParent(transform);
-
         }
+        
     }
 
     private void OnTriggerExit(Collider other)

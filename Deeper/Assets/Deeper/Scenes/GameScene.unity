@@ -7948,7 +7948,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1379991588}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!1 &34947852
 GameObject:
@@ -20358,7 +20357,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1003586221}
-  player: {fileID: 1093915982}
   speed: 10
 --- !u!4 &126109762 stripped
 Transform:
@@ -34079,7 +34077,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 673973602}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &228443851
 BoxCollider:
@@ -46002,7 +45999,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1075945795}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &401675046
 MeshCollider:
@@ -51897,7 +51893,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 138022767}
-  player: {fileID: 0}
   speed: 5
 --- !u!64 &479263994
 MeshCollider:
@@ -63874,7 +63869,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 852597069}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1001 &569040392
 PrefabInstance:
@@ -67534,7 +67528,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 264473430}
-  player: {fileID: 0}
   speed: 5
 --- !u!64 &626462785
 MeshCollider:
@@ -71863,7 +71856,7 @@ Transform:
   m_GameObject: {fileID: 669115893}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -74.94, y: 66.40407, z: -71.38}
+  m_LocalPosition: {x: 53.8, y: -284.24594, z: 30.239998}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -72604,7 +72597,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 564810005}
-  player: {fileID: 0}
   speed: 3
 --- !u!64 &679146750
 MeshCollider:
@@ -73313,7 +73305,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1313705524}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &684279537
 MeshCollider:
@@ -78170,7 +78161,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1615777323}
-  player: {fileID: 1093915982}
   speed: 1.5
 --- !u!4 &735601811 stripped
 Transform:
@@ -80923,7 +80913,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 596279294}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &761541066
 BoxCollider:
@@ -88414,7 +88403,7 @@ MonoBehaviour:
   m_Navigation:
     m_Mode: 4
     m_WrapAround: 0
-    m_SelectOnUp: {fileID: 0}
+    m_SelectOnUp: {fileID: 513348028}
     m_SelectOnDown: {fileID: 1092078618}
     m_SelectOnLeft: {fileID: 1628536453}
     m_SelectOnRight: {fileID: 0}
@@ -104365,7 +104354,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 319082549}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &903349707
 MeshCollider:
@@ -106604,7 +106592,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1829354287}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &932443627
 MeshCollider:
@@ -108733,7 +108720,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1631731671}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &952347394
 BoxCollider:
@@ -109408,7 +109394,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 462645601}
-  player: {fileID: 1093915982}
   speed: 5
 --- !u!64 &957174888
 MeshCollider:
@@ -112955,7 +112940,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 953340807}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!4 &1005439258
 Transform:
@@ -124976,7 +124960,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6874646406892102372, guid: 60e96bd0c5252304186184636e0e524c, type: 3}
       propertyPath: groundMask.m_Bits
-      value: 311
+      value: 823
       objectReference: {fileID: 0}
     - target: {fileID: 6874646406892102372, guid: 60e96bd0c5252304186184636e0e524c, type: 3}
       propertyPath: fallDamageMultiplier
@@ -138834,11 +138818,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 24be8e1643b8a474fbb57fcda8a1c454, type: 3}
---- !u!1 &1093915982 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 9022368095340022700, guid: 60e96bd0c5252304186184636e0e524c, type: 3}
-  m_PrefabInstance: {fileID: 1047727250}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1096183243
 GameObject:
   m_ObjectHideFlags: 0
@@ -152891,7 +152870,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1198830181}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &1259493702
 BoxCollider:
@@ -157621,7 +157599,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1527877574}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1303918538
 MeshCollider:
@@ -157797,7 +157774,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1488566048}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1001 &1305047453
 PrefabInstance:
@@ -166746,7 +166722,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 2120486530}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1342482920
 MeshCollider:
@@ -168454,7 +168429,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1419111628}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1 &1364331800
 GameObject:
@@ -170404,6 +170378,10 @@ PrefabInstance:
     - target: {fileID: 400000, guid: b2db04363402831458a55ca9c7a4b151, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2300000, guid: b2db04363402831458a55ca9c7a4b151, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -181916,7 +181894,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 152961017}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1465119641
 MeshCollider:
@@ -182905,7 +182882,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1297134739}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1480895464
 MeshCollider:
@@ -185348,7 +185324,7 @@ Transform:
   m_GameObject: {fileID: 1511136841}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -74.94, y: 66.40407, z: -71.38}
+  m_LocalPosition: {x: 53.8, y: -284.24594, z: 30.239998}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -194509,7 +194485,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1657758947}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1 &1619212059
 GameObject:
@@ -195418,7 +195393,7 @@ MonoBehaviour:
   m_Navigation:
     m_Mode: 4
     m_WrapAround: 0
-    m_SelectOnUp: {fileID: 0}
+    m_SelectOnUp: {fileID: 1999890278}
     m_SelectOnDown: {fileID: 2125655612}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 848633081}
@@ -206598,7 +206573,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1169447776}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!1 &1700163712
 GameObject:
@@ -216261,7 +216235,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 408752798}
-  player: {fileID: 0}
   speed: 3
 --- !u!64 &1760976021
 MeshCollider:
@@ -235167,7 +235140,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 1169887666}
-  player: {fileID: 1093915982}
   speed: 3
 --- !u!1001 &1885254402
 PrefabInstance:
@@ -235356,7 +235328,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 923624186}
-  player: {fileID: 1093915982}
   speed: 2
 --- !u!64 &1886262318
 MeshCollider:
@@ -257490,7 +257461,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 580541084}
-  player: {fileID: 0}
   speed: 3
 --- !u!64 &2045518549
 MeshCollider:
@@ -268394,7 +268364,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 577578422}
-  player: {fileID: 1093915982}
   speed: 1.5
 --- !u!1 &2117236822
 GameObject:
@@ -273808,7 +273777,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 495000480}
-  player: {fileID: 0}
   speed: 3
 --- !u!64 &2123068583
 MeshCollider:
@@ -281309,7 +281277,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waypointPath: {fileID: 431441323}
-  player: {fileID: 1093915982}
   speed: 6
 --- !u!65 &1990266717284801990
 BoxCollider:

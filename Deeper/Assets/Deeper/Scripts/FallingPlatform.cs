@@ -13,6 +13,9 @@ public class FallingPlatform : MonoBehaviour
     private Vector3 rightPosition;
     private Vector3 leftPosition;
 
+    private Vector3 initialPosition;
+    private Quaternion initialRotation;
+
     private float elapsedTime;
     private Vector3 nextTarget;
     private Vector3 startPosition;
@@ -24,6 +27,8 @@ public class FallingPlatform : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        initialPosition = transform.position;
+        initialRotation = transform.rotation;
         elapsedTime = 0;
         startPosition = transform.position;
         rightPosition = transform.position + new Vector3(Xshift, 0, Zshift);
@@ -83,6 +88,28 @@ public class FallingPlatform : MonoBehaviour
         isShaking = false;
         body.isKinematic = false;
         body.useGravity = true;
-        Destroy(gameObject, timeToDespawn);
+        yield return new WaitForSeconds(timeToDespawn);
+        // don't destroy because they can be respawned
+        body.isKinematic = true;
+        gameObject.GetComponent<Collider>().enabled = false;
+        gameObject.GetComponent<MeshRenderer>().enabled = false;
+        //Destroy(gameObject, timeToDespawn);
+    }
+
+    public void Respawn()
+    {
+        // stop the falling
+        StopAllCoroutines();
+        body.isKinematic = true;    
+        
+        // reset all variables
+        body.useGravity = false;    
+        isTriggered = false;
+        transform.position = initialPosition;
+        transform.rotation = initialRotation;
+        gameObject.GetComponent<Collider>().enabled = true;
+        gameObject.GetComponent<MeshRenderer>().enabled = true;
+        elapsedTime = 0;
+        body.isKinematic = false;
     }
 }

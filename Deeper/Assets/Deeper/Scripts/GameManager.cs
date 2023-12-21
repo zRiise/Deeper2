@@ -1,5 +1,4 @@
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -19,6 +18,7 @@ public class GameManager : MonoBehaviour
     private Vector3 checkpoint;
     [SerializeField] private GameObject checkpointPrefab;
     private GameObject checkpointObject;
+    
     public bool gameIsPaused = false;
    
     void Start()
@@ -69,7 +69,7 @@ public class GameManager : MonoBehaviour
         health = healthAfterDamage > 0 ? healthAfterDamage : 0;
         ui.SetHealth(health);
 
-        if (health == 0 || damage >= 45){
+        if (health == 0){
             if (!isRespawning)
             {
                 Die();
@@ -147,11 +147,19 @@ public class GameManager : MonoBehaviour
     private IEnumerator Respawn()
     {
         yield return new WaitForSeconds(2f);
+
+        // respawn all falling platforms
+        foreach(FallingPlatform fallingPlatform in FindObjectsOfType<FallingPlatform>())
+        {
+            fallingPlatform.Respawn();
+        }
+
+        checkpoint = checkpointObject.transform.position;
         Destroy(checkpointObject);
         ragdoll.DisableRagdoll();
         controller.transform.SetPositionAndRotation(checkpoint, Quaternion.Euler(0,0,0));
         yield return new WaitForSeconds(0.1f);
-        health = maxHealth;
+        health = maxHealth / 2;
         ui.SetHealth(health);
         checkpointSet = false;
         isRespawning = false;

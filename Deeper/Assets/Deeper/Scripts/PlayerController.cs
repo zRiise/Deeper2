@@ -210,6 +210,7 @@ public class PlayerController : MonoBehaviour
                 float fallDamage = MathF.Pow(-ySpeed, 2.5f) * fallDamageMultiplier * 0.003f;
                 if (fallDamage >= minFallDamage)
                 {
+                    fallDamage = fallDamage > 45 ? 100 : fallDamage;
                     gameManager.TakeDamage((int)fallDamage);
                 }
             }
