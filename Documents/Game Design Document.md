@@ -136,12 +136,12 @@ The world of the main level is composed by a huge abyss that starts with a reali
 
 ### Known problems
 1. Controller controls
-2. Camera settings (possible switch between first and third person?)
+2. Camera settings (possible switch between first and third person?) [SOLVED]
 3. Movement animations
 4. First layer too dispersive
 5. Checkpoint doesn't go back in time
 6. Players don't understand the rules of the game
-7. UI difficult to see
+7. UI difficult to see [SOLVED]
 
 ### Tasks & schedules
 1. Level design (Hanya & Smus) [COMPLETED]
@@ -155,19 +155,24 @@ The world of the main level is composed by a huge abyss that starts with a reali
 9. Implement 3 items: checkpoint and potions (Riise) [COMPLETED]
 10. First layer of the map (Hanya) [COMPLETED]
 11. Second layer of the map (Smus and Zanna) [COMPLETED]
-12. Third layer of the map (Riise and Davide) [IN PROGRESS]
+12. Third layer of the map (Riise and Davide) [COMPLETED]
 13. Moving and timing platforms (Davide) [COMPLETED]
 14. UI design (Hanya) [COMPLETED]
 15. Game Story (Zanna) [IN PROGRESS]
 16. Fill GDD with more info (ALL) [IN PROGRESS]
-17. Create Endless mode [TO BEGIN]
-18. Create tutorial level [TO BEGIN]
-19. Create different difficulties [TO BEGIN]
+17. Create Endless mode [ABORTED]
+18. Create tutorial level [ABORTED]
+19. Create different difficulties [COMPLETED]
 20. Improve chests (overlay meassages) (Riise) [COMPLETED]
 21. Add proper musics and sounds (Smus) [COMPLETED]
 22. Create an image to show a basic tutorial (Hanya) [COMPLETED]
-23. Adjust third persona camera (Smus) [IN PROGRESS]
-24. Create loading bar (Riise) [IN PROGRESS]
+23. Adjust third persona camera (Smus) [COMPLETED]
+24. Create loading bar (Riise) [COMPLETED]
+25. Debuff potions (Riise) [IN PROGRESS]
+26. Endgame (Smus) [IN PROGRESS]
+27. Fix known problems (Zanna) [IN PROGRESS]
+28. Notes UI (Davide) [IN PROGRESS]
+29. Cutscenes (Hanya) [IN PROGRESS]
 
 
 ### Deadlines
@@ -205,5 +210,9 @@ Tuesday 5th december
  
 After prototype submission (deadline TBD)
 17, 18, 19
+
+Saturday 30th december
+* To complete:
+  * 15, 25, 26, 27, 28, 29
 
 Future deadlines will be defined based on what we have achieved!
