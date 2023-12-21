@@ -138,8 +138,8 @@ The world of the main level is composed by a huge abyss that starts with a reali
 1. Controller controls
 2. Camera settings (possible switch between first and third person?) [SOLVED]
 3. Movement animations
-4. First layer too dispersive
-5. Checkpoint doesn't go back in time
+4. First layer too dispersive 
+5. Checkpoint doesn't go back in time [SOLVED]
 6. Players don't understand the rules of the game
 7. UI difficult to see [SOLVED]
 
@@ -171,7 +171,7 @@ The world of the main level is composed by a huge abyss that starts with a reali
 25. Debuff potions (Riise) [IN PROGRESS]
 26. Endgame (Smus) [IN PROGRESS]
 27. Fix known problems (Zanna) [IN PROGRESS]
-28. Notes UI (Davide) [IN PROGRESS]
+28. Notes UI (Davide) [COMPLETED]
 29. Cutscenes (Hanya) [IN PROGRESS]
 
 
