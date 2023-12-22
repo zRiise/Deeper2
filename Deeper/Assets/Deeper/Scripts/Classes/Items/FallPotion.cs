@@ -6,13 +6,12 @@ using UnityEngine;
 public class FallPotion : Item
 {
 
+
     public override void Use()
     {
-        FindObjectOfType<GameManager>().CancelFallDamage();
-        FindObjectOfType<UIManager>().TimerOn = true;
-        FindObjectOfType<UIManager>().TimeLeft = 2f;
+        GameManager.activeFallPotion = true;
+        FindObjectOfType<GameManager>().ReduceFallDamage(this);
     }
 
 
 }
-

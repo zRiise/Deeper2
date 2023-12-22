@@ -6,11 +6,12 @@ using UnityEngine;
 public class GravityPotion : Item
 {
 
+
     public override void Use()
     {
-        FindObjectOfType<GameManager>().ReduceGravityScale();
-        FindObjectOfType<UIManager>().TimerOn = true;
-        FindObjectOfType<UIManager>().TimeLeft = 3f;
+        GameManager.activeGravityPotion = true;
+        FindObjectOfType<GameManager>().ReduceGravityScale(this);
+
     }
 
 

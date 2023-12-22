@@ -24,6 +24,10 @@ public class GameManager : MonoBehaviour
     public static int gameMode = 1;
     public static Vector3 lastCheckpoint = Vector3.zero;
     public bool isDead;
+    public static bool activeFallPotion = false;
+    private float fallDamage;
+    public static bool activeGravityPotion = false;
+    private float gravityScale;
    
     void Start()
     {
@@ -119,20 +123,21 @@ public class GameManager : MonoBehaviour
         ui.SetMaxHealth(maxHealth);
     }
 
-    public void CancelFallDamage()
+    public void ReduceFallDamage(Item item)
     {
+        ui.ActiveItemBanner(item.GetSprite());
         inventory.canUse = false;
-        float fallDamage = controller.fallDamageMultiplier;
-        controller.fallDamageMultiplier = 0;
-        StartCoroutine(RestoreDamage(fallDamage));
+        fallDamage = controller.fallDamageMultiplier;
+        controller.fallDamageMultiplier = fallDamage / 4 * 3;
     }
 
-    public void ReduceGravityScale()
+    public void ReduceGravityScale(Item item)
     {
+        ui.ActiveItemBanner(item.GetSprite());
         inventory.canUse = false;
-        float gravity = controller.gravityScale;
+        gravityScale = controller.gravityScale;
         controller.gravityScale = 2f;
-        StartCoroutine(RestoreGravity(gravity));
+
     }
 
     public void SetCheckpoint()
@@ -145,18 +150,27 @@ public class GameManager : MonoBehaviour
         checkpointObject = Instantiate(checkpointPrefab, checkpoint, controller.transform.rotation);
     }
 
-    private IEnumerator RestoreDamage(float fallDamage)
+    public void RestoreDamage()
     {
-        yield return new WaitForSeconds(3f);
+        activeFallPotion = false;
         controller.fallDamageMultiplier = fallDamage;
         inventory.canUse = true;
+        ui.DisactiveItemBanner();
     }
 
-    private IEnumerator RestoreGravity(float gravity)
+    public void RestoreGravity()
     {
-        yield return new WaitForSeconds(4f);
-        controller.gravityScale = gravity;
+        StartCoroutine(ResetGravity());
+    }
+
+    private IEnumerator ResetGravity()
+    {
+        yield return new WaitForSeconds(3f);
+        controller.gravityScale = gravityScale;
+        activeGravityPotion = false;
+        controller.gravityScale = gravityScale;
         inventory.canUse = true;
+        ui.DisactiveItemBanner();
     }
 
     private IEnumerator Respawn()
