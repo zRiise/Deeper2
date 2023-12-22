@@ -6,12 +6,12 @@ using UnityEngine;
 public class FallPotion : Item
 {
 
+
     public override void Use()
     {
         GameManager.activeFallPotion = true;
-        FindObjectOfType<GameManager>().ReduceFallDamage();
+        FindObjectOfType<GameManager>().ReduceFallDamage(this);
     }
 
 
 }
-
