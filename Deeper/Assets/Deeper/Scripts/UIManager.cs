@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Net.Mime;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -11,11 +12,14 @@ public class UIManager : MonoBehaviour
     public Slider healthBar;
     public Gradient healthGradient;
     public Image healthFill;
-    public TMP_Text TimerTxt;
+
     public float TimeLeft;
     [SerializeField] public bool TimerOn = false;
     [SerializeField] private Animator showInventory;
-    [SerializeField] private GameObject timerItem;
+    [SerializeField] private GameObject itemActiveBanner;
+    [SerializeField] private Image itemActiveImage;
+    [SerializeField] private GameObject timer;
+    [SerializeField] private TMP_Text TimerTxt;
 
     [SerializeField] private GameObject interactPopUp;
 
@@ -71,7 +75,7 @@ public class UIManager : MonoBehaviour
 
         if (TimerOn)
         {
-            timerItem.SetActive(true);
+            timer.SetActive(true);
             if (TimeLeft > 0)
             {
                 TimeLeft -= Time.deltaTime;
@@ -81,9 +85,10 @@ public class UIManager : MonoBehaviour
             {
                 TimeLeft = 0;
                 TimerOn = false;
-                timerItem.SetActive(false);
+                timer.SetActive(false);
             }
         }
+
     }
 
     void UpdateTimer(float currentTime)
@@ -94,7 +99,17 @@ public class UIManager : MonoBehaviour
 
     }
 
-    
+    public void ActiveItemBanner(Sprite itemImage)
+    {
+        itemActiveBanner.SetActive(true);
+        itemActiveImage.sprite = itemImage;
+    }
+
+    public void DisactiveItemBanner()
+    {
+        itemActiveBanner.SetActive(false);
+    }
+
     public void SetMaxHealth(int maxHealth)
     {
         healthBar.maxValue = maxHealth;

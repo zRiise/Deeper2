@@ -123,18 +123,21 @@ public class GameManager : MonoBehaviour
         ui.SetMaxHealth(maxHealth);
     }
 
-    public void ReduceFallDamage()
+    public void ReduceFallDamage(Item item)
     {
+        ui.ActiveItemBanner(item.GetSprite());
         inventory.canUse = false;
         fallDamage = controller.fallDamageMultiplier;
         controller.fallDamageMultiplier = fallDamage / 4 * 3;
     }
 
-    public void ReduceGravityScale()
+    public void ReduceGravityScale(Item item)
     {
+        ui.ActiveItemBanner(item.GetSprite());
         inventory.canUse = false;
         gravityScale = controller.gravityScale;
         controller.gravityScale = 2f;
+
     }
 
     public void SetCheckpoint()
@@ -152,13 +155,22 @@ public class GameManager : MonoBehaviour
         activeFallPotion = false;
         controller.fallDamageMultiplier = fallDamage;
         inventory.canUse = true;
+        ui.DisactiveItemBanner();
     }
 
     public void RestoreGravity()
     {
+        StartCoroutine(ResetGravity());
+    }
+
+    private IEnumerator ResetGravity()
+    {
+        yield return new WaitForSeconds(3f);
+        controller.gravityScale = gravityScale;
         activeGravityPotion = false;
         controller.gravityScale = gravityScale;
         inventory.canUse = true;
+        ui.DisactiveItemBanner();
     }
 
     private IEnumerator Respawn()
