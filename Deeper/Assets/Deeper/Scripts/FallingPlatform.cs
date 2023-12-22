@@ -93,6 +93,14 @@ public class FallingPlatform : MonoBehaviour
         body.isKinematic = true;
         gameObject.GetComponent<Collider>().enabled = false;
         gameObject.GetComponent<MeshRenderer>().enabled = false;
+        foreach (Collider col in transform.GetComponentsInChildren<Collider>())
+        {
+            col.enabled = false;
+        }
+        foreach (MeshRenderer mesh in transform.GetComponentsInChildren<MeshRenderer>())
+        {
+            mesh.enabled = false;
+        }
         //Destroy(gameObject, timeToDespawn);
     }
 
@@ -108,6 +116,14 @@ public class FallingPlatform : MonoBehaviour
         transform.SetPositionAndRotation(initialPosition, initialRotation);
         gameObject.GetComponent<Collider>().enabled = true;
         gameObject.GetComponent<MeshRenderer>().enabled = true;
+        foreach (Collider col in transform.GetComponentsInChildren<Collider>())
+        {
+            col.enabled = true;
+        }
+        foreach (MeshRenderer mesh in transform.GetComponentsInChildren<MeshRenderer>())
+        {
+            mesh.enabled = true;
+        }
         elapsedTime = 0;
         body.isKinematic = false;
     }
