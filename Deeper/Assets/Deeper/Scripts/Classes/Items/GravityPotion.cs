@@ -8,9 +8,8 @@ public class GravityPotion : Item
 
     public override void Use()
     {
+        GameManager.activeGravityPotion = true;
         FindObjectOfType<GameManager>().ReduceGravityScale();
-        FindObjectOfType<UIManager>().TimerOn = true;
-        FindObjectOfType<UIManager>().TimeLeft = 3f;
     }
 
 

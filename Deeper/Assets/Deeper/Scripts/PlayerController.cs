@@ -210,14 +210,25 @@ public class PlayerController : MonoBehaviour
                 float fallDamage = MathF.Pow(-ySpeed, 2.5f) * fallDamageMultiplier * 0.003f;
                 if (fallDamage >= minFallDamage)
                 {
+                    Debug.Log((fallDamage));
                     fallDamage = fallDamage > 45 ? 100 : fallDamage;
                     gameManager.TakeDamage((int)fallDamage);
+                }
+                if (GameManager.activeFallPotion)
+                {
+                    gameManager.RestoreDamage();
+                }
+
+                if (GameManager.activeGravityPotion)
+                {
+                    gameManager.RestoreGravity();
                 }
             }
             
             // when grounded ySpeed can't go lower than -0.5f
             if (!isSliding)
-                ySpeed = ySpeed > -0.5f ? ySpeed : -0.5f;       
+                ySpeed = ySpeed > -0.5f ? ySpeed : -0.5f;
+
         }
     }
 
