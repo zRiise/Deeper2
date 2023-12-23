@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.44657826, g: 0.49641263, b: 0.57481676, a: 1}
+  m_IndirectSpecularColor: {r: 0.44657844, g: 0.49641222, b: 0.57481694, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -2096,6 +2096,7 @@ MonoBehaviour:
   maxHealth: 100
   checkpointPrefab: {fileID: 0}
   gameIsPaused: 0
+  isDead: 0
 --- !u!4 &243532359
 Transform:
   m_ObjectHideFlags: 0
@@ -2201,7 +2202,7 @@ GameObject:
   - component: {fileID: 280640467}
   - component: {fileID: 280640466}
   m_Layer: 5
-  m_Name: PlayAgainButton
+  m_Name: BackButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2271,8 +2272,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1488726418}
-        m_TargetAssemblyTypeName: DiaryManager, Assembly-CSharp
+      - m_Target: {fileID: 1737098094}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
         m_MethodName: HideDiary
         m_Mode: 1
         m_Arguments:
@@ -4099,7 +4100,7 @@ GameObject:
   - component: {fileID: 490936157}
   - component: {fileID: 490936156}
   m_Layer: 5
-  m_Name: Image
+  m_Name: Panel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4116,7 +4117,8 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1529432864}
   m_Father: {fileID: 2008429390}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -12148,7 +12150,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab72ac28c0da27a43b86f02708728fcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  diaryUI: {fileID: 2008429387}
+  diary: {fileID: 11400000, guid: 108949a35d8e18d43a4b80c8bdac94e0, type: 2}
 --- !u!65 &1488726419
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12201,12 +12203,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2008429390}
+  m_Father: {fileID: 490936155}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -6.7304077, y: 87}
-  m_SizeDelta: {x: -1195.8, y: -533.0537}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: -49.0598, y: -42.0514}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1529432865
 MonoBehaviour:
@@ -12243,15 +12245,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Spogliati\r\nDelle insicurezze che ti affliggono, poi cogli quel\r\nAttimo
-    fuggente, non resisto pi\xF9\r\nMostrami l'amore che non ti hanno dato ma vuoi
-    dare, guarda su\r\nParlami, non voglio farti la morale\r\nSe sto male \xE8 colpa
-    della felicit\xE0\r\nChe mi hai dato e tolto quando sei andata via da me\r\nI
-    tuoi occhi, il tuo sorriso, la tua semplicit\xE0\r\nPoi con \"Grazie\" mi ringrazi,
-    baby grazie di che?\r\nE non importa dove andrai\r\n\r\nE quale strada sceglierai\r\nC'eri
-    solo tu con me\r\nQuando ero in mezzo ai guai\r\nOnde appena nate bucano quei
-    mari\r\nIn fiumi di lacrime siamo annegati\r\nE ti capir\xF2 quando mi mentirai,
-    ye"
+  m_text: test
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 926c926235c16374db6b8ffeeddd4d1e, type: 2}
   m_sharedMaterial: {fileID: -6714443965451595796, guid: 926c926235c16374db6b8ffeeddd4d1e, type: 2}
@@ -12285,8 +12279,8 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 1
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_wordSpacing: 0
@@ -13713,15 +13707,19 @@ MonoBehaviour:
     m_NumColorKeys: 3
     m_NumAlphaKeys: 2
   healthFill: {fileID: 1448889970}
-  TimerTxt: {fileID: 292620147}
   TimeLeft: 0
   TimerOn: 0
   showInventory: {fileID: 22087603}
-  timerItem: {fileID: 1027896093}
+  itemActiveBanner: {fileID: 0}
+  itemActiveImage: {fileID: 0}
+  timer: {fileID: 0}
+  TimerTxt: {fileID: 292620147}
   interactPopUp: {fileID: 485082363}
   alert: {fileID: 1778716774}
   alertTxt: {fileID: 1944866829}
   alertItemImage: {fileID: 1597896492}
+  diaryUI: {fileID: 2008429387}
+  diaryText: {fileID: 1529432866}
   inventoryOpen: 0
 --- !u!1 &1740839640
 GameObject:
@@ -15771,7 +15769,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 490936155}
-  - {fileID: 1529432864}
   - {fileID: 280640465}
   m_Father: {fileID: 1341447006}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

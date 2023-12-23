@@ -1,11 +1,8 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-using static UnityEngine.ParticleSystem;
 
 public class DiaryManager : MonoBehaviour
 {
-    [SerializeField] private GameObject diaryUI;
+    [SerializeField] private Diary diary;
 
     private bool isTrigger;
     private GameManager gameManager;
@@ -24,7 +21,7 @@ public class DiaryManager : MonoBehaviour
         if (Input.GetButtonDown("Interact") && isTrigger && !gameManager.gameIsPaused)
         {
             ui.HideInteractPopUp();
-            ShowDiary();
+            ui.ShowDiary(diary.GetText());
             isTrigger = false;
         }
 
@@ -46,22 +43,6 @@ public class DiaryManager : MonoBehaviour
             ui.HideInteractPopUp();
             isTrigger = false;
         }
-    }
-
-    public void ShowDiary()
-    {
-        diaryUI.SetActive(true);
-        // show cursor
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
-    }
-
-    public void HideDiary()
-    {
-        // hide cursor
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-        diaryUI.SetActive(false);
     }
 
 }

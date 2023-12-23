@@ -49,7 +49,7 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
-        if (!gameManager.gameIsPaused && !ui.inventoryOpen)
+        if (!gameManager.gameIsPaused && !ui.inventoryOpen && !ui.diaryOpen)
             DetectInput();
         else
         {

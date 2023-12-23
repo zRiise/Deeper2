@@ -44,6 +44,7 @@ public class GameMenu : MonoBehaviour
 
     void Pause()
     {
+        FindObjectOfType<UIManager>().HideDiary();
         pauseMenuUI.SetActive(true);
         Time.timeScale = 0f;
         GameIsPaused = true;

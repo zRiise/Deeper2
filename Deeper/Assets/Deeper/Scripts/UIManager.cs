@@ -1,10 +1,7 @@
 using System.Collections;
-using System.Collections.Generic;
 using System.Globalization;
-using System.Net.Mime;
 using TMPro;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 public class UIManager : MonoBehaviour
@@ -26,6 +23,10 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject alert;
     [SerializeField] private TMP_Text alertTxt;
     [SerializeField] private Image alertItemImage;
+
+    [SerializeField] private GameObject diaryUI;
+    [SerializeField] private TMP_Text diaryText;
+    public bool diaryOpen = false;
 
     public bool inventoryOpen = false;
     private GameManager gameManager;
@@ -145,6 +146,28 @@ public class UIManager : MonoBehaviour
     {
         yield return new WaitForSeconds(2.5f);
         alert.SetActive(false);
+    }
+
+    public void ShowDiary(string text)
+    {
+        diaryOpen = true;
+        cameraManager.SetSensitivity(0);
+        Selectable.allSelectablesArray[0].Select();
+        diaryText.text = text;
+        diaryUI.SetActive(true);
+        // show cursor
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+    }
+
+    public void HideDiary()
+    {
+        // hide cursor
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        diaryUI.SetActive(false);
+        diaryOpen = false;
+        cameraManager.SetSensitivity(PlayerPrefs.GetFloat("sensitivity"));
     }
 
 }
