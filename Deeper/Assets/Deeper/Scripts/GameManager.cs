@@ -135,9 +135,6 @@ public class GameManager : MonoBehaviour
     {
         ui.ActiveItemBanner(item.GetSprite());
         inventory.canUse = false;
-        gravityScale = controller.gravityScale;
-        controller.gravityScale = 2f;
-
     }
 
     public void SetCheckpoint()
@@ -160,13 +157,14 @@ public class GameManager : MonoBehaviour
 
     public void RestoreGravity()
     {
+        gravityScale = controller.gravityScale;
+        controller.gravityScale = 2f;
         StartCoroutine(ResetGravity());
     }
 
     private IEnumerator ResetGravity()
     {
         yield return new WaitForSeconds(3f);
-        controller.gravityScale = gravityScale;
         activeGravityPotion = false;
         controller.gravityScale = gravityScale;
         inventory.canUse = true;

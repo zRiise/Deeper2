@@ -14,4 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sprite: {fileID: 21300000, guid: 026235627d7055f4992ac59156f8b0a3, type: 3}
   type: 3
-  description: Cancel fall damage for 2 seconds.
+  description: 'On active: fall damage is reduced by 25% for the next significant
+    fall. Be careful, even a jump on the spot counts as a significant fall!
+
+    NOTE:
+    you can''t use other items when a potion is activated!'

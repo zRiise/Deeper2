@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sprite: {fileID: 21300000, guid: 7af458f336f2f4e49a188e0a6f9753b7, type: 3}
   type: 0
-  description: Heal a quarter of life.
+  description: Heal a quarter of life (25HP).
