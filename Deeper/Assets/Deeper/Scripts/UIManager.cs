@@ -166,8 +166,14 @@ public class UIManager : MonoBehaviour
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
         diaryUI.SetActive(false);
-        diaryOpen = false;
+        StartCoroutine(CloseDiaryDelay());
         cameraManager.SetSensitivity(PlayerPrefs.GetFloat("sensitivity"));
+    }
+
+    IEnumerator CloseDiaryDelay()
+    {
+        yield return new WaitForSeconds(0.01f);
+        diaryOpen = false;
     }
 
 }
