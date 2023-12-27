@@ -151,7 +151,7 @@ public class UIManager : MonoBehaviour
     public void ShowDiary(string text)
     {
         diaryOpen = true;
-        cameraManager.SetSensitivity(0);
+        Time.timeScale = 0f;
         Selectable.allSelectablesArray[0].Select();
         diaryText.text = text;
         diaryUI.SetActive(true);
@@ -167,7 +167,7 @@ public class UIManager : MonoBehaviour
         Cursor.visible = false;
         diaryUI.SetActive(false);
         StartCoroutine(CloseDiaryDelay());
-        cameraManager.SetSensitivity(PlayerPrefs.GetFloat("sensitivity"));
+        Time.timeScale = 1f;
     }
 
     IEnumerator CloseDiaryDelay()

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
+  m_Name: FireCave2
+  m_EditorClassIdentifier: 
+  text: 'Mia''s diary
+
+    
+
+    The cave was a refuge, but the pain of separation
+    from Liam torments me every day. I miss his laughter, his support. My heart screams
+    his name in the darkness.
+
+    I survived, but the weight of Liam''s loss is
+    unbearable. The pain accompanies me every moment. Our love will live forever
+    inside me, like a star shining in the dark. I hope one day to be able to take
+    our son to discover the world, telling him about the love that brought us together.'

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
+  m_Name: AirPath2
+  m_EditorClassIdentifier: 
+  text: 'Eamon''s diary
+
+
+    The platforms are slowly vanishing, and fatigue is
+    being felt. Fortunately, I have several relics with me that allow me to face
+    any difficulty. It would seem that the only way forward is by falling from great
+    heights, luckily I have kept most of the potions and will have no difficulty
+    getting down. Once again my intelligence proved immeasurable!'

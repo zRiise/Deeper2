@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
+  m_Name: WaterPath4
+  m_EditorClassIdentifier: 
+  text: 'Adrian Marlowe''s Diary
+
+
+    The promontory was a dead end and this refuge
+    became my prison. I have learned to survive and accumulate the relics of the
+    place, but the loneliness and the inability to escape wear me down. I regret
+    the decisions that brought me here.
+
+    Now, I accept my fate. The treasure
+    I was looking for was just a pretext to justify the desire for adventure. I will
+    die here, in my refuge, with the weight of choices that have proven greater than
+    any treasure could have been. May my story be a warning to anyone who tries to
+    take the seemingly simplest path without considering the complexity of the journey.'

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
+  m_Name: FinalPath2
+  m_EditorClassIdentifier: 
+  text: 'Eamon''s diary
+
+    
+
+    I have reached the end of my journey, but the
+    truth seems to elude me like an elusive shadow. I no longer understand the laws
+    of this place and all the accumulated objects seem useless now. The wisdom that
+    has accompanied me until now has become clouded, and confusion envelops me like
+    a dark veil. Nonsensical doubts cling to my mind, questioning the validity of
+    my intelligence. Perhaps, understanding this place is reserved for those who
+    dare to embrace madness as a companion. Time passes inexorably, and I find myself
+    adrift in the current of uncertainty. This journey has taken me beyond the limits
+    of my understanding, and now I am lost in an abyss of unanswered questions. Madness
+    lurks between the folds of these lines, and I, Eamon, find myself a prisoner
+    of a world that escapes me.'

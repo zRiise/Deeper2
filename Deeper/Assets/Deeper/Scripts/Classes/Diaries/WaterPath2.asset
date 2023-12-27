@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
+  m_Name: WaterPath2
+  m_EditorClassIdentifier: 
+  text: 'Adrian Marlowe''s Diary
+
+
+    The river ended earlier than expected, and
+    now I''m forced to fall down the cliff. The pain in my legs is really bad but
+    despite everything the descent is quick and easy. I knew that my intuition would
+    not fail, the water path is certainly simpler than the lava one. Maybe I ignored
+    some warnings, but I am convinced that my decision will certainly lead to positive
+    results.'

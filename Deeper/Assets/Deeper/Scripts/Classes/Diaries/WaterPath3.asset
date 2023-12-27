@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
+  m_Name: WaterPath3
+  m_EditorClassIdentifier: 
+  text: 'Adrian Marlowe''s Diary
+
+
+    The route quickly became more complicated,
+    from here I can clearly see the other routes and I start to doubt my choice.
+    Rock walls rise up around me, and the realization that I''m trapped begins to
+    take its toll. I can''t find any way out. I have to continue. I think I will
+    build a shelter inside the promontory, but hope slowly fades.'

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
+  m_Name: FinalPath1
+  m_EditorClassIdentifier: 
+  text: 'Eamon''s diary
+
+    
+
+    I can finally see the end, the strangeness and
+    difficulties increase. From up here I don''t fully understand the pattern of
+    the route, maybe I''ll have to think more. Nearby I found what appeared to be
+    the bones of an adult and a child, along with a weathered letter that read: "We''ll
+    be waiting for you here, Liam." I wonder who this Liam is and who these remains
+    belong to... it doesn''t matter! Evidently they didn''t think enough about their
+    choices like me.'
