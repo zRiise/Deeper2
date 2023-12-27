@@ -1946,6 +1946,7 @@ MonoBehaviour:
   maxHealth: 100
   checkpointPrefab: {fileID: 0}
   gameIsPaused: 0
+  isDead: 0
 --- !u!4 &243532359
 Transform:
   m_ObjectHideFlags: 0
@@ -3614,8 +3615,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 770834a60e675f14e8766a08e2f708a3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  xSensitivity: 100
-  ySensitivity: 100
   firstPersonSmoothness: 0.2
   lookAt: {fileID: 879835705}
   thirdPersonCamera: {fileID: 233500225}
@@ -9753,6 +9752,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   audioMixer: {fileID: 24100000, guid: 0d48f9fcb4ff5274ea0778e15630bd54, type: 2}
   volumeSlider: {fileID: 1963492455}
+  sensitivitySlider: {fileID: 0}
   qualityDropdown: {fileID: 879541137}
   fullscreenToggle: {fileID: 0}
   loadingScreen: {fileID: 0}
@@ -10769,12 +10769,12 @@ MonoBehaviour:
   - {fileID: 510276139}
   - {fileID: 1695683365}
   artworkImages:
-  - {fileID: 214739319}
-  - {fileID: 1383798711}
-  - {fileID: 228086506}
-  - {fileID: 543967543}
-  - {fileID: 358752307}
-  - {fileID: 1587192617}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   descriptionToDisplay: {fileID: 74150946}
   titleToDisplay: {fileID: 1359931051}
   imageDescription: {fileID: 139656993}
@@ -12798,15 +12798,21 @@ MonoBehaviour:
     m_NumColorKeys: 3
     m_NumAlphaKeys: 2
   healthFill: {fileID: 1448889970}
-  TimerTxt: {fileID: 292620147}
   TimeLeft: 0
   TimerOn: 0
   showInventory: {fileID: 22087603}
-  timerItem: {fileID: 1027896093}
+  itemActiveBanner: {fileID: 0}
+  itemActiveImage: {fileID: 0}
+  timer: {fileID: 0}
+  TimerTxt: {fileID: 292620147}
   interactPopUp: {fileID: 485082363}
   alert: {fileID: 1778716774}
   alertTxt: {fileID: 1944866829}
   alertItemImage: {fileID: 1597896492}
+  diaryUI: {fileID: 0}
+  diaryText: {fileID: 0}
+  diaryOpen: 0
+  inventoryOpen: 0
 --- !u!1 &1740839640
 GameObject:
   m_ObjectHideFlags: 0
