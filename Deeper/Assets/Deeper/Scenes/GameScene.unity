@@ -44071,7 +44071,7 @@ GameObject:
   - component: {fileID: 222890539}
   - component: {fileID: 222890538}
   - component: {fileID: 222890537}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Plane (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -111550,7 +111550,7 @@ MonoBehaviour:
     FieldOfView: 70
     OrthographicSize: 10
     NearClipPlane: 0.1
-    FarClipPlane: 400
+    FarClipPlane: 5000
     Dutch: 0
     ModeOverride: 0
     LensShift: {x: 0, y: 0}
@@ -115351,7 +115351,7 @@ GameObject:
   m_Component:
   - component: {fileID: 695235010}
   - component: {fileID: 695235011}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Bottom
   m_TagString: Lava
   m_Icon: {fileID: 0}
@@ -269689,7 +269689,7 @@ Camera:
     width: 1
     height: 1
   near clip plane: 0.1
-  far clip plane: 400
+  far clip plane: 5000
   field of view: 70
   orthographic: 0
   orthographic size: 10
@@ -269744,6 +269744,7 @@ MonoBehaviour:
   thirdPersonMask:
     serializedVersion: 2
     m_Bits: 4294967295
+  renderDistance: 300
 --- !u!1001 &1511808454
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -301919,7 +301920,7 @@ GameObject:
   - component: {fileID: 1705038192}
   - component: {fileID: 1705038194}
   - component: {fileID: 1705038193}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Terrain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -311041,7 +311042,7 @@ GameObject:
   - component: {fileID: 1743727026}
   - component: {fileID: 1743727028}
   - component: {fileID: 1743727027}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Plane
   m_TagString: Untagged
   m_Icon: {fileID: 0}

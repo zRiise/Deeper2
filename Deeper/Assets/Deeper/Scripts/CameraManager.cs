@@ -10,6 +10,7 @@ public class CameraManager : MonoBehaviour
     [SerializeField] private CinemachineVirtualCamera thirdPersonCamera;
     [SerializeField] private LayerMask firstPersonMask;
     [SerializeField] private LayerMask thirdPersonMask;
+    [SerializeField] private float renderDistance;
     
     private float xSensitivity;
     private float ySensitivity;
@@ -28,6 +29,15 @@ public class CameraManager : MonoBehaviour
         gameManager = FindObjectOfType<GameManager>();
 
         SetSensitivity(PlayerPrefs.GetFloat("sensitivity"));
+
+        // set render distances
+        float[] distances = new float[32];
+        for (int i = 0; i < 11; i++)
+        {
+            if (i != 7)             // wall layer
+                distances[i] = renderDistance; 
+        }
+        camera.layerCullDistances = distances;
     }
 
     // Update is called once per frame
