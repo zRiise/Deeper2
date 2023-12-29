@@ -72,18 +72,18 @@ On some platforms you can find chests with a random item inside that can be very
 [FLOWCHART SHOWING ALL THE AREAS AND SCREENS NEEDED]
 
 ### Controls
-Actions | Primary key | Secondary key | <ins>Controller<ins>
-:-: | :-: | :-: | :-:
-Move Up | W | &#8593; | Left Joystick (Axis Y) 
-Move Down | S | &#8595; | Left Joystick (Axis Y)
-Move Right | D | &#8594; | Left Joystick (Axis X)
-Move Left | A | &#8592; | Left Joystick (Axis X)
-Look | Mouse | | Right Joystick
-Jump | Space | | Joystick button 1 
-Sprint | Left Shift | | Joystick button 7
-Interact | E | | Joystick button 0
-Inventory | I | | Joystick button 3
-Use Item | Left Mouse Button | | <ins>...<ins>
+Actions | Primary key | Controller (PS4/PS5)
+:-: | :-: | :-:
+Move Up | W | Left Joystick (Axis Y) 
+Move Down | S | Left Joystick (Axis Y)
+Move Right | D | Left Joystick (Axis X)
+Move Left | A | Left Joystick (Axis X)
+Look | Mouse | Right Joystick
+Jump | Space | X Button
+Sprint | Left Shift (hold) | R2 Button (hold)
+Interact | E | SQUARE Button
+Inventory | I | TRIANGLE Button
+Use Item | Left Mouse Button | X Button
 
 ## Story
 
