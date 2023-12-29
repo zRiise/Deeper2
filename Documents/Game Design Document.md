@@ -72,7 +72,7 @@ On some platforms you can find chests with a random item inside that can be very
 [FLOWCHART SHOWING ALL THE AREAS AND SCREENS NEEDED]
 
 ### Controls
-Actions | Primary key | Controller
+Actions | Primary key | Controller (PS4/PS5)
 :-: | :-: | :-:
 Move Up | W | Left Joystick (Axis Y) 
 Move Down | S | Left Joystick (Axis Y)
