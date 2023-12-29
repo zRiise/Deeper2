@@ -34,6 +34,8 @@ public class GameMenu : MonoBehaviour
     {
         pauseMenuUI.SetActive(false);
         settingsMenuUI.SetActive(false);
+        settingsMenuUI.transform.GetChild(0).gameObject.SetActive(true);
+        settingsMenuUI.transform.GetChild(1).gameObject.SetActive(false);
         Time.timeScale = 1f;
         GameIsPaused = false;
         // hide cursor
