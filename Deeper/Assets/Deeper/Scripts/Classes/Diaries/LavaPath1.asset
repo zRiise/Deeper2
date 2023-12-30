@@ -12,14 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
   m_Name: LavaPath1
   m_EditorClassIdentifier: 
-  text: 'Liam''s diary
-
-    
-
-    Together with Mia, my beloved, we began our expedition
-    to unknown lands. We are both passionate about exploration and the joy of sharing
-    this adventure with her makes every step magical. Our love is like a lighthouse
-    in the darkest night. Mia is pregnant, and the weight of our dreams and worries
-    grows. However, our love and determination to explore does not waver. We walk
-    hand in hand, and the future smiles at us. From here we can see a river of lava,
-    the journey becomes more and more electrifying!'
+  text: "Liam\u2019s diary\n\nMia is my beloved and together we began our expedition
+    to unknown lands. We are both passionate about explorations and I share the joy
+    of this adventure with her because she makes every single step magical. Our love
+    is like a lighthouse in the darkest night. Mia is pregnant, and the weight of
+    our dreams and worries grows. However, our love and determination to explore
+    do not waver. We walk hand in hand and the future smiles at us. From here we
+    can see a river of lava and the journey will become more and more electrifying!"

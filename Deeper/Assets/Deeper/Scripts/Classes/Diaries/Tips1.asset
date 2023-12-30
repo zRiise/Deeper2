@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   text: 'Some tips:
 
-    1. If your game is lagging, open the settings menu and
-    set the quality level to a lower level.
+    1. If your game is lagging, open the settings menu and set
+    the quality level to a lower level.
 
-    2. If you have a weak stomach and
-    suffer from motion sickness, open the settings menu and decrease the camera sensitivity
-    level'
+    2. If you have a weak stomach and suffer
+    from motion sickness, open the settings menu and decrease the camera sensitivity
+    level.'
