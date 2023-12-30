@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
   m_Name: AirPath1
   m_EditorClassIdentifier: 
-  text: 'Eamon''s diary
+  text: 'The adventures of Eamon
 
 
-    I begin my journey by tackling the floating platforms,
-    aware of its difficulty right from the start. A legend tells of essential objects
-    along the route. Every choice will be crucial, and wisdom will guide my steps.
-    I need to choose a path that maximizes the number of items found and minimizes
-    the amount of damage taken. I''m sure that my strong intelligence will be able
-    to create the perfect route between the platforms.'
+    My journey began facing the floating platforms
+    and I was aware of the difficulties from the beginning. A legend tells of essential
+    objects scattered along the route. Every choice is crucial and wisdom is guiding
+    my steps. I need to choose a path that maximizes the number of items found and
+    minimizes the amount of damage taken. I''m smart enough to be able to discover
+    the perfect path between the platforms.'

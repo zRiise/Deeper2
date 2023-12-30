@@ -12,15 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
   m_Name: FireCave2
   m_EditorClassIdentifier: 
-  text: 'Mia''s diary
-
-    
-
-    The cave was a refuge, but the pain of separation
-    from Liam torments me every day. I miss his laughter, his support. My heart screams
-    his name in the darkness.
-
-    I survived, but the weight of Liam''s loss is
-    unbearable. The pain accompanies me every moment. Our love will live forever
-    inside me, like a star shining in the dark. I hope one day to be able to take
-    our son to discover the world, telling him about the love that brought us together.'
+  text: "Mia's diary\n\n\nThe cave was a refuge, but the pain of the separation from
+    Liam torments me every day. I miss his laughter and his support. My heart screams
+    his name in the darkness.\nI\u2019m surviving, but the weight of Liam's loss
+    is unbearable. I suffer every moment. Our love will live forever in my heart,
+    like a star shining in the dark. I hope one day I\u2019ll be able to take our
+    son around the world, telling him about the love that brought his parents together."

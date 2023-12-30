@@ -12,18 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
   m_Name: FinalPath2
   m_EditorClassIdentifier: 
-  text: 'Eamon''s diary
+  text: 'The adventures of Eamon
 
-    
 
-    I have reached the end of my journey, but the
-    truth seems to elude me like an elusive shadow. I no longer understand the laws
-    of this place and all the accumulated objects seem useless now. The wisdom that
+
+    I have reached the end of my journey, but
+    the truth seems to elude me like a shadow. I no longer understand the laws of
+    this place and all the accumulated objects seem useless now. The wisdom that
     has accompanied me until now has become clouded, and confusion envelops me like
-    a dark veil. Nonsensical doubts cling to my mind, questioning the validity of
-    my intelligence. Perhaps, understanding this place is reserved for those who
-    dare to embrace madness as a companion. Time passes inexorably, and I find myself
-    adrift in the current of uncertainty. This journey has taken me beyond the limits
-    of my understanding, and now I am lost in an abyss of unanswered questions. Madness
+    a dark veil. Nonsensical doubts cling to my mind, questioning my intelligence.
+    Perhaps, understanding this place is reserved to those, who dare to embrace madness
+    and chose it as a companion. Time passes inexorably, and I find myself adrift
+    in the current of uncertainty. This journey has taken me beyond the limits of
+    my understanding, and now I am lost in an abyss of unanswered questions. Madness
     lurks between the folds of these lines, and I, Eamon, find myself a prisoner
     of a world that escapes me.'

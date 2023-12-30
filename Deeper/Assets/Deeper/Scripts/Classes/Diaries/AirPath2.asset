@@ -12,11 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
   m_Name: AirPath2
   m_EditorClassIdentifier: 
-  text: 'Eamon''s diary
+  text: 'The adventures of Eamon
 
 
-    The platforms are slowly vanishing, and fatigue is
-    being felt. Fortunately, I have several relics with me that allow me to face
-    any difficulty. It would seem that the only way forward is by falling from great
-    heights, luckily I have kept most of the potions and will have no difficulty
-    getting down. Once again my intelligence proved immeasurable!'
+    The platforms are slowly vanishing and I don''t
+    want to admit it, but I''m fatigued. Fortunately, I have collected several medicines?
+    That allow me to face any obstacle. It seems that the only way out is falling
+    from great heights, but luckily, I have kept most of the potions and will have
+    no problem reaching the bottom. Once again my intelligence proved superior to
+    the others!'
