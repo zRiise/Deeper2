@@ -13,15 +13,15 @@ MonoBehaviour:
   m_Name: Tutorial
   m_EditorClassIdentifier: 
   text: Hello explorer! If you are here it's because you want to <color=#D7263D><b>reach
-    the bottom</b></color> of this magical abyss and reveal all its secrets, then
-    let me guide you towards your goal. To reach the end <color=#D7263D><b>there
-    are many different paths</b></color>, each has its advantages and disadvantages
-    so your choices are fundamental!<br><color=#D7263D><b>Every fall will cause damage</b></color>
-    to your poor legs, it is not possible to reach the bottom without treating your
-    wounds so you will have to choose your path based also on <color=#D7263D><b>finding
-    medicines in the chests</b></color>. <br>Finally, the green walls surrounding
-    the abyss are  <color=#D7263D><b>extremely slippery and deadly</b></color> so
-    I advise you not to get close. <br>One last piece of advice, <color=#D7263D><b>the
-    crystals will guide you towards a specific path</b></color>, let yourself be
-    guided by the stories of the explorers who came before you and build your own
-    path. Good luck!
+    the bottom</b></color> of this magical abyss and reveal all its secrets, so let
+    me guide you towards your goal. To reach the end <color=#D7263D><b>there are
+    many different paths</b></color> you can choose. Each path has its advantages
+    and disadvantages so your decisions are fundamental!<br><color=#D7263D><b>Every
+    fall will cause damage</b></color> to your poor legs and it will not be possible
+    to reach the bottom without treating your wounds. Therefore you will have to
+    choose your path based also on <color=#D7263D><b>finding medicines in the chests</b></color>.
+    <br>Moreover, the green walls surrounding the abyss are  <color=#D7263D><b>extremely
+    slippery and deadly</b></color> so I recommend you not to get close. <br>One
+    last piece of advice, <color=#D7263D><b>the crystals will guide you towards a
+    specific path</b></color>, let yourself be guided by the stories of the explorers
+    who came before you and build your own path. Good luck!
