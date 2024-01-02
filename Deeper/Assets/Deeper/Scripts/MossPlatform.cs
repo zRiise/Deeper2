@@ -6,7 +6,7 @@ public class MossPlatform : MonoBehaviour
 {
     [SerializeField] private WayPointManager waypointPath;
     [SerializeField] private GameObject player;
-    [SerializeField] private float speed;
+    [SerializeField] private float[] speed;
     private int targetWaypointIndex;
     private Transform previousWaypoint;
     private Transform targetWaypoint;
@@ -47,7 +47,7 @@ public class MossPlatform : MonoBehaviour
         elapsedTime = 0;
 
         float distanceToWaypoint = Vector3.Distance(previousWaypoint.position, targetWaypoint.position);
-        timeToWaypoint = distanceToWaypoint / speed;
+        timeToWaypoint = distanceToWaypoint / speed[targetWaypointIndex];
     }
 
     private void OnTriggerEnter(Collider other)

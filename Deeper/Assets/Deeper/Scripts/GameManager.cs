@@ -24,9 +24,9 @@ public class GameManager : MonoBehaviour
     public static int gameMode = 1;
     public static Vector3 lastCheckpoint = Vector3.zero;
     public bool isDead;
-    public static bool activeFallPotion = false;
+    public bool activeFallPotion = false;
     private float fallDamage;
-    public static bool activeGravityPotion = false;
+    public bool activeGravityPotion = false;
     private float gravityScale;
    
     void Start()

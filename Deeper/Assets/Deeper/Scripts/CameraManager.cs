@@ -32,10 +32,12 @@ public class CameraManager : MonoBehaviour
 
         // set render distances
         float[] distances = new float[32];
-        for (int i = 0; i < 11; i++)
+        for (int i = 0; i < 12; i++)
         {
             if (i != 7)             // wall layer
-                distances[i] = renderDistance; 
+                distances[i] = renderDistance;
+            if (i == 11)             // wall layer
+                distances[i] = 100;
         }
         camera.layerCullDistances = distances;
     }

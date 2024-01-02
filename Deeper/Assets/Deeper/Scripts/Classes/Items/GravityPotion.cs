@@ -9,8 +9,9 @@ public class GravityPotion : Item
 
     public override void Use()
     {
-        GameManager.activeGravityPotion = true;
-        FindObjectOfType<GameManager>().ReduceGravityScale(this);
+        GameManager gameManager = FindObjectOfType<GameManager>();
+        gameManager.activeGravityPotion = true;
+        gameManager.ReduceGravityScale(this);
 
     }
 

@@ -9,8 +9,9 @@ public class FallPotion : Item
 
     public override void Use()
     {
-        GameManager.activeFallPotion = true;
-        FindObjectOfType<GameManager>().ReduceFallDamage(this);
+        GameManager gameManager = FindObjectOfType<GameManager>();
+        gameManager.activeFallPotion = true;
+        gameManager.ReduceFallDamage(this);
     }
 
 

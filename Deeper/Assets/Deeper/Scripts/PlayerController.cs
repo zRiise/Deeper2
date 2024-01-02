@@ -149,11 +149,11 @@ public class PlayerController : MonoBehaviour
 
     public void Jump()
     {
-        if (GameManager.activeGravityPotion)
+        if (gameManager.activeGravityPotion)
         {
             FindObjectOfType<UIManager>().TimerOn = true;
             FindObjectOfType<UIManager>().TimeLeft = 3f;
-            GameManager.activeGravityPotion = false;
+            gameManager.activeGravityPotion = false;
             gameManager.RestoreGravity();
         }
         ySpeed = jumpForce;
@@ -221,7 +221,7 @@ public class PlayerController : MonoBehaviour
                     fallDamage = fallDamage > 45 ? 100 : fallDamage;
                     gameManager.TakeDamage((int)fallDamage);
                 }
-                if (GameManager.activeFallPotion && ySpeed<-10f)
+                if (gameManager.activeFallPotion && ySpeed<-10f)
                 {
                     gameManager.RestoreDamage();
                 }
