@@ -12,11 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
   m_Name: WaterPath1
   m_EditorClassIdentifier: 
-  text: 'Adrian Marlowe''s Diary
-
-
-    I began my journey following the blue crystals
-    that took me to the banks of this mysterious river. The waters are clear but
-    the current seems dangerous, I don''t think you can swim across. However, the
-    path seems the most promising and direct, I am sure that I have made the right
-    choice and that the treasure is close.'
+  text: "Adrian Marlowe's memories\n\nI began my journey following the blue crystals
+    that took me to the banks of this mysterious river. Now that I'm here, I can
+    see that the water is clear but the flow seems dangerous and I don't think I
+    can swim across. However, the path seems the most promising and direct. I am
+    sure that I have made the right choice and that the treasure\_is\_close."

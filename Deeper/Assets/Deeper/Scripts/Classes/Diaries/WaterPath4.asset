@@ -12,16 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
   m_Name: WaterPath4
   m_EditorClassIdentifier: 
-  text: 'Adrian Marlowe''s Diary
-
-
-    The promontory was a dead end and this refuge
-    became my prison. I have learned to survive and accumulate the relics of the
+  text: "Adrian Marlowe's memories\n\nThe promontory was a dead end and this refuge
+    became my prison. I have learned to survive and accumulate the objects of this
     place, but the loneliness and the inability to escape wear me down. I regret
-    the decisions that brought me here.
-
-    Now, I accept my fate. The treasure
-    I was looking for was just a pretext to justify the desire for adventure. I will
-    die here, in my refuge, with the weight of choices that have proven greater than
+    the decisions that brought me here.\nNow, I accept my fate. The treasure I was
+    looking for was just a pretext to justify the desire for adventures. I will die
+    here, in my refuge, with the weight of choices that have proven greater than
     any treasure could have been. May my story be a warning to anyone who tries to
-    take the seemingly simplest path without considering the complexity of the journey.'
+    take the seemingly simplest path without considering the complexity\_of\_the\_journey."

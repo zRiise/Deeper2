@@ -12,9 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64d813b5066b13a4bbbc2454a667cfda, type: 3}
   m_Name: Tips2
   m_EditorClassIdentifier: 
-  text: 'Oh no! You fell! Don''t worry, this is an open map and you can continue
-    your journey wherever you are. There are many ways to get to the bottom of the
-    map, will you be able to discover them all?
-
-    Remember: to tackle the most
-    of the jumps you need to sprint by pressing left-shift!'
+  text: "Oh no! You fell! Don't worry, this is an open map and you can continue your
+    journey wherever you are. There are many ways to get to the bottom, will you
+    be able to discover them all?\n\nRemember: to accomplish most of the jumps you
+    need to sprint pressing\_left-shift!"
