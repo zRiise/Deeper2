@@ -50,7 +50,7 @@ public class Endgame : MonoBehaviour
 
     IEnumerator TheEnd()
     {
-        yield return new WaitForSeconds(107);
+        yield return new WaitForSeconds(190);
         SceneManager.LoadScene(0);
     }
 
