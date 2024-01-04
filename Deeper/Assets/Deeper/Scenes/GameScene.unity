@@ -105041,7 +105041,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_RecenterTarget: 2
   m_VerticalAxis:
-    Value: -8.558413
+    Value: 15
     m_SpeedMode: 1
     m_MaxSpeed: 3.145424
     m_AccelTime: 0.2
@@ -105065,7 +105065,7 @@ MonoBehaviour:
     m_LegacyHeadingDefinition: -1
     m_LegacyVelocityFilterStrength: -1
   m_HorizontalAxis:
-    Value: -168.07162
+    Value: -70
     m_SpeedMode: 1
     m_MaxSpeed: 2.67361
     m_AccelTime: 0.2
@@ -127279,7 +127279,7 @@ Transform:
   m_GameObject: {fileID: 669115893}
   serializedVersion: 2
   m_LocalRotation: {x: 0.0075707035, y: 0.9918158, z: 0.074231945, w: -0.1036035}
-  m_LocalPosition: {x: -74.27909, y: 65.92536, z: -65.05135}
+  m_LocalPosition: {x: -72.08995, y: 67.224655, z: -69.21734}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -295249,8 +295249,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1511136841}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0077531957, y: -0.99181443, z: -0.07421292, w: 0.10361715}
-  m_LocalPosition: {x: -74.27909, y: 65.92536, z: -65.05135}
+  m_LocalRotation: {x: 0.10692081, y: -0.56866944, z: 0.07486676, w: 0.8121441}
+  m_LocalPosition: {x: -72.08995, y: 67.224655, z: -69.21734}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
