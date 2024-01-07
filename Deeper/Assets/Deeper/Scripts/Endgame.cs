@@ -9,6 +9,8 @@ public class Endgame : MonoBehaviour
     private UIManager uiManager;
     private PlayableDirector director;
     private PlayerController playerController;
+    private GameManager gameManager;
+    private AudioManager audioManager;
 
     [SerializeField] private Transform spawn;
     [SerializeField] private GameObject lifebar;
@@ -20,6 +22,8 @@ public class Endgame : MonoBehaviour
         uiManager = FindObjectOfType<UIManager>();
         director = FindObjectOfType<PlayableDirector>();
         playerController = FindObjectOfType<PlayerController>();
+        gameManager = FindObjectOfType<GameManager>();
+        audioManager = FindObjectOfType<AudioManager>();
     }
 
     void OnTriggerEnter(Collider collider)
@@ -33,7 +37,7 @@ public class Endgame : MonoBehaviour
     IEnumerator DelayCutscene()
     {
         yield return new WaitForSeconds(0.5f);
-        if (!FindObjectOfType<GameManager>().isDead)
+        if (!gameManager.isDead)
         {
             playerController.enabled = false;
             uiManager.enabled = false;
@@ -43,6 +47,7 @@ public class Endgame : MonoBehaviour
             }
             inventory.SetActive(false);
             playerController.transform.SetPositionAndRotation(spawn.position, spawn.rotation);
+            audioManager.gameObject.SetActive(false);
             director.Play();
             StartCoroutine(TheEnd());
         }

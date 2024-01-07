@@ -23,6 +23,9 @@ public class CameraManager : MonoBehaviour
 
     void Start()
     {
+        thirdPersonCamera.GetCinemachineComponent<CinemachinePOV>().m_VerticalAxis.Value = 15;
+        thirdPersonCamera.GetCinemachineComponent<CinemachinePOV>().m_HorizontalAxis.Value = -70;
+
         firstPerson = false;
         cinemachineBrain = GetComponent<CinemachineBrain>();
         camera = GetComponent<Camera>();
