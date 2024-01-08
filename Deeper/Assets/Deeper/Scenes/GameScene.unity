@@ -55442,7 +55442,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1040104119293704, guid: ef2beca9f8c75304b94167c309fbc0ce, type: 3}
       propertyPath: m_Layer
-      value: 0
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 4257397652188578, guid: ef2beca9f8c75304b94167c309fbc0ce, type: 3}
       propertyPath: m_LocalScale.x
@@ -81469,6 +81469,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7da9c3292a9e074d87021a34bb1efb6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  director: {fileID: 1405664415}
   spawn: {fileID: 518343020}
   lifebar: {fileID: 1956327482}
   inventory: {fileID: 227265421}
@@ -430901,8 +430902,8 @@ Transform:
   m_GameObject: {fileID: 2126091032}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 40.52, y: -137.06, z: 42.65}
-  m_LocalScale: {x: 2.6688333, y: 2.6688333, z: 2.702194}
+  m_LocalPosition: {x: 37.14, y: -136.42, z: 35.97}
+  m_LocalScale: {x: 1.9611388, y: 1.9611388, z: 1.9856533}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 506487531}

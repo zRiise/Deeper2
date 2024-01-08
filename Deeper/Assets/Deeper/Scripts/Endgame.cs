@@ -7,7 +7,7 @@ using UnityEngine.UI;
 public class Endgame : MonoBehaviour
 {
     private UIManager uiManager;
-    private PlayableDirector director;
+    [SerializeField] private PlayableDirector director;
     private PlayerController playerController;
     private GameManager gameManager;
     private AudioManager audioManager;
@@ -20,7 +20,6 @@ public class Endgame : MonoBehaviour
     void Start()
     {
         uiManager = FindObjectOfType<UIManager>();
-        director = FindObjectOfType<PlayableDirector>();
         playerController = FindObjectOfType<PlayerController>();
         gameManager = FindObjectOfType<GameManager>();
         audioManager = FindObjectOfType<AudioManager>();
