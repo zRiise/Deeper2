@@ -68,32 +68,30 @@ In this game there is only one level with an open map that can be crossed in mul
 Below some screenshots to show all existing paths that can be chosen (names are only indicative):
 * Firts Layer:
   * Mountains:
-   ![Mountains](images/Mountains.PNG)
+   <br>![Mountains](images/Mountains.PNG)
 * Second Layer:
   * Water Path:
-    ![Water](images/Water.PNG)
+    <br>![Water](images/Water.PNG)
   * Lava Path:
-    ![Lava](images/Lava.PNG)
+    <br>![Lava](images/Lava.PNG)
   * Cave Path:
-    ![Cave](images/Cave.PNG)
+    <br>![Cave](images/Cave.PNG)
   * Air Path:
-    ![Air](images/Air.PNG)
+    <br>![Air](images/Air.PNG)
 * Third Layer:
   * Rocks Path:
-    ![Rocks](images/Rocks.PNG)
+    <br>![Rocks](images/Rocks.PNG)
   * Falling Path:
-    ![Falling](images/Falling.PNG)
+    <br>![Falling](images/Falling.PNG)
   * Running Path:
-    ![Running](images/Running.PNG)
+    <br>![Running](images/Running.PNG)
   * House Path:
-    ![House](images/House.PNG)
+    <br>![House](images/House.PNG)
 * Fourth Layer:
   * Final Path:
-    ![Final](images/Final.PNG)
+    <br>![Final](images/Final.PNG)
   * Temple:
-    ![Temple](images/Temple.PNG)
-  * Bottom:
-    ![Bottom](images/Bottom.PNG)
+    <br>![Temple](images/Temple.PNG)
 
 ### Controls
 Actions | Primary key | Controller (PS4/PS5)
