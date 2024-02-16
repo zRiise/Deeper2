@@ -24,7 +24,7 @@ maybe by risking difficult routes you may come across tools that can help you on
 get hurt. Your curiosity pushes you deeper and deeper into this abyss, but you won't be able to climb back out. How much are you willing to risk?
 
 ### Platform
-* PC - Windows
+* PC - Windows, Mac
 
 ### Audience
 The intended audience is primarily for casual gamers since the mechanic is very simple and there isn't a main story.
@@ -41,31 +41,28 @@ The player will control the movement of the main character: he can move around e
 Furthermore the player can use the items he finds along the way to receive great help in the descent. Since there aren't any enemies, attack actions aren’t needed.
 At the beginning of the game the player will find himself on a platform at the top of the map, then he has to choose what path is better for him to be crossed and finally jump on the platform.
 
-### Game Modes
-There are two main game modes:
-* Levels: in this game mode the maps are "fixed" and they remain the same at each new game. There are two levels: a smaller one which is a tutorial for the player and a huge one which is the main level.
-The goal of this mode is reaching the end of the map without dying, note that there are multiple ways to reach the bottom depending on the choices player takes in the game.
-In this game mode there's also a timer, so player needs to complete the level within a certain amount of time.
-* Endless: in this game mode the map has no end and it changes at each new game, so the platforms and the items in the map spawns randomly (within certain probabilities). The goal of this mode is
-going as deep as you can and beating every record, to do this you need to find specific necessary items like objects to heal your life. 
-In this game mode there isn't any time bound, so you can take as time as you want.
-
-For the main map of the first game mode there are 3 types of difficulty:
-* Easy: at the starting platform you will find a random object + in the map there are some checkpoints where you can re-spawn when you die
-* Normal: at the starting platform you will find a random object + no checkpoints in the map
-* Hard: no starting help + no checkpoints in the map + the map has to be completed within a certain amount of time
+### Game Difficulties
+There is only one level and one open map but it's possible to approach it with 3 types of difficulty:
+* Easy: there are more chests in the map + there are some checkpoints in the map where you can re-spawn when you die
+* Normal: at the starting platform you will find a "Checkpoint object" + there are fewer chests in the map + no checkpoints in the map
+* Hard: no starting help + very few chests in the map + no checkpoints in the map
 
 ### Items
 On some platforms you can find chests with a random item inside that can be very useful in the game. Inside a chest you can find these types of items:
 * Bandages: heal a quarter of life (common)
 * Medikit: heal half of life (uncommon)
-* Gravity Potion: for a limited amount of time gravity scale is decreased (rare)
-* Fall Potion: you can prevent falling damage for a limited amount of time (rare)
-* Checkpoint: you can set a checkpoint for only one death (super rare)
+* Gravity Potion: gravity scale is reduced for 3 seconds at the next jump (rare)
+* Fall Potion: fall damage is reduced by 25% for the next significant fall (rare)
+* Checkpoint: a checkpoint that you can set wherever you want to respawn from next death (super rare)
 
 ### Levels
-[TODO]
-[DESIGN OF LEVELS]
+In this game there is only one level with an open map that can be crossed in multiple ways. The structure of the map can be summarized in:
+* The map represents an abyss that goes deeper and deeper, surrounded by mountains and rocky walls.
+* The map can be divided in 4 different layers that represent 4 increasing difficulty (the further down you go, the more difficult the game becomes and new obstacles are added).
+* Each layer has several paths that can be crossed (except the last one which has only one path).
+* Each path is unique and represent a different aspect of the game, the player must decide what path is best to cross depending on the difficulty of the path and the objects he finds.
+* At the bottom of the abyss there is a strange fog that instantly kills the player.
+* To win the game you need to reach the temple at the bottom of the abyss by following a path.
 
 ### Flowchart
 [TODO]
@@ -134,20 +131,22 @@ The world of the main level is composed by a huge abyss that starts with a reali
 ## Media List
 [LIST ALL THE MEDIA REQUIRED: interfaces, environment, characters, animations, music and sound effects]
 
+## Team Organization
+
 ### Known problems
-1. Controller controls
+1. Controller controls [SOLVED]
 2. Camera settings (possible switch between first and third person?) [SOLVED]
-3. Movement animations
-4. First layer too dispersive 
+3. Movement animations [SOLVED]
+4. First layer too dispersive [SOLVED]
 5. Checkpoint doesn't go back in time [SOLVED]
-6. Players don't understand the rules of the game
+6. Players don't understand the rules of the game [SOLVED]
 7. UI difficult to see [SOLVED]
 
 ### Tasks & schedules
 1. Level design (Hanya & Smus) [COMPLETED]
 2. Inventory + storing chests items + UI (Davide) --> drop down menu to visualize all your stored items [COMPLETED]
 3. Items [functionality] (Riise & Zanna) [COMPLETED]
-4. Assets and animations (Hanya) [IN PROGRESS]
+4. Assets and animations (Hanya) [COMPLETED]
 5. Sounds and music management (Zanna) [COMPLETED]
 6. Settings menu [add controls view] (Riise) [COMPLETED]
 7. Platforms [spawn and movements] (Smus) [COMPLETED]
@@ -158,8 +157,8 @@ The world of the main level is composed by a huge abyss that starts with a reali
 12. Third layer of the map (Riise and Davide) [COMPLETED]
 13. Moving and timing platforms (Davide) [COMPLETED]
 14. UI design (Hanya) [COMPLETED]
-15. Game Story (Zanna) [IN PROGRESS]
-16. Fill GDD with more info (ALL) [IN PROGRESS]
+15. Game Story (Zanna) [COMPLETED]
+16. Fill GDD with more info (ALL) [COMPLETED]
 17. Create Endless mode [ABORTED]
 18. Create tutorial level [ABORTED]
 19. Create different difficulties [COMPLETED]
@@ -168,11 +167,11 @@ The world of the main level is composed by a huge abyss that starts with a reali
 22. Create an image to show a basic tutorial (Hanya) [COMPLETED]
 23. Adjust third persona camera (Smus) [COMPLETED]
 24. Create loading bar (Riise) [COMPLETED]
-25. Debuff potions (Riise) [IN PROGRESS]
-26. Endgame (Smus) [IN PROGRESS]
-27. Fix known problems (Zanna) [IN PROGRESS]
+25. Debuff potions (Riise) [COMPLETED]
+26. Endgame (Smus) [COMPLETED]
+27. Fix known problems (Zanna) [COMPLETED]
 28. Notes UI (Davide) [COMPLETED]
-29. Cutscenes (Hanya) [IN PROGRESS]
+29. Cutscenes (Hanya) [COMPLETED]
 
 
 ### Deadlines
