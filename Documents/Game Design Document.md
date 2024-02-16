@@ -101,12 +101,13 @@ Several backpacks and diaries written by other explorers can be found in differe
 ## Game Characters
 
 ### Character design
-[IMAGE]
+![CJ](images/CJ.png)
 
-CJ: The Protagonist of this game who is a brave street boy that has decided to face the abyss and go deeper and deeper.
+CJ: The protagonist of this game who is a brave explorer that has decided to face the abyss and go deeper and deeper.
 
-### NPCs
-[TODO]
+![God](images/god.png)
+
+Divinity: The divinity of the abyss which tells to the player the true meaning of his journey (when he reachs the end of the game).
 
 ## World
 We consider only the world of the main level because the map of the <ins>tutorial level is a simple temple and the map of the endless mode is set in the space<ins>.
