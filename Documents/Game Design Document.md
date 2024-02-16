@@ -65,8 +65,35 @@ In this game there is only one level with an open map that can be crossed in mul
 * To win the game you need to reach the temple at the bottom of the abyss by following a path.
 
 ### Flowchart
-[TODO]
-[FLOWCHART SHOWING ALL THE AREAS AND SCREENS NEEDED]
+Below some screenshots to show all existing paths that can be chosen (names are only indicative):
+* Firts Layer:
+  * Mountains:
+   ![Mountains](images/Mountains.PNG)
+* Second Layer:
+  * Water Path:
+    ![Water](images/Water.PNG)
+  * Lava Path:
+    ![Lava](images/Lava.PNG)
+  * Cave Path:
+    ![Cave](images/Cave.PNG)
+  * Air Path:
+    ![Air](images/Air.PNG)
+* Third Layer:
+  * Rocks Path:
+    ![Rocks](images/Rocks.PNG)
+  * Falling Path:
+    ![Falling](images/Falling.PNG)
+  * Running Path:
+    ![Running](images/Running.PNG)
+  * House Path:
+    ![House](images/House.PNG)
+* Fourth Layer:
+  * Final Path:
+    ![Final](images/Final.PNG)
+  * Temple:
+    ![Temple](images/Temple.PNG)
+  * Bottom:
+    ![Bottom](images/Bottom.PNG)
 
 ### Controls
 Actions | Primary key | Controller (PS4/PS5)
@@ -85,49 +112,52 @@ Use Item | Left Mouse Button | X Button
 ## Story
 
 ### Synopsis
-CJ is an ordinary suburban guy hungry for adventure and riches. One day he learns of the existence in the world of
+CJ is a creepy hunter hungry for adventure and riches. One day he learns of the existence in the world of
 a huge hole in the ground of unknown depth. Legends say that at the bottom of this abyss there is the greatest treasure that man could want, however no explorer has ever returned to the surface and for this reason it is said that the abyss is a magical and dangerous place from which to stay far.
 CJ doesn't believe in these stories and is convinced that the explorers never returned home because what they found at the bottom was so priceless that they never wanted to return home. So the guy decides to venture into the abyss but what awaits him is very different from what he imagined. 
-
-### Backstory
-[TODO]
 
 ### Narrative devices
 Several backpacks and diaries written by other explorers can be found in different points of the map and tell different stories that describe the truth of the abyss.
 
 ### Subplots
-[TODO]
+In each of these stories, the explorers face unique challenges and embark on personal journeys, in search of meaning, treasures, or simply a way out. However, each of them ultimately confronts death or mystery, highlighting the fleetingness of life and the inevitability of the unknown.
+
+* Marlowe: An enterprising explorer in search of an ancient treasure hidden along a mysterious river. His journey takes him through unknown lands, but ultimately, he finds himself in a dead-end alley with no way out, where he builds a shelter and meets his solitary end.
+
+* Liam and Mia: Two lovers who venture together on an exploratory journey. However, due to Mia's pregnancy, they must separate, with Liam continuing the journey while Mia faces a different path inside a cave. Their bond is evident even after separation, culminating in the discovery of Mia and their child's bones, waiting for Liam in the cave.
+
+* Eamon: A wise explorer who encounters a mysterious place, searching for crucial items that will aid him in his journey. At the end of his path, he finds the bones of Liam, Mia, and their child along with a letter inviting him to join them. His mind is tormented by the inability to understand the strange laws governing the place, questioning his wisdom and intelligence.
 
 ## Game Characters
 
 ### Character design
-![CJ](images/CJ.png)
+![CJ](images/CJ.PNG)
 
 CJ: The protagonist of this game who is a brave explorer that has decided to face the abyss and go deeper and deeper.
 
-![God](images/god.png)
+![God](images/God.PNG)
 
 Divinity: The divinity of the abyss which tells to the player the true meaning of his journey (when he reachs the end of the game).
 
 ## World
-We consider only the world of the main level because the map of the <ins>tutorial level is a simple temple and the map of the endless mode is set in the space<ins>.
 
 ### Overview
 The world of the main level is composed by a huge abyss that starts with a realistic scenario and becomes more fantasy as you go deeper. In particular the abyss is divided in 4 layers which represent also different levels of difficulty: the first layer is at the start of the map, on the surface, and has the most realistic part of the map. The second layer starts adding fantasy features such as floating platforms, while the others below add different behaviours to the platform (for example they can move). The map presents different path that can be crossed and different unique locations that can be reached.
 
 ### Main Features
-[TODO]
-
-* Key locations
-* Travel
-* Mapping
-* Scale
-* Physical objects
-* Weather conditions
-* Day and night
-* Time
-* Physics
-* Society/culture
+* Travel:
+  * It is only possible to move downwards, i.e. it is not possible to go back up once you have gone down.
+  * You can choose different paths but once undertaken it is impossible to go back.
+  * There are many intersections where it is possible to switch routes.
+* Physics:
+  * Physics vary as you descend into the abyss.
+  * In the first layer physics of the world reflects reality.
+  * In the second layer physics is disrupted and platforms can float.
+  * In the third layer physics is rewritten and platforms can move through strange magical forces.
+  * In the fourth layer physics is uncontrollable and unpredictable.
+* Weather and lights:
+  * The map is set during a clear day.
+  * Due to a refraction caused by the gases present in the abyss, the sunlight is transmitted along the entire abyss.
 
 ## Media List
 [LIST ALL THE MEDIA REQUIRED: interfaces, environment, characters, animations, music and sound effects]
