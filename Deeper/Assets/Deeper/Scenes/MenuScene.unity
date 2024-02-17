@@ -2847,8 +2847,10 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Game developed for the Video game Design and Programming course of the
     Politecnico di Milano.\n\nDevelopers: Alessandro Samuele Fuse, Davide Osimo,
-    Federico Zanon, Xin Davide Yan.\n\n3D Designer: Hanya Nie.\n\nA special thanks
-    to Letizia Zanon and Elisa Scarlatini for music and sounds.\n\n "
+    Federico Zanon, Xin Davide Yan.\n\n3D Designer: Hanya Nie.\n\nMusic and Sounds:
+    Intro Song, Ending Song - Letizia Zanon | Divinity Voice - Elisa Scarlatini |
+    Environment Sounds - https://www.youtube.com/watch?v=DWxgFD5Qgd4&t=1408s , https://www.youtube.com/watch?v=6tElLiciXE8\r\n\r\nGame
+    Assets:\r\nhttps://assetstore.unity.com/packages/3d/environments/landscapes/free-rocks-19288\r\nhttps://assetstore.unity.com/packages/3d/environments/ancient-ruins-in-the-desert-part2-19178\r\nhttps://assetstore.unity.com/packages/3d/environments/historic/modular-medieval-lanterns-85527\r\nhttps://assetstore.unity.com/packages/3d/props/lowpoly-fantasy-bags-156997\r\nhttps://assetstore.unity.com/packages/3d/props/props-3d-221035\r\nhttps://assetstore.unity.com/packages/3d/environments/fantasy/translucent-crystals-106274\r\nhttps://assetstore.unity.com/packages/3d/vegetation/mini-nature-pack-54072\r\nhttps://assetstore.unity.com/packages/3d/vegetation/trees/mobile-tree-package-18866\r\nhttps://assetstore.unity.com/packages/3d/props/floatingplantpots-141013\r\nhttps://assetstore.unity.com/packages/3d/characters/humanoids/humans/hunter-159973\r\nhttps://assetstore.unity.com/packages/3d/props/exterior/modular-wooden-bridge-tiles-29501\r\nhttps://assetstore.unity.com/packages/2d/textures-materials/stylized-lava-materials-180943\r\nhttps://assetstore.unity.com/packages/3d/props/exterior/rock-package-118182\r\nhttps://assetstore.unity.com/packages/3d/environments/fantasy/altar-ruins-free-109065\r\nhttps://assetstore.unity.com/packages/3d/props/low-poly-trim-sheet-asset-collection-246335\r\nhttps://assetstore.unity.com/packages/3d/props/interior/animated-pbr-chest-demo-194755\r\nhttps://assetstore.unity.com/packages/3d/characters/low-poly-skull-111786\r\nhttps://assetstore.unity.com/packages/3d/environments/landscapes/p-w-temple-edition-33637\r\nhttps://www.mixamo.com/\n\n "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 926c926235c16374db6b8ffeeddd4d1e, type: 2}
   m_sharedMaterial: {fileID: -6714443965451595796, guid: 926c926235c16374db6b8ffeeddd4d1e, type: 2}
@@ -2875,8 +2877,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40
-  m_fontSizeBase: 40
+  m_fontSize: 17
+  m_fontSizeBase: 17
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
