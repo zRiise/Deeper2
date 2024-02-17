@@ -158,7 +158,35 @@ The world of the main level is composed by a huge abyss that starts with a reali
   * Due to a refraction caused by the gases present in the abyss, the sunlight is transmitted along the entire abyss.
 
 ## Media List
-[LIST ALL THE MEDIA REQUIRED: interfaces, environment, characters, animations, music and sound effects]
+
+### Music and Sounds:
+Intro Song, Ending Song - Letizia Zanon
+<br>Divinity Voice - Elisa Scarlatini
+<br>Environment Sounds - https://www.youtube.com/watch?v=DWxgFD5Qgd4&t=1408s , https://www.youtube.com/watch?v=6tElLiciXE8
+
+### Game Assets:
+3D Objects:
+<br>https://assetstore.unity.com/packages/3d/environments/landscapes/free-rocks-19288
+<br>https://assetstore.unity.com/packages/3d/environments/ancient-ruins-in-the-desert-part2-19178
+<br>https://assetstore.unity.com/packages/3d/environments/historic/modular-medieval-lanterns-85527
+<br>https://assetstore.unity.com/packages/3d/props/lowpoly-fantasy-bags-156997
+<br>https://assetstore.unity.com/packages/3d/props/props-3d-221035
+<br>https://assetstore.unity.com/packages/3d/environments/fantasy/translucent-crystals-106274
+<br>https://assetstore.unity.com/packages/3d/vegetation/mini-nature-pack-54072
+<br>https://assetstore.unity.com/packages/3d/vegetation/trees/mobile-tree-package-18866
+<br>https://assetstore.unity.com/packages/3d/props/floatingplantpots-141013
+<br>https://assetstore.unity.com/packages/3d/characters/humanoids/humans/hunter-159973
+<br>https://assetstore.unity.com/packages/3d/props/exterior/modular-wooden-bridge-tiles-29501
+<br>https://assetstore.unity.com/packages/2d/textures-materials/stylized-lava-materials-180943
+<br>https://assetstore.unity.com/packages/3d/props/exterior/rock-package-118182
+<br>https://assetstore.unity.com/packages/3d/environments/fantasy/altar-ruins-free-109065
+<br>https://assetstore.unity.com/packages/3d/props/low-poly-trim-sheet-asset-collection-246335
+<br>https://assetstore.unity.com/packages/3d/props/interior/animated-pbr-chest-demo-194755
+<br>https://assetstore.unity.com/packages/3d/characters/low-poly-skull-111786
+<br>https://assetstore.unity.com/packages/3d/environments/landscapes/p-w-temple-edition-33637
+
+Animations:
+<br>https://www.mixamo.com/
 
 ## Team Organization
 
