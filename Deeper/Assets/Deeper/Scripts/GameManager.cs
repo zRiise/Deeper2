@@ -1,5 +1,5 @@
 using System.Collections;
-using Cinemachine;
+
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -55,10 +55,10 @@ public class GameManager : MonoBehaviour
         if (lastCheckpoint != Vector3.zero)
         {
             FindObjectOfType<CameraManager>().transform.SetParent(controller.transform);
-            FindObjectOfType<CinemachineVirtualCamera>().transform.SetParent(controller.transform);
+            FindObjectOfType<Unity.Cinemachine.CinemachineVirtualCamera>().transform.SetParent(controller.transform);
             controller.transform.position = lastCheckpoint;
             FindObjectOfType<CameraManager>().transform.SetParent(null);
-            FindObjectOfType<CinemachineVirtualCamera>().transform.SetParent(null);
+            FindObjectOfType<Unity.Cinemachine.CinemachineVirtualCamera>().transform.SetParent(null);
         }
     }
 

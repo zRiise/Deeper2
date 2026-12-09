@@ -1,5 +1,5 @@
 using System;
-using Cinemachine;
+
 using UnityEngine;
 
 public class CameraManager : MonoBehaviour
@@ -7,7 +7,7 @@ public class CameraManager : MonoBehaviour
     [Header("Suggested settings: smooth=0.2")]
     [SerializeField] [Range(0.1f, 1f)] private float firstPersonSmoothness;
     [SerializeField] private Transform lookAt;
-    [SerializeField] private CinemachineVirtualCamera thirdPersonCamera;
+    [SerializeField] private Unity.Cinemachine.CinemachineVirtualCamera thirdPersonCamera;
     [SerializeField] private LayerMask firstPersonMask;
     [SerializeField] private LayerMask thirdPersonMask;
     [SerializeField] private float renderDistance;
@@ -17,17 +17,17 @@ public class CameraManager : MonoBehaviour
     private float xRotation;
     private float yRotation;
     private bool firstPerson;
-    private CinemachineBrain cinemachineBrain;
+    private Unity.Cinemachine.CinemachineBrain cinemachineBrain;
     private new Camera camera;
     private GameManager gameManager;
 
     void Start()
     {
-        thirdPersonCamera.GetCinemachineComponent<CinemachinePOV>().m_VerticalAxis.Value = 15;
-        thirdPersonCamera.GetCinemachineComponent<CinemachinePOV>().m_HorizontalAxis.Value = -70;
+        thirdPersonCamera.GetCinemachineComponent<Unity.Cinemachine.CinemachinePOV>().m_VerticalAxis.Value = 15;
+        thirdPersonCamera.GetCinemachineComponent<Unity.Cinemachine.CinemachinePOV>().m_HorizontalAxis.Value = -70;
 
         firstPerson = false;
-        cinemachineBrain = GetComponent<CinemachineBrain>();
+        cinemachineBrain = GetComponent<Unity.Cinemachine.CinemachineBrain>();
         camera = GetComponent<Camera>();
         gameManager = FindObjectOfType<GameManager>();
 
@@ -89,7 +89,7 @@ public class CameraManager : MonoBehaviour
         xSensitivity = sensitivity * 20;
         ySensitivity = sensitivity * 20;
 
-        thirdPersonCamera.GetCinemachineComponent<CinemachinePOV>().m_VerticalAxis.m_MaxSpeed = sensitivity * 2 / 5;
-        thirdPersonCamera.GetCinemachineComponent<CinemachinePOV>().m_HorizontalAxis.m_MaxSpeed = sensitivity * 1.7f / 5;
+        thirdPersonCamera.GetCinemachineComponent<Unity.Cinemachine.CinemachinePOV>().m_VerticalAxis.m_MaxSpeed = sensitivity * 2 / 5;
+        thirdPersonCamera.GetCinemachineComponent<Unity.Cinemachine.CinemachinePOV>().m_HorizontalAxis.m_MaxSpeed = sensitivity * 1.7f / 5;
     }
 }
